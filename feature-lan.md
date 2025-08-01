@@ -7,11 +7,13 @@ Network Security & Discovery
 
 * [🔐 Network Security & Discovery](#-network-security--discovery)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Network Radar – AI Insight](#1--network-radar--ai-insight)
-		* [2. 🔧 Devices Table – Detailed Inventory](#2--devices-table--detailed-inventory)
-		* [3. 🔧 Device Detail – Port & Vulnerability Analysis](#3--device-detail--port--vulnerability-analysis)
-		* [4. 🔧 Known Networks & Scan Profiles](#4--known-networks--scan-profiles)
-		* [5. 🔧 Device Management](#5--device-management)
+		* [1. 🔧 Community Device Sharing](#1--community-device-sharing)
+		* [2. 🔧 Smart Service Discovery](#2--smart-service-discovery)
+		* [3. 🔧 Service Detection & Analysis](#3--service-detection--analysis)
+		* [4. 🔧 Vulnerability Assessment](#4--vulnerability-assessment)
+		* [5. 🔧 Intelligent Device Recognition](#5--intelligent-device-recognition)
+		* [6. 🔧 Security Risk Scoring](#6--security-risk-scoring)
+		* [7. 🔧 Device Activity Monitoring](#7--device-activity-monitoring)
 	* [📋 Contents](#-contents)
 
 ---
@@ -22,255 +24,70 @@ Network Security & Discovery
 
 
 > **Overview**
-> Advanced network scanning and device discovery tool that identifies all devices on your development network. Uses NMAP-inspired scanning techniques with AI-powered risk analysis to detect vulnerable IoT devices, open ports, and potential security misconfigurations that could compromise your development environment.
+> Advanced network scanning and device discovery tool that identifies all devices on your network. Uses NMAP-inspired scanning techniques with AI-powered risk analysis to detect vulnerable devices, open ports, and potential security misconfigurations that could compromise your environment.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Network Radar – AI Insight
+### 1. 🔧 Community Device Sharing
 
 
 **Description:**
-Interactive network visualization that displays all discovered devices on your local network using radar-style presentation. Each device is positioned based on network topology and color-coded by security risk level. Provides real-time scanning capabilities to detect new devices, open ports, and potential security vulnerabilities that could impact your development environment.
+Share device information securely with other EDAMAME users on your network. Desktop devices with admin privileges can help mobile devices discover MAC addresses and additional network details that require elevated permissions. All shared data is cryptographically signed and filtered to ensure freshness and relevance.
 
 
 ---
 
-<div align="center">
-
-![Network Radar – AI Insight](images/04_lan_main.png)
-
-*Screenshot of Network Radar – AI Insight*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Radar Visual**
-  - Circular map showing device proximity and risk level.
-
-- **Device Positioning**
-  - Relative distance from centre conveys estimated exposure surface.
-
-- **Device Status Indicators**
-  - Shapes / colours denote phones, PCs, cameras, IoT, etc.
-
-- **Criticality Colour Coding**
-  - Red = high risk, orange = medium, green = low.
-
-- **Network Interface Info**
-  - Gateway, BSSID and last‑scan timestamp displayed above the radar.
-
-- **Network Scan**
-  - Manual trigger to run a new discovery scan.
-
-- **Auto‑Scan Toggle**
-  - Enable continuous background scanning at defined intervals.
-
-- **Scan Progress Indicator**
-  - Shows percentage and animated beam while scanning.
-
-- **Device Counter**
-  - Totals by type: computers, phones, cameras, IoT, new/reactivated.
-
-
----
-
-### 2. 🔧 Devices Table – Detailed Inventory
+### 2. 🔧 Smart Service Discovery
 
 
 **Description:**
-Sortable spreadsheet‑style view of every device discovered on the local network with rich security metadata.
+Automatically discovers all network services and smart devices using advanced mDNS techniques. Identifies device types, extracts hardware addresses from network protocols, and maps service relationships. Provides comprehensive visibility into printers, smart TVs, IoT devices, and other network-connected equipment without requiring manual configuration.
 
 
 ---
 
-<div align="center">
-
-![Devices Table – Detailed Inventory](images/04_lan_table.png)
-
-*Screenshot of Devices Table – Detailed Inventory*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Device Table**
-  - Main grid listing one row per device; supports column re‑order and CSV export.
-
-- **IP Address Column**
-  - Shows both IPv4 and IPv6 addresses where available.
-
-- **MAC Address Column**
-  - Hardware identifier used for vendor lookup and uniqueness.
-
-- **Device Type**
-  - Icon + text (computer, phone, camera, IoT, NAS, printer…).
-
-- **Vendor / Brand**
-  - Resolved via MAC OUI or mDNS banners (e.g. Apple Inc.).
-
-- **Open Ports**
-  - Comma‑separated list (22, 80, 443) or count if > 10.
-
-- **Risk Badge**
-  - Red / orange / green pill reflecting device risk score.
-
-- **Last Seen**
-  - Timestamp of most recent successful ping / ARP / banner.
-
-- **Action Buttons**
-  - Quick actions: open detailed view, mark trusted, dismiss alert.
-
-
----
-
-### 3. 🔧 Device Detail – Port & Vulnerability Analysis
+### 3. 🔧 Service Detection & Analysis
 
 
 **Description:**
-Deep‑dive panel for a selected device, exposing every open service, banner, known CVEs and recommended fixes.
+Scans network devices to identify running services and their versions. Analyzes service responses to determine software details and potential security implications. Helps you understand what services are exposed on your network and whether they need attention or hardening.
 
 
 ---
 
-<div align="center">
-
-![Device Detail – Port & Vulnerability Analysis](images/04_lan_detailed.png)
-
-*Screenshot of Device Detail – Port & Vulnerability Analysis*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Details Header**
-  - Shows hostname, IP, MAC, vendor, OS fingerprint and risk score.
-
-- **Open Ports List**
-  - Table of ports with state (open/filtered), protocol and banner hash.
-
-- **Service Detection**
-  - Identified service name and version (e.g. nginx 1.24).
-
-- **Vulnerability List**
-  - Matching CVEs with CVSS score and exploit‑in‑the‑wild flag.
-
-- **Banner Preview**
-  - Raw service banners for forensic verification.
-
-- **Dismiss Port**
-  - Suppress alerts for a benign but necessary open port.
-
-- **Remediation Guide**
-  - Firewall rules, firmware update links and hardening tips.
-
-- **mDNS / SSDP Services**
-  - Lists discoverable names and TXT records broadcast by the device.
-
-- **OS Fingerprint**
-  - Passive TTL and TCP‑option analysis to guess OS family / version.
-
-
----
-
-### 4. 🔧 Known Networks & Scan Profiles
+### 4. 🔧 Vulnerability Assessment
 
 
 **Description:**
-Manage trusted SSIDs, corporate VLANs and custom scan schedules for each network environment.
+Automatically checks discovered services and devices against known security vulnerabilities. Provides real-time alerts when vulnerable services are detected and assesses the security risk level of each device. Helps prioritize which devices need security updates or additional protection measures.
 
 
 ---
 
-<div align="center">
-
-![Known Networks & Scan Profiles](images/04_lan_networks.png)
-
-*Screenshot of Known Networks & Scan Profiles*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Known Networks**
-  - Table of Wi‑Fi / wired networks the device has joined, with date first seen.
-
-- **Network Profiles**
-  - Per‑network settings: auto‑scan interval, alert level, trusted/untrusted.
-
-- **Wi‑Fi SSID**
-  - Human‑readable name broadcast by the access point.
-
-- **Network Type**
-  - Home, Work, Public, Corporate VPN, etc.
-
-- **Forget Network**
-  - Removes profile and deletes any associated scan history.
-
-- **Network Settings**
-  - Opens OS network prefs or advanced profile editor.
-
-- **Scan History**
-  - Timeline of past discovery scans run on this network.
-
-
----
-
-### 5. 🔧 Device Management
+### 5. 🔧 Intelligent Device Recognition
 
 
 **Description:**
-Rename devices, assign trust levels, dismiss false alerts or remove obsolete entries.
+Automatically identifies device types using multiple detection methods including network ports, service signatures, manufacturer information, and device behavior patterns. Recognizes printers, IoT devices, smart TVs, cameras, gaming consoles, and more. Provides instant clarity about what devices are on your network.
 
 
 ---
 
-<div align="center">
+### 6. 🔧 Security Risk Scoring
 
-![Device Management](images/04_lan_devices.png)
 
-*Screenshot of Device Management*
+**Description:**
+Assigns security risk levels to each discovered device based on vulnerability exposure and service configuration. Devices with many vulnerabilities receive high-risk ratings, while secure devices get low-risk scores. Helps you focus security efforts on the most problematic devices first.
 
-</div>
 
 ---
 
-#### 📝 UI Elements & Data
+### 7. 🔧 Device Activity Monitoring
 
 
-- **Device List**
-  - Management‑focused list with editable name and trust status columns.
-
-- **Custom Names**
-  - Friendly alias stored locally and synced to dashboard.
-
-- **Trust Level**
-  - Trusted, Guest, Untrusted – drives alert thresholds.
-
-- **Dismiss Device**
-  - Suppresses alerts for a specific device until next full scan.
-
-- **Delete Device**
-  - Removes the device from inventory (history retained).
-
-- **Device Category**
-  - Assigns category for filtering (IoT, Printer, Server…).
-
-- **Sharing Status**
-  - Indicates if the device is guest‑shared or corporate‑managed.
+**Description:**
+Tracks when devices join or leave your network and monitors their activity status. Sends notifications when new devices appear or when previously seen devices become active again. Helps you stay aware of network changes and potential unauthorized device access.
 
 ## 📋 Contents
 

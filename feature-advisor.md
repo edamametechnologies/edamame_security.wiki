@@ -28,7 +28,7 @@ Advisor
 
 
 **Description:**
-Central security dashboard that provides a real-time overview of your development workstation's security posture. Displays your current security score, active threats requiring attention, compliance status with organizational policies, and prioritized recommendations to strengthen your system without impacting development productivity.
+Central security dashboard that provides a real-time overview of your workstation's security posture. Displays your current security score, active threats requiring attention, compliance status with organizational policies, and prioritized recommendations to strengthen your system without impacting productivity.
 
 
 ---
@@ -59,7 +59,7 @@ Central security dashboard that provides a real-time overview of your developmen
   - Real‑time count of unresolved threats categorised by criticality.
 
 - **Non‑Compliant Policies**
-  - Quick list of organisational or industry policies your device currently fails to meet.
+  - Quick list of organisational policies your device currently fails to meet.
 
 - **Devices with Open Ports**
   - Highlights local devices exposing services that may require hardening or review.
@@ -77,7 +77,7 @@ Central security dashboard that provides a real-time overview of your developmen
 
 
 **Description:**
-AI-powered security recommendations engine that analyzes your system and provides prioritized, actionable steps to improve security. Each recommendation includes detailed technical explanations, risk impact assessment, and automated remediation options where possible. Designed to integrate seamlessly with developer workflows while maintaining system security.
+Recommendations that provides prioritized, actionable steps to improve security. Each recommendation includes detailed technical explanations, risk impact assessment, and automated remediation options where possible.
 
 
 ---
@@ -91,39 +91,6 @@ AI-powered security recommendations engine that analyzes your system and provide
 </div>
 
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Actionable Advice**
-  - Security improvements ordered by risk‑reduction impact.
-
-- **Priority Filter**
-  - Toggle view between High, Medium and Low criticality items.
-
-- **Category Filter**
-  - Filter advice by domain: threats, policies, network or breaches.
-
-- **Mark as Done**
-  - One‑click acknowledgement to record a remediation as completed.
-
-- **Details**
-  - Expands an item to reveal full technical background and fix steps.
-
-- **Step‑by‑Step Fix**
-  - Clear, ordered tasks—manual or automated—to eliminate the issue.
-
-- **Threat Intel**
-  - Technical impact, MITRE techniques and exploitation context.
-
-- **Policy Information**
-  - Explains requirement, compliance status and remediation path.
-
-- **Device Insight**
-  - IP, MAC, vendor, open ports and current criticality for each device.
-
-- **Breach Insight**
-  - Service name, data classes leaked, and recommended credential actions.
 
 ## 📋 Contents
 

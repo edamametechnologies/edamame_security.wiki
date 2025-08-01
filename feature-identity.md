@@ -18,7 +18,7 @@ Identity & Credential Security
 
 
 > **Overview**
-> Credential‑leak monitoring that tracks breaches across all your developer and personal accounts.
+> Credential‑leak monitoring that tracks breaches across all your professional and personal accounts.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Identity & Credential Security
 
 
 **Description:**
-Continuously monitors your developer and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your development environment and protect client data access.
+Continuously monitors your professional and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your development environment and protect client data access.
 
 
 ---
@@ -45,9 +45,6 @@ Continuously monitors your developer and personal email addresses against known 
 #### 📝 UI Elements & Data
 
 
-- **Email Address Input**
-  - Field for adding an email address to be monitored for credential leaks.
-
 - **Monitored Email Addresses**
   - Sortable list of every address under surveillance with breach counters and status badges.
 
@@ -61,7 +58,7 @@ Continuously monitors your developer and personal email addresses against known 
   - Expandable card revealing attack narrative, data exposed, and remediation checklist.
 
 - **Breach Criticality Level**
-  - Colour badge (red = high, orange = medium, yellow = low) based on data sensitivity and password reuse risk.
+  - Colour badge (red = high, orange = medium, yellow = low) based on data sensitivity and password reuse risk.
 
 - **Compromised Data Classes**
   - Chip list of leaked fields: passwords, tokens, addresses, payment data, etc.
@@ -77,15 +74,6 @@ Continuously monitors your developer and personal email addresses against known 
 
 - **Breach Remediation Guide**
   - AI‑generated steps: reset passwords, enable MFA, revoke sessions, watch for phishing.
-
-- **Auto‑Detected Emails**
-  - Addresses harvested from OS profiles, browser accounts or Git configs that the user hasn’t added manually.
-
-- **Add Email**
-  - Opens a modal to input and subscribe a new address for breach monitoring.
-
-- **Remove Email**
-  - Deletes an address from monitoring and clears associated breach alerts.
 
 ## 📋 Contents
 

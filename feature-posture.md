@@ -22,7 +22,7 @@ Security Posture & Threats
 
 
 > **Overview**
-> Comprehensive security assessment engine that evaluates your development workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your SDLC endpoints without disrupting development workflows.
+> Comprehensive security assessment engine that evaluates your workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your SDLC endpoints without disrupting development workflows.
 
 ## ⚙️ Sub-Features
 
@@ -31,7 +31,7 @@ Security Posture & Threats
 
 
 **Description:**
-Comprehensive security assessment that evaluates your development workstation across five critical domains: Network Security, System Integrity, Services Configuration, Application Security, and Credential Management. Uses industry-standard security frameworks and best practices to generate an overall security score and detailed category breakdowns.
+Comprehensive security assessment that evaluates your workstation across five critical domains: Network Security, System Integrity, Services Configuration, Application Security, and Credential Management. Uses industry-standard security frameworks and best practices to generate an overall security score and detailed category breakdowns.
 
 
 ---
@@ -50,7 +50,7 @@ Comprehensive security assessment that evaluates your development workstation ac
 
 
 - **Overall Security Score**
-  - 0‑100 score combining all categories with weightings from the Edamame threat model.
+  - Score combining all categories with weightings from the EDAMAME threat model.
 
 - **Star Rating**
   - Five‑star visual equivalent of the numeric posture score.
@@ -59,25 +59,16 @@ Comprehensive security assessment that evaluates your development workstation ac
   - Risk score related to open ports, unusual traffic and device exposure.
 
 - **System Integrity Score**
-  - Evaluates OS hardening, encryption, UAC/Defender status and critical configuration.
+  - Evaluates OS hardening, encryption, security stack status and critical configuration.
 
 - **System Services Score**
   - Looks at privileged/background services and their security footprint.
 
 - **Applications Security Score**
-  - Checks app patch status, CVEs and sandbox restrictions.
+  - Checks app patch status and sandbox restrictions.
 
 - **Credentials Security Score**
   - Assesses password strength, MFA usage and breach exposure.
-
-- **Score Computation Progress**
-  - Real‑time indicator while the scoring engine re‑analyses telemetry.
-
-- **Threat Model Version**
-  - Signature, date and engine version used for this assessment.
-
-- **Last Score Update**
-  - UTC timestamp of the most recent score calculation.
 
 
 ---
@@ -114,13 +105,13 @@ Colour‑coded treemap of outstanding threats, ordered by severity and domain.
   - Network, System Integrity, Services, Applications, Credentials.
 
 - **View Remediation**
-  - Opens detailed, step‑by‑step guidance to fix the threat.
+  - Opens detailed, step‑by‑step guidance or automated remediation to fix the threat where possible.
 
 - **Auto‑Remediate**
-  - Runs a safe, scripted fix where possible.
+  - Runs a safe, scripted fix of existing threats where possible.
 
 - **Technical Details**
-  - Exploit path, required privileges and verification checks.
+  - Description, performed checks and required privileges.
 
 - **Newly Active Badge**
   - Highlights threats that surfaced since the last scan.
@@ -156,12 +147,6 @@ Historical list of fixed threats; provides safe rollback where applicable.
 - **Rollback**
   - Restores the previous state before a remediation was applied.
 
-- **Resolution Date**
-  - Timestamp of when the threat was marked as resolved.
-
-- **Just Resolved Badge**
-  - Highlights threats resolved since the last check.
-
 - **Auto‑Rollback**
   - Automatically reverts multiple remediations if needed.
 
@@ -172,7 +157,7 @@ Historical list of fixed threats; provides safe rollback where applicable.
 
 
 **Description:**
-Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, marking pass/fail state.
+Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, marking pass/fail state.
 
 
 ---
@@ -190,20 +175,14 @@ Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, m
 #### 📝 UI Elements & Data
 
 
-- **Compliance Scores**
-  - Numeric scores per framework, e.g. 85 % CIS, 92 % ISO.
+- **Threat Name**
+  - Name of the threat.
 
-- **Compliance Frameworks**
-  - CIS Benchmark, ISO 27001, SOC 2, Personal Posture, Internal Service, etc.
-
-- **Tag Prefixes**
+- **Tag Prefixes of the threat**
   - Metadata tags (e.g. ISO, SOC2) used for filtering threat lists.
 
-- **Threat Compliance Status**
-  - Indicates whether each threat passes (green) or fails (red) a framework.
-
-- **Compliance Percentage**
-  - Overall compliance percentage across all evaluated frameworks.
+- **Threat Status**
+  - Indicates whether each threat can be evaluated (grey), pass (green) or fail (red).
 
 
 ---
@@ -212,7 +191,7 @@ Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, m
 
 
 **Description:**
-Trend view of your score evolution, threats handled and automatic fixes over time.
+History of your score evolution, threats handled and automatic fixes over time.
 
 
 ---
@@ -229,9 +208,6 @@ Trend view of your score evolution, threats handled and automatic fixes over tim
 
 #### 📝 UI Elements & Data
 
-
-- **Score History Chart**
-  - Line graph of posture score over days/weeks.
 
 - **Remediation Log**
   - Chronological list of fixes applied (manual or auto).

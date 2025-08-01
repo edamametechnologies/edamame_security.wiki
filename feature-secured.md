@@ -20,7 +20,7 @@ Zero Trust & Compliance
 
 
 > **Overview**
-> Zero-trust integration layer that connects your development workstation to organizational security policies and compliance frameworks. Enables secure access to corporate resources while maintaining developer autonomy. Generates signed compliance reports for ISO27001, SOC2, and other frameworks to prove your device meets security requirements.
+> Zero-trust integration layer that connects your workstation to organizational security policies and compliance frameworks. Enables secure access to corporate resources while maintaining user autonomy. Generates signed compliance reports for ISO27001, SOC2, and other frameworks to prove your device meets security requirements.
 
 ## ⚙️ Sub-Features
 
@@ -51,25 +51,22 @@ Displays connection state, authenticated user and live policy‑compliance indic
   - Shows whether the device is bound to a domain and the current user identity.
 
 - **User@Domain Input**
-  - Field to specify the account that should be linked to the domain.
+  - Field to specify the account that should be linked to a domain as defined in EDAMAME backend.
 
 - **PIN Code Input**
-  - Enter the one‑time PIN supplied by your administrator.
+  - Enter the one‑time PIN supplied by EDAMAME backend to confirm your identity.
 
 - **Connect**
-  - Initiates secure onboarding to the trust domain.
+  - Initiates continuous reporting of the security score of the device to the EDAMAME backend.
 
 - **Disconnect**
-  - Removes the device from the domain trust layer.
+  - Stop the device from reporting its security score to the EDAMAME backend.
 
 - **Request PIN**
-  - Sends a request to admins for a new onboarding PIN.
-
-- **Success Indicators**
-  - Green tick once the trust handshake and policy fetch succeed.
+  - Sends a request to EDAMAME backend for a new onboarding PIN.
 
 - **Last Network Activity**
-  - Timestamp of last secure channel heartbeat.
+  - Timestamp of last network activity.
 
 - **Backend Errors**
   - Displays any server‑side issues preventing connection.
@@ -105,20 +102,11 @@ Generate a signed, tamper‑proof report of your current Security Score for thir
 - **Get Score Signature**
   - One‑click action to request a cryptographically signed hash of your current Security Posture Score.
 
-- **Signature Field**
-  - Read‑only box where the generated signature string appears (or can be pasted for verification).
-
 - **Request Report**
-  - Creates a PDF/JSON report of compliance evidence and emails it to the specified address.
-
-- **Process Overview**
-  - Explains how signatures are generated, verified and stored on the decentralised trust ledger.
+  - Trigger the EDAMAME backend to generate a report of compliance evidence and send it to the specified address.
 
 - **Last Report**
   - Timestamp and status (SUCCESS / FAILED) of the most recent certification request.
-
-- **Signature Display**
-  - Base64‑encoded signature string with copy‑to‑clipboard icon.
 
 
 ---
@@ -158,16 +146,16 @@ Live summary of every domain policy with pass/fail badge and remediation hints.
   - Explains why a policy failed, with links to relevant posture checks.
 
 - **Minimum Score**
-  - Displays required Security Posture Score threshold (e.g. ≥ 3.5 ★).
+  - Displays required Security Posture Score threshold (e.g. ≥ 3.5 ★).
 
 - **Security Checks**
-  - Sub‑controls (disk encryption, UAC, MFA) indicating individual pass/fail states.
+  - Sub‑controls indicating individual pass/fail states.
 
 - **Required Tags**
-  - Labels such as ISO, SOC2, HIPAA that must be satisfied for the policy.
+  - Labels such as ISO, SOC2, CIS, etc. that must be satisfied for the policy.
 
 - **Policy Provider**
-  - Resource owner (GitHub, Google Workspace, Azure AD) enforcing the rule.
+  - Resource (GitHub, Google Workspace, Azure AD, etc.) for which the policy is enforced.
 
 ## 📋 Contents
 
