@@ -44,7 +44,7 @@ EDAMAME Security - Feature Documentation
 
 ### Security Posture & Threats
 
-**Description:** Comprehensive security assessment engine that evaluates your workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your SDLC endpoints without disrupting development workflows.
+**Description:** Comprehensive security assessment engine that evaluates your workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your endpoints without disrupting development workflows.
 
 **Action:** [📖 View Details](feature-posture)
 
@@ -89,7 +89,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1754057449.2296093
+- **Last Updated:** 1756635471.9284651
 
 ---
 
