@@ -10,7 +10,7 @@ EDAMAME Security - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Security-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-6-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-7-green?style=for-the-badge)
 
 </div>
 
@@ -24,11 +24,12 @@ EDAMAME Security - Feature Documentation
 ## 🚀 Quick Navigation
 
 1. [Advisor](feature-advisor)
-2. [Security Posture & Threats](feature-posture)
-3. [Identity & Credential Security](feature-identity)
-4. [Network Security & Discovery](feature-lan)
-5. [Zero Trust & Compliance](feature-secured)
-6. [Network Traffic Analysis](feature-capture)
+2. [AI Assistant](feature-agentic)
+3. [Security Posture & Threats](feature-posture)
+4. [Identity & Credential Security](feature-identity)
+5. [Network Security & Discovery](feature-lan)
+6. [Zero Trust & Compliance](feature-secured)
+7. [Network Traffic Analysis](feature-capture)
 
 ---
 
@@ -39,6 +40,14 @@ EDAMAME Security - Feature Documentation
 **Description:** Autonomous security‑posture advisor providing AI‑driven recommendations and one‑click remediations based on real‑time risk assessment.
 
 **Action:** [📖 View Details](feature-advisor)
+
+---
+
+### AI Assistant
+
+**Description:** Intelligent security automation that analyzes and resolves security issues automatically using Large Language Models. Processes security todos with AI reasoning, provides transparent decision-making, and maintains complete action history with undo capability.
+
+**Action:** [📖 View Details](feature-agentic)
 
 ---
 
@@ -89,7 +98,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1762371858.9475405
+- **Last Updated:** 1762417906.7720597
 
 ---
 
