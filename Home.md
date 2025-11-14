@@ -98,7 +98,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1762458170.2755723
+- **Last Updated:** 1763119657.2902205
 
 ---
 

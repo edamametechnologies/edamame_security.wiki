@@ -27,7 +27,7 @@ AI Assistant
 
 
 **Description:**
-Automated security todo processing with three operational modes: 'Do It For Me' (fully automatic), 'Analyze & Recommend' (review before execution), and 'Backend AI Analysis' (deep security scans). Supports Claude, OpenAI, and Ollama providers with complete transparency and undo capability.
+Automated security todo processing with three operational modes: 'Do It For Me' (fully automatic), 'Analyze & Recommend' (review before execution), and 'Backend AI Analysis' (deep security scans triggered via Request report ➜ Read latest report). Supports Claude, OpenAI, and Ollama providers with complete transparency and undo capability.
 
 #### 📝 UI Elements & Data
 
@@ -38,11 +38,20 @@ Automated security todo processing with three operational modes: 'Do It For Me' 
 - **Analyze & Recommend**
   - Review mode where AI makes identical decisions but waits for your approval before executing. Perfect for learning AI behavior and sensitive environments.
 
+- **Immediate Automation Controls**
+  - Collapsible panel with Do It For Me, Analyze & Recommend, and Cancel buttons, mirroring the in-app workflow with contextual tooltips.
+
+- **Scheduled Automation**
+  - Auto run toggle with 5 min / 1 h / 1 day intervals plus an Auto confirm switch to choose between unattended runs and manual approvals.
+
 - **Backend AI Analysis**
-  - Deep security scan where backend AI analyzes all network traffic and system data, generates comprehensive security reports, and creates new security recommendations.
+  - Deep security scan that you start with Request report; backend AI analyzes network traffic and system data, then the Read latest report button opens the freshly generated findings and recommendations.
+
+- **Live Workflow Status**
+  - Displays streaming phases (Starting, Fetching analysis, Analyzing, Decided, Executing) and completion summaries driven by the Agentic workflow API.
 
 - **Action History**
-  - Complete audit trail of all AI actions with status tracking (Auto-Resolved, Requires Confirmation, Escalated, Failed, Obsolete), filtering capabilities, and bulk operations (Confirm All, Undo All).
+  - Complete audit trail of all AI actions with status tracking (Auto-Resolved, Requires Confirmation, Escalated, Failed, Obsolete), filtering capabilities, bulk operations (Confirm All, Undo All), and deep links back to Remed, LANscan, Capture, and Pwned views with token/time metrics.
 
 - **LLM Provider Configuration**
   - Supports multiple AI providers: Claude (Anthropic) for detailed reasoning, OpenAI (GPT) for fast responses, and Ollama for privacy-focused local processing. Easy API key setup with connection testing.
