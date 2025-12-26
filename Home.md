@@ -24,7 +24,7 @@ EDAMAME Security - Feature Documentation
 ## 🚀 Quick Navigation
 
 1. [Advisor](feature-advisor)
-2. [AI Assistant](feature-agentic)
+2. [AI](feature-agentic)
 3. [Security Posture & Threats](feature-posture)
 4. [Identity & Credential Security](feature-identity)
 5. [Network Security & Discovery](feature-lan)
@@ -43,9 +43,9 @@ EDAMAME Security - Feature Documentation
 
 ---
 
-### AI Assistant
+### AI
 
-**Description:** Intelligent security automation that analyzes and resolves security issues automatically using Large Language Models. Processes security todos with AI reasoning, provides transparent decision-making, and maintains complete action history with undo capability.
+**Description:** Intelligent security automation that analyzes and resolves security issues automatically using Large Language Models. Features two dedicated subtabs: Agent for automated security management with Cloud LLM or your own API keys, and MCP Server for external AI tool integration.
 
 **Action:** [📖 View Details](feature-agentic)
 
@@ -98,7 +98,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1765878346.7955756
+- **Last Updated:** 1766772985.8509567
 
 ---
 
