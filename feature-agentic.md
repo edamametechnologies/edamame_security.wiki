@@ -57,6 +57,9 @@ Automated security todo processing with two containers: Settings (action control
 - **Action History**
   - Complete audit trail with status tracking (Auto-Resolved, Requires Confirmation, Escalated, Failed, Obsolete), filtering capabilities, bulk operations (Confirm All, Undo All), and deep links to Remed, LANscan, Capture, and Pwned views.
 
+- **Token Usage Statistics**
+  - Real-time LLM token consumption tracking displayed in the settings container. Shows input/output token counts for three time windows: last hour, last 24 hours, and last 30 days. Per-action token usage is also visible in action details. Helps monitor AI usage and costs.
+
 
 ---
 

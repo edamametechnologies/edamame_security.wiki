@@ -10,7 +10,7 @@ EDAMAME Security - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Security-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-7-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-8-green?style=for-the-badge)
 
 </div>
 
@@ -30,6 +30,7 @@ EDAMAME Security - Feature Documentation
 5. [Network Security & Discovery](feature-lan)
 6. [Zero Trust & Compliance](feature-secured)
 7. [Network Traffic Analysis](feature-capture)
+8. [Config](feature-config)
 
 ---
 
@@ -91,6 +92,14 @@ EDAMAME Security - Feature Documentation
 
 ---
 
+### Config
+
+**Description:** Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics, and debug logging.
+
+**Action:** [📖 View Details](feature-config)
+
+---
+
 
 ---
 
@@ -98,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1767693437.5941138
+- **Last Updated:** 1767993929.5765233
 
 ---
 
