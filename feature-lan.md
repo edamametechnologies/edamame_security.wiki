@@ -7,13 +7,12 @@ Network Security & Discovery
 
 * [🔐 Network Security & Discovery](#-network-security--discovery)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Community Device Sharing](#1--community-device-sharing)
-		* [2. 🔧 Smart Service Discovery](#2--smart-service-discovery)
-		* [3. 🔧 Service Detection & Analysis](#3--service-detection--analysis)
-		* [4. 🔧 Vulnerability Assessment](#4--vulnerability-assessment)
-		* [5. 🔧 Intelligent Device Recognition](#5--intelligent-device-recognition)
-		* [6. 🔧 Security Risk Scoring](#6--security-risk-scoring)
-		* [7. 🔧 Device Activity Monitoring](#7--device-activity-monitoring)
+		* [1. 🔧 Radar – Interactive Device Visualization](#1--radar--interactive-device-visualization)
+		* [2. 🔧 Table – Device List View](#2--table--device-list-view)
+		* [3. 🔧 Detailed – Expanded Device Cards](#3--detailed--expanded-device-cards)
+		* [4. 🔧 Networks – Network History Timeline](#4--networks--network-history-timeline)
+		* [5. 🔧 Devices – Device History Timeline](#5--devices--device-history-timeline)
+		* [6. 🔧 Network Discovery Features](#6--network-discovery-features)
 	* [📋 Contents](#-contents)
 
 ---
@@ -29,65 +28,129 @@ Network Security & Discovery
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Community Device Sharing
+### 1. 🔧 Radar – Interactive Device Visualization
 
 
 **Description:**
-Share device information securely with other EDAMAME users on your network. Desktop devices with admin privileges can help mobile devices discover MAC addresses and additional network details that require elevated permissions. All shared data is cryptographically signed and filtered to ensure freshness and relevance.
+Real-time radar visualization showing all discovered devices on your network. Devices are positioned and color-coded by risk level, device type, and activity status. Interactive filtering allows focusing on specific device categories.
 
 
 ---
 
-### 2. 🔧 Smart Service Discovery
+### 2. 🔧 Table – Device List View
 
 
 **Description:**
-Automatically discovers all network services and smart devices using advanced mDNS techniques. Identifies device types, extracts hardware addresses from network protocols, and maps service relationships. Provides comprehensive visibility into printers, smart TVs, IoT devices, and other network-connected equipment without requiring manual configuration.
+Sortable table view of all network devices with columns for IP address, hostname, MAC address, device type, open ports, and risk level. Supports text search and filtering.
 
 
 ---
 
-### 3. 🔧 Service Detection & Analysis
+<div align="center">
 
+![Table – Device List View](images/04_lan_table.png)
 
-**Description:**
-Scans network devices to identify running services and their versions. Analyzes service responses to determine software details and potential security implications. Helps you understand what services are exposed on your network and whether they need attention or hardening.
+*Screenshot of Table – Device List View*
+
+</div>
+
+---
 
 
 ---
 
-### 4. 🔧 Vulnerability Assessment
+### 3. 🔧 Detailed – Expanded Device Cards
 
 
 **Description:**
-Automatically checks discovered services and devices against known security vulnerabilities. Provides real-time alerts when vulnerable services are detected and assesses the security risk level of each device. Helps prioritize which devices need security updates or additional protection measures.
+Detailed card view showing comprehensive information for each device including all open ports, services, vulnerabilities, manufacturer details, and historical activity. Supports same filtering as radar view.
 
 
 ---
 
-### 5. 🔧 Intelligent Device Recognition
+<div align="center">
 
+![Detailed – Expanded Device Cards](images/04_lan_detailed.png)
 
-**Description:**
-Automatically identifies device types using multiple detection methods including network ports, service signatures, manufacturer information, and device behavior patterns. Recognizes printers, IoT devices, smart TVs, cameras, gaming consoles, and more. Provides instant clarity about what devices are on your network.
+*Screenshot of Detailed – Expanded Device Cards*
+
+</div>
+
+---
 
 
 ---
 
-### 6. 🔧 Security Risk Scoring
+### 4. 🔧 Networks – Network History Timeline
 
 
 **Description:**
-Assigns security risk levels to each discovered device based on vulnerability exposure and service configuration. Devices with many vulnerabilities receive high-risk ratings, while secure devices get low-risk scores. Helps you focus security efforts on the most problematic devices first.
+Historical timeline of all networks you've connected to, with device counts, scan history, and security assessments for each network.
 
 
 ---
 
-### 7. 🔧 Device Activity Monitoring
+<div align="center">
+
+![Networks – Network History Timeline](images/04_lan_networks.png)
+
+*Screenshot of Networks – Network History Timeline*
+
+</div>
+
+---
+
+
+---
+
+### 5. 🔧 Devices – Device History Timeline
 
 
 **Description:**
-Tracks when devices join or leave your network and monitors their activity status. Sends notifications when new devices appear or when previously seen devices become active again. Helps you stay aware of network changes and potential unauthorized device access.
+Historical timeline of all devices ever seen across networks. Track when devices appeared, disappeared, or changed. Delete individual device records from history.
+
+
+---
+
+<div align="center">
+
+![Devices – Device History Timeline](images/04_lan_devices.png)
+
+*Screenshot of Devices – Device History Timeline*
+
+</div>
+
+---
+
+
+---
+
+### 6. 🔧 Network Discovery Features
+
+
+**Description:**
+Core network discovery capabilities available across all LAN subtabs.
+
+#### 📝 UI Elements & Data
+
+
+- **Community Device Sharing**
+  - Share device information securely with other EDAMAME users on your network via P2P mesh. Desktop devices with admin privileges help mobile devices discover MAC addresses and additional network details.
+
+- **Smart Service Discovery**
+  - Automatically discovers all network services and smart devices using mDNS. Identifies printers, smart TVs, IoT devices without manual configuration.
+
+- **Service Detection & Analysis**
+  - Scans network devices to identify running services, versions, and potential security implications.
+
+- **Vulnerability Assessment**
+  - Automatically checks discovered services against known CVEs and provides real-time vulnerability alerts.
+
+- **Intelligent Device Recognition**
+  - Automatically identifies device types using network ports, service signatures, manufacturer OUI, and behavior patterns.
+
+- **Security Risk Scoring**
+  - Assigns High/Medium/Low risk levels to each device based on vulnerability exposure and service configuration.
 
 ## 📋 Contents
 

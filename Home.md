@@ -86,7 +86,7 @@ EDAMAME Security - Feature Documentation
 
 ### Network Traffic Analysis
 
-**Description:** Real‑time packet capture with ML anomaly detection and process‑level insight.
+**Description:** Real‑time packet capture with ML anomaly detection and process‑level insight. Desktop only feature requiring helper daemon for elevated privileges.
 
 **Action:** [📖 View Details](feature-capture)
 
@@ -94,7 +94,7 @@ EDAMAME Security - Feature Documentation
 
 ### Config
 
-**Description:** Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics, and debug logging.
+**Description:** Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics (desktop only), and debug logging.
 
 **Action:** [📖 View Details](feature-config)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1768196681.0656636
+- **Last Updated:** 1768395406.4161985
 
 ---
 

@@ -7,8 +7,8 @@ Security Posture & Threats
 
 * [🔐 Security Posture & Threats](#-security-posture--threats)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Security Score – Real‑Time Risk Assessment](#1--security-score--realtime-risk-assessment)
-		* [2. 🔧 Active Threats – Unresolved Issues](#2--active-threats--unresolved-issues)
+		* [1. 🔧 Score – Real‑Time Risk Assessment](#1--score--realtime-risk-assessment)
+		* [2. 🔧 Active – Unresolved Threats](#2--active--unresolved-threats)
 		* [3. 🔧 Resolved Issues – Rollback Available](#3--resolved-issues--rollback-available)
 		* [4. 🔧 Compliance Auditing – Standards Alignment](#4--compliance-auditing--standards-alignment)
 		* [5. 🔧 Security History – Score & Remediation Timeline](#5--security-history--score--remediation-timeline)
@@ -27,24 +27,11 @@ Security Posture & Threats
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Security Score – Real‑Time Risk Assessment
+### 1. 🔧 Score – Real‑Time Risk Assessment
 
 
 **Description:**
 Comprehensive security assessment that evaluates your workstation across five critical domains: Network Security, System Integrity, Services Configuration, Application Security, and Credential Management. Uses industry-standard security frameworks and best practices to generate an overall security score and detailed category breakdowns.
-
-
----
-
-<div align="center">
-
-![Security Score – Real‑Time Risk Assessment](images/02_posture_main.png)
-
-*Screenshot of Security Score – Real‑Time Risk Assessment*
-
-</div>
-
----
 
 #### 📝 UI Elements & Data
 
@@ -73,24 +60,11 @@ Comprehensive security assessment that evaluates your workstation across five cr
 
 ---
 
-### 2. 🔧 Active Threats – Unresolved Issues
+### 2. 🔧 Active – Unresolved Threats
 
 
 **Description:**
 Colour‑coded treemap of outstanding threats, ordered by severity and domain.
-
-
----
-
-<div align="center">
-
-![Active Threats – Unresolved Issues](images/06_posture_threats.png)
-
-*Screenshot of Active Threats – Unresolved Issues*
-
-</div>
-
----
 
 #### 📝 UI Elements & Data
 

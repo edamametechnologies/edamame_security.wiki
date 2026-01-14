@@ -7,10 +7,10 @@ Config
 
 * [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Info Tab](#1--info-tab)
-		* [2. 🔧 Notifications Tab](#2--notifications-tab)
-		* [3. 🔧 Traffic Tab](#3--traffic-tab)
-		* [4. 🔧 Debug Tab](#4--debug-tab)
+		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
+		* [2. 🔧 Notifications – Settings & History](#2--notifications--settings--history)
+		* [3. 🔧 Traffic – Network Statistics (Desktop Only)](#3--traffic--network-statistics-desktop-only)
+		* [4. 🔧 Debug – Real-Time Logs](#4--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
 ---
@@ -21,21 +21,33 @@ Config
 
 
 > **Overview**
-> Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics, and debug logging.
+> Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics (desktop only), and debug logging.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Info Tab
+### 1. 🔧 Info – App & System Status
 
 
 **Description:**
-Displays app version, build info, elevation/admin status, and device identification details.
+Displays app version, build info, device ID, IP addresses, threat model version, and elevation status. Shows detailed threat elevation requirements table.
+
+#### 📝 UI Elements & Data
+
+
+- **Device Information**
+  - Device ID, IPv4/IPv6 addresses, app version, and store/standalone status.
+
+- **Agent State**
+  - Shows helper enabled status, admin privileges, full disk access, and global preferences elevation.
+
+- **Threat Elevation Table**
+  - Sortable table showing each threat with its implementation, remediation, and rollback elevation requirements. Color-coded by current privilege availability.
 
 
 ---
 
-### 2. 🔧 Notifications Tab
+### 2. 🔧 Notifications – Settings & History
 
 
 **Description:**
@@ -44,29 +56,53 @@ Configure notification preferences per category and view persistent notification
 #### 📝 UI Elements & Data
 
 
-- **Notification Settings**
-  - Toggle notifications on/off for each category: security score changes, advisor updates, network threats, agentic actions, and domain connection status.
+- **Notification Settings Grid**
+  - Toggle notifications on/off for each category: Score, Session, LAN Scan, Advisor, Policy, General, Agentic, and Identity.
 
 - **Notification History**
-  - Persistent, scrollable history of all past notifications with timestamps. Click any notification to deep-link to its related content. Clear history button available.
+  - Persistent, scrollable history of all past notifications with timestamps. Click any notification to deep-link to its related content.
+
+- **Clear History**
+  - Button to clear all notification history entries.
 
 
 ---
 
-### 3. 🔧 Traffic Tab
+### 3. 🔧 Traffic – Network Statistics (Desktop Only)
 
 
 **Description:**
-Embedded network traffic statistics viewer showing packet counts, analyzer status, session stats, and anomaly detection metrics.
+Embedded network traffic statistics viewer showing packet counts, analyzer status, session statistics, and anomaly detection metrics. Only available on desktop platforms (macOS, Windows, Linux).
+
+#### 📝 UI Elements & Data
+
+
+- **Packet Statistics**
+  - Total packets captured, dropped, and processed counts.
+
+- **Analyzer Status**
+  - ML anomaly detector training status, sample counts, and model health.
+
+- **Session Statistics**
+  - Active sessions, historical sessions, and anomaly counts.
 
 
 ---
 
-### 4. 🔧 Debug Tab
+### 4. 🔧 Debug – Real-Time Logs
 
 
 **Description:**
 Real-time debug log viewer with multi-line text selection support. Shows core engine logs, API calls, and system events for troubleshooting.
+
+#### 📝 UI Elements & Data
+
+
+- **Log Viewer**
+  - Scrollable log output with auto-scroll and multi-line text selection.
+
+- **Log Levels**
+  - Color-coded log levels: Error, Warn, Info, Debug, Trace.
 
 ## 📋 Contents
 
