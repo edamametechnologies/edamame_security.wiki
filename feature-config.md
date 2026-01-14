@@ -32,6 +32,19 @@ Config
 **Description:**
 Displays app version, build info, device ID, IP addresses, threat model version, and elevation status. Shows detailed threat elevation requirements table.
 
+
+---
+
+<div align="center">
+
+![Info – App & System Status](images/07_config_info.png)
+
+*Screenshot of Info – App & System Status*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -52,6 +65,19 @@ Displays app version, build info, device ID, IP addresses, threat model version,
 
 **Description:**
 Configure notification preferences per category and view persistent notification history with deep linking support.
+
+
+---
+
+<div align="center">
+
+![Notifications – Settings & History](images/07_config_notifications.png)
+
+*Screenshot of Notifications – Settings & History*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 
@@ -74,6 +100,19 @@ Configure notification preferences per category and view persistent notification
 **Description:**
 Embedded network traffic statistics viewer showing packet counts, analyzer status, session statistics, and anomaly detection metrics. Only available on desktop platforms (macOS, Windows, Linux).
 
+
+---
+
+<div align="center">
+
+![Traffic – Network Statistics (Desktop Only)](images/07_config_traffic.png)
+
+*Screenshot of Traffic – Network Statistics (Desktop Only)*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -94,6 +133,19 @@ Embedded network traffic statistics viewer showing packet counts, analyzer statu
 
 **Description:**
 Real-time debug log viewer with multi-line text selection support. Shows core engine logs, API calls, and system events for troubleshooting.
+
+
+---
+
+<div align="center">
+
+![Debug – Real-Time Logs](images/07_config_debug.png)
+
+*Screenshot of Debug – Real-Time Logs*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 

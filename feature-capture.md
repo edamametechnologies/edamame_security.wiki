@@ -32,6 +32,19 @@ Network Traffic Analysis
 **Description:**
 Animated sunburst diagram showing real-time network connections organized by domain, protocol, and geography. Visual representation of traffic patterns and anomalies.
 
+
+---
+
+<div align="center">
+
+![Sunburst – Live Traffic Visualization](images/06_capture_sunburst.png)
+
+*Screenshot of Sunburst – Live Traffic Visualization*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -67,7 +80,7 @@ Sortable table view of all network sessions with detailed connection information
 
 <div align="center">
 
-![Sessions – Connection Details Table](images/07_capture_sessions.png)
+![Sessions – Connection Details Table](images/06_capture_sessions.png)
 
 *Screenshot of Sessions – Connection Details Table*
 
@@ -141,7 +154,7 @@ Chronological timeline of all captured sessions and detected anomalies. Review h
 
 <div align="center">
 
-![History – Session & Anomaly Timeline](images/07_capture_history.png)
+![History – Session & Anomaly Timeline](images/06_capture_history.png)
 
 *Screenshot of History – Session & Anomaly Timeline*
 

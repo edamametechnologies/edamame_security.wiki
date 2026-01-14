@@ -33,6 +33,19 @@ Security Posture & Threats
 **Description:**
 Comprehensive security assessment that evaluates your workstation across five critical domains: Network Security, System Integrity, Services Configuration, Application Security, and Credential Management. Uses industry-standard security frameworks and best practices to generate an overall security score and detailed category breakdowns.
 
+
+---
+
+<div align="center">
+
+![Score – Real‑Time Risk Assessment](images/02_posture_score.png)
+
+*Screenshot of Score – Real‑Time Risk Assessment*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -65,6 +78,19 @@ Comprehensive security assessment that evaluates your workstation across five cr
 
 **Description:**
 Colour‑coded treemap of outstanding threats, ordered by severity and domain.
+
+
+---
+
+<div align="center">
+
+![Active – Unresolved Threats](images/02_posture_active.png)
+
+*Screenshot of Active – Unresolved Threats*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 
@@ -104,7 +130,7 @@ Historical list of fixed threats; provides safe rollback where applicable.
 
 <div align="center">
 
-![Resolved Issues – Rollback Available](images/06_posture_inactive.png)
+![Resolved Issues – Rollback Available](images/02_posture_inactive.png)
 
 *Screenshot of Resolved Issues – Rollback Available*
 
@@ -138,7 +164,7 @@ Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, mar
 
 <div align="center">
 
-![Compliance Auditing – Standards Alignment](images/06_posture_compliance.png)
+![Compliance Auditing – Standards Alignment](images/02_posture_compliance.png)
 
 *Screenshot of Compliance Auditing – Standards Alignment*
 
@@ -172,7 +198,7 @@ History of your score evolution, threats handled and automatic fixes over time.
 
 <div align="center">
 
-![Security History – Score & Remediation Timeline](images/06_posture_history.png)
+![Security History – Score & Remediation Timeline](images/02_posture_history.png)
 
 *Screenshot of Security History – Score & Remediation Timeline*
 

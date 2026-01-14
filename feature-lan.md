@@ -37,6 +37,19 @@ Real-time radar visualization showing all discovered devices on your network. De
 
 ---
 
+<div align="center">
+
+![Radar – Interactive Device Visualization](images/04_lan_radar.png)
+
+*Screenshot of Radar – Interactive Device Visualization*
+
+</div>
+
+---
+
+
+---
+
 ### 2. 🔧 Table – Device List View
 
 
