@@ -9,8 +9,8 @@ Network Traffic Analysis
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Sunburst – Live Traffic Visualization](#1--sunburst--live-traffic-visualization)
 		* [2. 🔧 Sessions – Connection Details Table](#2--sessions--connection-details-table)
-		* [3. 🔧 Processes – Per‑App Network Activity](#3--processes--perapp-network-activity)
-		* [4. 🔧 History – Session & Anomaly Timeline](#4--history--session--anomaly-timeline)
+		* [3. 🔧 Processes – Per-Application Traffic](#3--processes--per-application-traffic)
+		* [4. 🔧 History – Session Timeline](#4--history--session-timeline)
 	* [📋 Contents](#-contents)
 
 ---
@@ -21,7 +21,7 @@ Network Traffic Analysis
 
 
 > **Overview**
-> Real‑time packet capture with ML anomaly detection and process‑level insight. Desktop only feature requiring helper daemon for elevated privileges.
+> Real-time packet capture inspired by Wireshark with ML-based anomaly detection (Extended Isolation Forest) and process-level attribution. Desktop-only feature requiring EDAMAME Helper for elevated privileges. Visualize network connections in real-time, identify suspicious traffic patterns, and enforce whitelist/blacklist policies for CI/CD security gates.
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Network Traffic Analysis
 
 
 **Description:**
-Animated sunburst diagram showing real-time network connections organized by domain, protocol, and geography. Visual representation of traffic patterns and anomalies.
+Animated sunburst diagram showing real-time network connections organized by domain, protocol, and destination. Visual representation of traffic patterns with color-coding for normal (green), suspicious (orange), and anomalous (red) connections. Filter by protocol (TCP/UDP) and direction (inbound/outbound).
 
 
 ---
@@ -48,23 +48,14 @@ Animated sunburst diagram showing real-time network connections organized by dom
 #### 📝 UI Elements & Data
 
 
-- **Start / Stop Capture**
-  - Toggles the packet‑capture engine and live visualisation.
+- **Start/Stop Capture**
+  - Toggle packet capture on/off. Requires EDAMAME Helper daemon for elevated privileges (automatic on macOS/Linux, optional on Windows). On Windows, also requires Npcap installation for traffic capture capability.
 
-- **Capture Status**
-  - Indicator showing RUNNING or PAUSED with timestamp.
+- **ML Anomaly Detection – Extended Isolation Forest**
+  - Machine learning-based anomaly detection using Extended Isolation Forest algorithm. Analyzes 12 dimensions: process hash, duration, bytes, packets, interarrival timing, traffic ratio, packet size, regularity, rate, missed bytes, segments, and destination port. Flags suspicious (99.5th percentile) and anomalous (99.75th percentile) sessions.
 
-- **Whitelist Name**
-  - Profile against which captured traffic will be compared.
-
-- **ML Anomaly Detection**
-  - Extended Isolation Forest AI flagging suspicious sessions in real time.
-
-- **Session Filters**
-  - Toggle UDP/TCP, inbound/outbound, Normal/Suspicious/Abnormal criticality levels.
-
-- **Traffic Stats**
-  - Totals for inbound, outbound and session count.
+- **Whitelist Profiles – Expected Traffic**
+  - Configure whitelist profiles defining expected network traffic. Sessions not matching whitelist rules are flagged as exceptions. Use built-in profiles or create custom whitelists for CI/CD security gates. Whitelist conformance can be checked programmatically via EDAMAME Posture CLI.
 
 
 ---
@@ -73,7 +64,7 @@ Animated sunburst diagram showing real-time network connections organized by dom
 
 
 **Description:**
-Sortable table view of all network sessions with detailed connection information including source/destination, protocol, bytes transferred, and security assessment.
+Sortable table view of all network sessions with detailed connection information: source/destination IP and port, protocol (TCP/UDP), bytes transferred, ASN/organization, DNS domain, TLS info, and criticality assessment. Click any session for full details including process attribution.
 
 
 ---
@@ -91,88 +82,55 @@ Sortable table view of all network sessions with detailed connection information
 #### 📝 UI Elements & Data
 
 
-- **Network Sessions List**
-  - Sortable table of every active or recently captured session.
+- **Session Details – Deep Inspection**
+  - Detailed card showing full session information: DNS lookup results, TLS certificate details, ASN organization and country, geolocation, and process attribution (PID, process name, path, command line). Available on Linux via eBPF or netstat fallback.
 
-- **Session Details Card**
-  - Detailed card exposing DNS, TLS, ASN, geolocation, and process information for a selected session.
-
-- **Session Criticality**
-  - Colour badge: green normal, orange suspicious, red abnormal.
-
-- **Dismiss Session**
-  - Add dismiss rule by session, port, or process to filter from future alerts.
+- **Dismiss – Mark Session as Safe**
+  - Mark a flagged session as safe. Choose to dismiss by specific session, by port, or by process to create persistent dismissal rules. Dismissed sessions stop contributing to alerts. Undismiss anytime to restore monitoring.
 
 
 ---
 
-### 3. 🔧 Processes – Per‑App Network Activity
+### 3. 🔧 Processes – Per-Application Traffic
 
 
 **Description:**
-Hierarchical view showing network activity grouped by process. See which applications are generating traffic, their connection counts, and bandwidth usage.
+Hierarchical view of network activity grouped by process. See which applications are generating traffic, their connection counts, and bandwidth usage. Expand each process to see its individual network sessions. Great for identifying unexpected network activity from specific applications.
 
 
 ---
 
 <div align="center">
 
-![Processes – Per‑App Network Activity](images/07_capture_processes.png)
+![Processes – Per-Application Traffic](images/07_capture_processes.png)
 
-*Screenshot of Processes – Per‑App Network Activity*
+*Screenshot of Processes – Per-Application Traffic*
 
 </div>
 
 ---
 
-#### 📝 UI Elements & Data
-
-
-- **Process Tree**
-  - Expandable tree of processes with their child sessions.
-
-- **Process Name**
-  - Human‑readable application or binary name.
-
-- **Bandwidth Usage**
-  - Total inbound/outbound bytes for each process.
-
-- **Connection Count**
-  - How many sessions the process opened during capture.
-
 
 ---
 
-### 4. 🔧 History – Session & Anomaly Timeline
+### 4. 🔧 History – Session Timeline
 
 
 **Description:**
-Chronological timeline of all captured sessions and detected anomalies. Review historical network activity and security events.
+Chronological timeline of all captured sessions and detected anomalies. Review historical network activity, search by domain/ASN/process/criticality, and investigate security events. Sessions are retained based on activity and connection retention timeouts.
 
 
 ---
 
 <div align="center">
 
-![History – Session & Anomaly Timeline](images/06_capture_history.png)
+![History – Session Timeline](images/06_capture_history.png)
 
-*Screenshot of History – Session & Anomaly Timeline*
+*Screenshot of History – Session Timeline*
 
 </div>
 
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Session Timeline**
-  - Scrollable timeline of historical sessions with drill‑down to session details.
-
-- **Anomaly Log**
-  - Log of every suspicious/abnormal detection with timestamp and disposition.
-
-- **History Search & Filter**
-  - Find specific sessions by domain, ASN, process name, or criticality.
 
 ## 📋 Contents
 

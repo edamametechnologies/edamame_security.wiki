@@ -1,15 +1,15 @@
 
-Config
-======
+Configuration & Settings
+========================
 
 
 
 
-* [🔐 Config](#-config)
+* [🔐 Configuration & Settings](#-configuration--settings)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 		* [2. 🔧 Notifications – Settings & History](#2--notifications--settings--history)
-		* [3. 🔧 Traffic – Network Statistics (Desktop Only)](#3--traffic--network-statistics-desktop-only)
+		* [3. 🔧 Traffic – Network Statistics (Desktop)](#3--traffic--network-statistics-desktop)
 		* [4. 🔧 Debug – Real-Time Logs](#4--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
@@ -17,11 +17,11 @@ Config
 
 ![Feature: config](https://img.shields.io/badge/Feature%3A%20config-blue)
 
-# 🔐 Config
+# 🔐 Configuration & Settings
 
 
 > **Overview**
-> Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics (desktop only), and debug logging.
+> Centralized app configuration hub providing access to version info, notification settings with persistent history and deep linking, network traffic statistics (desktop only), and debug logging. Customize notification preferences per category and view complete notification history.
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Config
 
 
 **Description:**
-Displays app version, build info, device ID, IP addresses, threat model version, and elevation status. Shows detailed threat elevation requirements table.
+Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat model version, and elevation status. Shows detailed threat elevation requirements table indicating which threats require admin privileges, full disk access, or helper daemon for detection and remediation.
 
 
 ---
@@ -48,14 +48,11 @@ Displays app version, build info, device ID, IP addresses, threat model version,
 #### 📝 UI Elements & Data
 
 
-- **Device Information**
-  - Device ID, IPv4/IPv6 addresses, app version, and store/standalone status.
+- **Elevation Requirements – Privilege Levels**
+  - Sortable table showing each threat with its implementation, remediation, and rollback elevation requirements (user, admin, system). Color-coded by current privilege availability—shows which threats can be detected and remediated with your current permissions.
 
-- **Agent State**
-  - Shows helper enabled status, admin privileges, full disk access, and global preferences elevation.
-
-- **Threat Elevation Table**
-  - Sortable table showing each threat with its implementation, remediation, and rollback elevation requirements. Color-coded by current privilege availability.
+- **Agent State – Helper & Permissions**
+  - Shows EDAMAME Helper daemon status (running/stopped/version), admin privileges availability, full disk access status (macOS), and global preferences elevation. Guides you through enabling required permissions for full functionality.
 
 
 ---
@@ -64,7 +61,7 @@ Displays app version, build info, device ID, IP addresses, threat model version,
 
 
 **Description:**
-Configure notification preferences per category and view persistent notification history with deep linking support.
+Configure notification preferences per category (Score, Session, LAN Scan, Advisor, Policy, General, Agentic, Identity) and view persistent notification history with timestamps. Click any historical notification to deep-link to its related content. Clear history button to remove all entries.
 
 
 ---
@@ -82,48 +79,33 @@ Configure notification preferences per category and view persistent notification
 #### 📝 UI Elements & Data
 
 
-- **Notification Settings Grid**
-  - Toggle notifications on/off for each category: Score, Session, LAN Scan, Advisor, Policy, General, Agentic, and Identity.
+- **Category Toggles – Per-Type Control**
+  - Toggle notifications on/off for each category: Score (security score changes), Session (anomalous/blacklisted traffic), LAN Scan (new devices), Advisor (todo updates), Policy (compliance changes), General (rate limits), Agentic (AI actions), Identity (credential breaches).
 
-- **Notification History**
-  - Persistent, scrollable history of all past notifications with timestamps. Click any notification to deep-link to its related content.
-
-- **Clear History**
-  - Button to clear all notification history entries.
+- **Notification History – Persistent Log**
+  - Scrollable history of all past notifications with timestamps and category icons. Click any notification to navigate directly to its related content (threat, session, device, breach, action). Persisted across app restarts.
 
 
 ---
 
-### 3. 🔧 Traffic – Network Statistics (Desktop Only)
+### 3. 🔧 Traffic – Network Statistics (Desktop)
 
 
 **Description:**
-Embedded network traffic statistics viewer showing packet counts, analyzer status, session statistics, and anomaly detection metrics. Only available on desktop platforms (macOS, Windows, Linux).
+Embedded network traffic statistics showing packet counts (captured, dropped, processed), ML analyzer training status and health, session statistics (active, historical, anomalous), and capture pipeline metrics. Desktop platforms only (macOS, Windows, Linux).
 
 
 ---
 
 <div align="center">
 
-![Traffic – Network Statistics (Desktop Only)](images/07_config_traffic.png)
+![Traffic – Network Statistics (Desktop)](images/07_config_traffic.png)
 
-*Screenshot of Traffic – Network Statistics (Desktop Only)*
+*Screenshot of Traffic – Network Statistics (Desktop)*
 
 </div>
 
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Packet Statistics**
-  - Total packets captured, dropped, and processed counts.
-
-- **Analyzer Status**
-  - ML anomaly detector training status, sample counts, and model health.
-
-- **Session Statistics**
-  - Active sessions, historical sessions, and anomaly counts.
 
 
 ---
@@ -132,7 +114,7 @@ Embedded network traffic statistics viewer showing packet counts, analyzer statu
 
 
 **Description:**
-Real-time debug log viewer with multi-line text selection support. Shows core engine logs, API calls, and system events for troubleshooting.
+Real-time debug log viewer with color-coded log levels (Error, Warn, Info, Debug, Trace). Multi-line text selection support for copying log output. Shows core engine logs, API calls, and system events for troubleshooting. Useful for diagnosing issues and reporting bugs.
 
 
 ---
@@ -146,15 +128,6 @@ Real-time debug log viewer with multi-line text selection support. Shows core en
 </div>
 
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Log Viewer**
-  - Scrollable log output with auto-scroll and multi-line text selection.
-
-- **Log Levels**
-  - Color-coded log levels: Error, Warn, Info, Debug, Trace.
 
 ## 📋 Contents
 

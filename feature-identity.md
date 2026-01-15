@@ -7,7 +7,7 @@ Identity & Credential Security
 
 * [🔐 Identity & Credential Security](#-identity--credential-security)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Credential Leak Monitoring](#1--credential-leak-monitoring)
+		* [1. 🔧 Breach Monitoring – Compromised Credentials](#1--breach-monitoring--compromised-credentials)
 	* [📋 Contents](#-contents)
 
 ---
@@ -18,25 +18,25 @@ Identity & Credential Security
 
 
 > **Overview**
-> Credential‑leak monitoring that tracks breaches across all your professional and personal accounts.
+> Credential leak monitoring powered by HaveIBeenPwned.com integration. Continuously monitors your professional and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your credentials before attackers exploit them.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Credential Leak Monitoring
+### 1. 🔧 Breach Monitoring – Compromised Credentials
 
 
 **Description:**
-Continuously monitors your professional and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your development environment and protect client data access.
+Add email addresses to monitor for data breaches. Each breach shows the affected service, breach date, exposed data types (passwords, tokens, addresses, payment data), and criticality level based on risk. Dismiss handled breaches to clear alerts. Get real-time notifications when new breaches affect your monitored addresses.
 
 
 ---
 
 <div align="center">
 
-![Credential Leak Monitoring](images/03_identity_main.png)
+![Breach Monitoring – Compromised Credentials](images/03_identity_main.png)
 
-*Screenshot of Credential Leak Monitoring*
+*Screenshot of Breach Monitoring – Compromised Credentials*
 
 </div>
 
@@ -45,35 +45,17 @@ Continuously monitors your professional and personal email addresses against kno
 #### 📝 UI Elements & Data
 
 
-- **Monitored Email Addresses**
-  - Sortable list of every address under surveillance with breach counters and status badges.
+- **Monitored Emails – Watch List**
+  - Sortable list of all email addresses under surveillance with breach counters and status badges. Add unlimited professional and personal email addresses. Each email shows total breach count and whether action is needed.
 
-- **Total Breach Count**
-  - Numeric badge showing how many distinct breach incidents affect all monitored emails.
+- **Breach List – Detailed Incidents**
+  - Expandable cards for each detected breach showing: service name, breach date, disclosure date, number of affected accounts globally, exposed data classes, and severity assessment. Click for full details including breach narrative and remediation checklist.
 
-- **Data Breaches List**
-  - Scrollable table of detected breaches with columns for service, breach date and criticality.
+- **Remediation Guide – AI-Powered Steps**
+  - AI-generated remediation steps for each breach: reset passwords on affected service and anywhere you reused it, enable MFA/2FA, revoke active sessions, check for unauthorized access, watch for phishing attempts. Context-aware recommendations based on exposed data types.
 
-- **Breach Details Panel**
-  - Expandable card revealing attack narrative, data exposed, and remediation checklist.
-
-- **Breach Criticality Level**
-  - Colour badge (red = high, orange = medium, yellow = low) based on data sensitivity and password reuse risk.
-
-- **Compromised Data Classes**
-  - Chip list of leaked fields: passwords, tokens, addresses, payment data, etc.
-
-- **Breach Date**
-  - Shows both occurrence and public‑disclosure dates when available.
-
-- **Affected Accounts**
-  - Number of user records compromised in the breach (rounded if dataset is massive).
-
-- **Dismiss Breach**
-  - Marks the incident as acknowledged and hides its alert badge until new evidence appears.
-
-- **Breach Remediation Guide**
-  - AI‑generated steps: reset passwords, enable MFA, revoke sessions, watch for phishing.
+- **Dismiss – Mark as Handled**
+  - Mark a breach as acknowledged and handled. The breach remains in history but stops contributing to alert counts and security score impact. Undismiss anytime if you need to revisit the breach.
 
 ## 📋 Contents
 

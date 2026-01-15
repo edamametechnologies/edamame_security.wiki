@@ -7,11 +7,11 @@ Security Posture & Threats
 
 * [🔐 Security Posture & Threats](#-security-posture--threats)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Score – Real‑Time Risk Assessment](#1--score--realtime-risk-assessment)
+		* [1. 🔧 Score – Multi-Dimensional Security Assessment](#1--score--multi-dimensional-security-assessment)
 		* [2. 🔧 Active – Unresolved Threats](#2--active--unresolved-threats)
-		* [3. 🔧 Resolved Issues – Rollback Available](#3--resolved-issues--rollback-available)
-		* [4. 🔧 Compliance Auditing – Standards Alignment](#4--compliance-auditing--standards-alignment)
-		* [5. 🔧 Security History – Score & Remediation Timeline](#5--security-history--score--remediation-timeline)
+		* [3. 🔧 Resolved – Remediation History](#3--resolved--remediation-history)
+		* [4. 🔧 Compliance – Framework Alignment](#4--compliance--framework-alignment)
+		* [5. 🔧 History – Score & Remediation Timeline](#5--history--score--remediation-timeline)
 	* [📋 Contents](#-contents)
 
 ---
@@ -22,25 +22,25 @@ Security Posture & Threats
 
 
 > **Overview**
-> Comprehensive security assessment engine that evaluates your workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your endpoints without disrupting development workflows.
+> Comprehensive security assessment engine that evaluates your workstation against industry best practices (CIS Benchmarks) and compliance frameworks (SOC 2, ISO 27001, PCI-DSS, HIPAA). Provides real-time threat detection with severity-based prioritization, one-click automated remediation, and complete rollback capability. All 400+ security checks are documented with technical explanations.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Score – Real‑Time Risk Assessment
+### 1. 🔧 Score – Multi-Dimensional Security Assessment
 
 
 **Description:**
-Comprehensive security assessment that evaluates your workstation across five critical domains: Network Security, System Integrity, Services Configuration, Application Security, and Credential Management. Uses industry-standard security frameworks and best practices to generate an overall security score and detailed category breakdowns.
+Your security score broken down across five critical domains: Network Security (firewall, open ports, traffic), System Integrity (OS hardening, encryption, updates), System Services (privileged processes, background services), Applications (patch status, sandbox restrictions), and Credentials (password strength, MFA, breach exposure). Each domain score contributes to your overall rating based on EDAMAME's threat model weightings.
 
 
 ---
 
 <div align="center">
 
-![Score – Real‑Time Risk Assessment](images/02_posture_score.png)
+![Score – Multi-Dimensional Security Assessment](images/02_posture_score.png)
 
-*Screenshot of Score – Real‑Time Risk Assessment*
+*Screenshot of Score – Multi-Dimensional Security Assessment*
 
 </div>
 
@@ -49,26 +49,23 @@ Comprehensive security assessment that evaluates your workstation across five cr
 #### 📝 UI Elements & Data
 
 
-- **Overall Security Score**
-  - Score combining all categories with weightings from the EDAMAME threat model.
-
-- **Star Rating**
-  - Five‑star visual equivalent of the numeric posture score.
+- **Overall Score – 0 to 5 Stars**
+  - Your combined security score as a star rating (0-5). Based on weighted averages of all security domains using the EDAMAME threat model. A score of 4+ stars indicates strong security posture; below 3 stars requires attention.
 
 - **Network Security Score**
-  - Risk score related to open ports, unusual traffic and device exposure.
+  - Evaluates firewall configuration, response to ping, open ports exposure, VPN usage, and network-level attack surface. Includes checks for Wi-Fi security and network isolation.
 
 - **System Integrity Score**
-  - Evaluates OS hardening, encryption, security stack status and critical configuration.
+  - Assesses OS hardening (SIP, Secure Boot), disk encryption (FileVault, BitLocker), security software status (XProtect, Windows Defender), automatic updates, and critical system configuration. Platform-specific checks for macOS, Windows, and Linux.
 
 - **System Services Score**
-  - Looks at privileged/background services and their security footprint.
+  - Analyzes privileged and background services running on your system. Checks for unnecessary services, proper service isolation, and potential security implications of running processes.
 
 - **Applications Security Score**
-  - Checks app patch status and sandbox restrictions.
+  - Verifies application patch status, code signing, sandbox restrictions, and browser security settings. Checks for known vulnerable software versions and recommends updates.
 
 - **Credentials Security Score**
-  - Assesses password strength, MFA usage and breach exposure.
+  - Evaluates password manager usage, MFA/2FA configuration, credential storage security, and breach exposure status. Integrates with identity breach monitoring to detect compromised credentials.
 
 
 ---
@@ -77,7 +74,7 @@ Comprehensive security assessment that evaluates your workstation across five cr
 
 
 **Description:**
-Colour‑coded treemap of outstanding threats, ordered by severity and domain.
+Visual treemap of all currently active threats, color-coded by severity (Critical=red, High=orange, Medium=yellow, Low=blue) and grouped by security domain. Click any threat to see detailed technical information, risk assessment, and remediation options. Newly detected threats are highlighted with a badge.
 
 
 ---
@@ -95,44 +92,32 @@ Colour‑coded treemap of outstanding threats, ordered by severity and domain.
 #### 📝 UI Elements & Data
 
 
-- **Threat List**
-  - Live enumeration of critical, high, medium and low threats.
+- **Threat Details – Technical Information**
+  - Detailed view of each threat including: technical description, security checks performed, required privileges for detection, compliance framework mappings (CIS, SOC2, ISO27001, PCI-DSS, HIPAA), and platform-specific implementation details.
 
-- **Threat Severity Levels**
-  - Critical, Very‑High, High, Medium, Low – each with colour coding.
+- **One-Click Remediation**
+  - Many threats offer automated remediation—click 'Remediate' to apply the fix automatically. EDAMAME executes platform-specific commands to resolve the issue (e.g., enabling firewall, configuring encryption). All automated fixes can be rolled back.
 
-- **Threat Categories**
-  - Network, System Integrity, Services, Applications, Credentials.
-
-- **View Remediation**
-  - Opens detailed, step‑by‑step guidance or automated remediation to fix the threat where possible.
-
-- **Auto‑Remediate**
-  - Runs a safe, scripted fix of existing threats where possible.
-
-- **Technical Details**
-  - Description, performed checks and required privileges.
-
-- **Newly Active Badge**
-  - Highlights threats that surfaced since the last scan.
+- **Batch Remediation – Fix Multiple Threats**
+  - Automatically remediate all safe, automatable threats at once. EDAMAME identifies which threats can be safely fixed without risking system stability and applies all fixes in sequence.
 
 
 ---
 
-### 3. 🔧 Resolved Issues – Rollback Available
+### 3. 🔧 Resolved – Remediation History
 
 
 **Description:**
-Historical list of fixed threats; provides safe rollback where applicable.
+Historical list of threats that have been remediated or are no longer active. Each resolved threat shows when it was fixed and provides a rollback option to restore the previous state if the fix caused issues. Safe rollback ensures you can experiment with security settings confidently.
 
 
 ---
 
 <div align="center">
 
-![Resolved Issues – Rollback Available](images/02_posture_inactive.png)
+![Resolved – Remediation History](images/02_posture_inactive.png)
 
-*Screenshot of Resolved Issues – Rollback Available*
+*Screenshot of Resolved – Remediation History*
 
 </div>
 
@@ -141,32 +126,26 @@ Historical list of fixed threats; provides safe rollback where applicable.
 #### 📝 UI Elements & Data
 
 
-- **Inactive Threats List**
-  - Threats that have been remediated or are no longer relevant.
-
-- **Rollback**
-  - Restores the previous state before a remediation was applied.
-
-- **Auto‑Rollback**
-  - Automatically reverts multiple remediations if needed.
+- **Rollback – Undo Remediation**
+  - Restore the previous state before a remediation was applied. Useful if a security fix impacts productivity or causes compatibility issues. Not all remediations support rollback—the button is only shown when rollback is available.
 
 
 ---
 
-### 4. 🔧 Compliance Auditing – Standards Alignment
+### 4. 🔧 Compliance – Framework Alignment
 
 
 **Description:**
-Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, marking pass/fail state.
+Maps each security check to compliance frameworks: CIS Level 1 Benchmarks, SOC 2 Type II, ISO 27001/27002, PCI-DSS, HIPAA, and privacy requirements. Filter by framework to see only relevant controls. Each check shows pass/fail status with detailed compliance evidence for audits.
 
 
 ---
 
 <div align="center">
 
-![Compliance Auditing – Standards Alignment](images/02_posture_compliance.png)
+![Compliance – Framework Alignment](images/02_posture_compliance.png)
 
-*Screenshot of Compliance Auditing – Standards Alignment*
+*Screenshot of Compliance – Framework Alignment*
 
 </div>
 
@@ -175,51 +154,30 @@ Maps each security check to frameworks such as CIS L1, ISO 27001/2 or SOC 2, mar
 #### 📝 UI Elements & Data
 
 
-- **Threat Name**
-  - Name of the threat.
-
-- **Tag Prefixes of the threat**
-  - Metadata tags (e.g. ISO, SOC2) used for filtering threat lists.
-
-- **Threat Status**
-  - Indicates whether each threat can be evaluated (grey), pass (green) or fail (red).
+- **Compliance Tags – Framework Filters**
+  - Filter the threat list by compliance framework tags (CIS, SOC2, ISO27001, PCI-DSS, HIPAA, PRIVACY). See at a glance which controls pass or fail for your specific compliance requirements.
 
 
 ---
 
-### 5. 🔧 Security History – Score & Remediation Timeline
+### 5. 🔧 History – Score & Remediation Timeline
 
 
 **Description:**
-History of your score evolution, threats handled and automatic fixes over time.
+Complete timeline of your security posture evolution. Track when threats appeared and were resolved, view remediation and rollback history, and monitor score changes over time. Searchable by date, threat name, or action type.
 
 
 ---
 
 <div align="center">
 
-![Security History – Score & Remediation Timeline](images/02_posture_history.png)
+![History – Score & Remediation Timeline](images/02_posture_history.png)
 
-*Screenshot of Security History – Score & Remediation Timeline*
+*Screenshot of History – Score & Remediation Timeline*
 
 </div>
 
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Remediation Log**
-  - Chronological list of fixes applied (manual or auto).
-
-- **Rollback Log**
-  - Records of each rollback operation and reason.
-
-- **Threat Timeline**
-  - Interactive timeline of threats appearing/resolving.
-
-- **Timeline Search**
-  - Filter history by date, threat, or action type.
 
 ## 📋 Contents
 

@@ -7,7 +7,7 @@ Zero Trust & Compliance
 
 * [🔐 Zero Trust & Compliance](#-zero-trust--compliance)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Domain Connection – Decentralised Trust Layer](#1--domain-connection--decentralised-trust-layer)
+		* [1. 🔧 Domain Connection – Organizational Link](#1--domain-connection--organizational-link)
 		* [2. 🔧 Certify – Shareable Security Proof](#2--certify--shareable-security-proof)
 		* [3. 🔧 Policies – Compliance Status](#3--policies--compliance-status)
 	* [📋 Contents](#-contents)
@@ -20,25 +20,25 @@ Zero Trust & Compliance
 
 
 > **Overview**
-> Zero-trust integration layer that connects your workstation to organizational security policies and compliance frameworks. Enables secure access to corporate resources while maintaining user autonomy. Generates signed compliance reports for ISO27001, SOC2, and other frameworks to prove your device meets security requirements.
+> Zero-trust integration layer connecting your workstation to organizational security policies via EDAMAME Hub (hub.edamame.tech). Continuously report your security posture without compromising privacy to gain access to protected resources (GitHub, Google Workspace, Azure AD, VPNs, firewalls). Generate cryptographically signed compliance reports for third-party validation (employers, partners, auditors).
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Domain Connection – Decentralised Trust Layer
+### 1. 🔧 Domain Connection – Organizational Link
 
 
 **Description:**
-Displays connection state, authenticated user and live policy‑compliance indicators.
+Connect your device to your organization's EDAMAME domain using your user@domain identity and a one-time PIN. Once connected, your security score is continuously reported to the EDAMAME backend, enabling policy-based access control to protected resources without traditional MDM/UEM enrollment.
 
 
 ---
 
 <div align="center">
 
-![Domain Connection – Decentralised Trust Layer](images/05_secured_main.png)
+![Domain Connection – Organizational Link](images/05_secured_main.png)
 
-*Screenshot of Domain Connection – Decentralised Trust Layer*
+*Screenshot of Domain Connection – Organizational Link*
 
 </div>
 
@@ -47,29 +47,11 @@ Displays connection state, authenticated user and live policy‑compliance indic
 #### 📝 UI Elements & Data
 
 
-- **Connection Status**
-  - Shows whether the device is bound to a domain and the current user identity.
+- **Connection Status – Live Indicator**
+  - Shows whether your device is currently connected to a domain, the authenticated user identity, and the last successful communication with EDAMAME Hub. Connection errors are displayed with troubleshooting guidance.
 
-- **User@Domain Input**
-  - Field to specify the account that should be linked to a domain as defined in EDAMAME backend.
-
-- **PIN Code Input**
-  - Enter the one‑time PIN supplied by EDAMAME backend to confirm your identity.
-
-- **Connect**
-  - Initiates continuous reporting of the security score of the device to the EDAMAME backend.
-
-- **Disconnect**
-  - Stop the device from reporting its security score to the EDAMAME backend.
-
-- **Request PIN**
-  - Sends a request to EDAMAME backend for a new onboarding PIN.
-
-- **Last Network Activity**
-  - Timestamp of last network activity.
-
-- **Backend Errors**
-  - Displays any server‑side issues preventing connection.
+- **Request PIN – Onboarding**
+  - Request a new one-time PIN from your organization's EDAMAME administrator. The PIN is sent to your email and validates your identity when connecting your device to the domain.
 
 
 ---
@@ -78,7 +60,7 @@ Displays connection state, authenticated user and live policy‑compliance indic
 
 
 **Description:**
-Generate a signed, tamper‑proof report of your current Security Score for third‑party validation.
+Generate a cryptographically signed, tamper-proof report of your current Security Score for third-party validation. Ideal for proving compliance to employers, clients, or partners. Reports can be verified independently via EDAMAME Hub without revealing sensitive device details.
 
 
 ---
@@ -96,17 +78,11 @@ Generate a signed, tamper‑proof report of your current Security Score for thir
 #### 📝 UI Elements & Data
 
 
-- **Email Address**
-  - Destination address to receive the certification report or verification link.
+- **Get Score Signature – Cryptographic Proof**
+  - Generate a cryptographically signed hash of your current Security Posture Score. The signature can be verified by third parties via EDAMAME Hub to prove your score at a specific point in time.
 
-- **Get Score Signature**
-  - One‑click action to request a cryptographically signed hash of your current Security Posture Score.
-
-- **Request Report**
-  - Trigger the EDAMAME backend to generate a report of compliance evidence and send it to the specified address.
-
-- **Last Report**
-  - Timestamp and status (SUCCESS / FAILED) of the most recent certification request.
+- **Request Report – Compliance Evidence**
+  - Trigger EDAMAME Hub to generate a detailed compliance report (SOC 2, ISO 27001 format) and send it to a specified email address. Reports include security score, compliance check status, and verification links.
 
 
 ---
@@ -115,7 +91,7 @@ Generate a signed, tamper‑proof report of your current Security Score for thir
 
 
 **Description:**
-Live summary of every domain policy with pass/fail badge and remediation hints.
+Live summary of all organizational policies with pass/fail status. Policies are defined by your administrator in EDAMAME Hub and can include minimum score thresholds, required security checks, compliance tags, and resource-specific requirements. Non-compliant policies block access to protected resources.
 
 
 ---
@@ -133,29 +109,11 @@ Live summary of every domain policy with pass/fail badge and remediation hints.
 #### 📝 UI Elements & Data
 
 
-- **Policy List**
-  - Table of organisation‑defined security policies applicable to this device.
+- **Policy List – Requirements Table**
+  - Table showing each policy with its name, description, requirements (minimum score, required checks, compliance tags), and current pass/fail status. Click any policy to see detailed compliance evidence and remediation guidance.
 
-- **Compliance Status**
-  - Pass (green), Fail (red) or Warning (orange) badge for each policy.
-
-- **Policy Requirements**
-  - Human‑readable description of the technical or administrative requirement.
-
-- **Non‑Compliance Reasons**
-  - Explains why a policy failed, with links to relevant posture checks.
-
-- **Minimum Score**
-  - Displays required Security Posture Score threshold (e.g. ≥ 3.5 ★).
-
-- **Security Checks**
-  - Sub‑controls indicating individual pass/fail states.
-
-- **Required Tags**
-  - Labels such as ISO, SOC2, CIS, etc. that must be satisfied for the policy.
-
-- **Policy Provider**
-  - Resource (GitHub, Google Workspace, Azure AD, etc.) for which the policy is enforced.
+- **Resource Providers – Protected Access**
+  - Shows which resources each policy protects: GitHub Enterprise, Google Workspace, Azure AD, VPNs (Tailscale, NetBird), firewalls (Fortinet), and custom integrations. Non-compliant policies result in blocked access to these resources.
 
 ## 📋 Contents
 

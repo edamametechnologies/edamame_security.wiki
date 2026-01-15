@@ -23,30 +23,30 @@ EDAMAME Security - Feature Documentation
 
 ## 🚀 Quick Navigation
 
-1. [Advisor](feature-advisor)
-2. [AI](feature-agentic)
+1. [Security Advisor](feature-advisor)
+2. [AI Assistant](feature-agentic)
 3. [Security Posture & Threats](feature-posture)
 4. [Identity & Credential Security](feature-identity)
-5. [Network Security & Discovery](feature-lan)
+5. [Network Discovery & Security](feature-lan)
 6. [Zero Trust & Compliance](feature-secured)
 7. [Network Traffic Analysis](feature-capture)
-8. [Config](feature-config)
+8. [Configuration & Settings](feature-config)
 
 ---
 
 ## 📋 Feature Details
 
-### Advisor
+### Security Advisor
 
-**Description:** Autonomous security‑posture advisor providing AI‑driven recommendations and one‑click remediations based on real‑time risk assessment.
+**Description:** Your personal security advisor that provides a real-time overview of your workstation's security posture. Get prioritized, actionable recommendations to strengthen your system without impacting productivity. The advisor aggregates intelligence from multiple sources—system threats, network anomalies, identity breaches, and policy compliance—into a single, actionable dashboard.
 
 **Action:** [📖 View Details](feature-advisor)
 
 ---
 
-### AI
+### AI Assistant
 
-**Description:** Intelligent security automation that analyzes and resolves security issues automatically using Large Language Models. Features two dedicated subtabs: Agent for automated security management with Cloud LLM or your own API keys, and MCP Server for external AI tool integration.
+**Description:** Intelligent security automation that analyzes and resolves security issues using Large Language Models (LLMs). Features two subtabs: Agent for automated security management with Cloud LLM or your own API keys (Claude, OpenAI, Ollama), and MCP Server for external AI tool integration with Claude Desktop or custom workflows. Every action is transactional and reversible—remediate/rollback, dismiss/undismiss—enabling confident automation with undo capability.
 
 **Action:** [📖 View Details](feature-agentic)
 
@@ -54,7 +54,7 @@ EDAMAME Security - Feature Documentation
 
 ### Security Posture & Threats
 
-**Description:** Comprehensive security assessment engine that evaluates your workstation against industry best practices and compliance frameworks. Provides real-time threat detection, vulnerability analysis, and automated hardening recommendations to secure your endpoints without disrupting development workflows.
+**Description:** Comprehensive security assessment engine that evaluates your workstation against industry best practices (CIS Benchmarks) and compliance frameworks (SOC 2, ISO 27001, PCI-DSS, HIPAA). Provides real-time threat detection with severity-based prioritization, one-click automated remediation, and complete rollback capability. All 400+ security checks are documented with technical explanations.
 
 **Action:** [📖 View Details](feature-posture)
 
@@ -62,15 +62,15 @@ EDAMAME Security - Feature Documentation
 
 ### Identity & Credential Security
 
-**Description:** Credential‑leak monitoring that tracks breaches across all your professional and personal accounts.
+**Description:** Credential leak monitoring powered by HaveIBeenPwned.com integration. Continuously monitors your professional and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your credentials before attackers exploit them.
 
 **Action:** [📖 View Details](feature-identity)
 
 ---
 
-### Network Security & Discovery
+### Network Discovery & Security
 
-**Description:** Advanced network scanning and device discovery tool that identifies all devices on your network. Uses NMAP-inspired scanning techniques with AI-powered risk analysis to detect vulnerable devices, open ports, and potential security misconfigurations that could compromise your environment.
+**Description:** Advanced network scanning inspired by Nmap that identifies all devices on your network. Uses multiple discovery techniques (ICMP, ARP, mDNS, TCP/UDP port scanning) with AI-powered risk analysis to detect vulnerable devices, open services, and potential security misconfigurations. Community sharing enables device metadata exchange between EDAMAME users on the same network.
 
 **Action:** [📖 View Details](feature-lan)
 
@@ -78,7 +78,7 @@ EDAMAME Security - Feature Documentation
 
 ### Zero Trust & Compliance
 
-**Description:** Zero-trust integration layer that connects your workstation to organizational security policies and compliance frameworks. Enables secure access to corporate resources while maintaining user autonomy. Generates signed compliance reports for ISO27001, SOC2, and other frameworks to prove your device meets security requirements.
+**Description:** Zero-trust integration layer connecting your workstation to organizational security policies via EDAMAME Hub (hub.edamame.tech). Continuously report your security posture without compromising privacy to gain access to protected resources (GitHub, Google Workspace, Azure AD, VPNs, firewalls). Generate cryptographically signed compliance reports for third-party validation (employers, partners, auditors).
 
 **Action:** [📖 View Details](feature-secured)
 
@@ -86,15 +86,15 @@ EDAMAME Security - Feature Documentation
 
 ### Network Traffic Analysis
 
-**Description:** Real‑time packet capture with ML anomaly detection and process‑level insight. Desktop only feature requiring helper daemon for elevated privileges.
+**Description:** Real-time packet capture inspired by Wireshark with ML-based anomaly detection (Extended Isolation Forest) and process-level attribution. Desktop-only feature requiring EDAMAME Helper for elevated privileges. Visualize network connections in real-time, identify suspicious traffic patterns, and enforce whitelist/blacklist policies for CI/CD security gates.
 
 **Action:** [📖 View Details](feature-capture)
 
 ---
 
-### Config
+### Configuration & Settings
 
-**Description:** Centralized app configuration and system information hub. Provides access to version info, notification settings with persistent history, network traffic statistics (desktop only), and debug logging.
+**Description:** Centralized app configuration hub providing access to version info, notification settings with persistent history and deep linking, network traffic statistics (desktop only), and debug logging. Customize notification preferences per category and view complete notification history.
 
 **Action:** [📖 View Details](feature-config)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1768482587.1339657
+- **Last Updated:** 1768483468.101335
 
 ---
 
