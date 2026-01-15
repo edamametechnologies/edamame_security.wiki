@@ -30,6 +30,19 @@ AI
 **Description:**
 Automated security todo processing with two containers: Settings (action controls, Cloud LLM sign-in, own LLM configuration) and History (complete action audit trail). Supports 'Do It For Me' (fully automatic), 'Analyze & Recommend' (review before execution), and scheduled automation with auto-confirm options.
 
+
+---
+
+<div align="center">
+
+![Agent – Automated Security Management](images/00_agentic_agent.png)
+
+*Screenshot of Agent – Automated Security Management*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -68,6 +81,19 @@ Automated security todo processing with two containers: Settings (action control
 
 **Description:**
 Dedicated subtab for MCP (Model Context Protocol) server management. Start/stop the localhost server, generate PSK authentication keys, and get integration instructions for external AI tools like Claude Desktop.
+
+
+---
+
+<div align="center">
+
+![MCP Server – External AI Integration](images/00_agentic_mcp_server.png)
+
+*Screenshot of MCP Server – External AI Integration*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 
