@@ -30,7 +30,7 @@ Configuration & Settings
 
 
 **Description:**
-Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat model version, and elevation status. Shows detailed threat elevation requirements table indicating which threats require admin privileges, full disk access, or helper daemon for detection and remediation.
+Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat model version, and elevation status. Shows detailed threat elevation requirements table indicating which threats require admin privileges, full disk access, or helper daemon for detection and remediation. On desktop, clicking a threat in the elevation table opens a detail pane showing remediation options.
 
 
 ---
