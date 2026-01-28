@@ -81,9 +81,11 @@ Visual treemap of all currently active threats, color-coded by severity (Critica
 
 <div align="center">
 
-![Active – Unresolved Threats](images/02_posture_active.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Active – Unresolved Threats - List](images/02_posture_active.png) | ![Active – Unresolved Threats - Detail](images/02_posture_active_selected.png) |
 
-*Screenshot of Active – Unresolved Threats*
+*Screenshot of Active – Unresolved Threats - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -115,9 +117,11 @@ Historical list of threats that have been remediated or are no longer active. Ea
 
 <div align="center">
 
-![Resolved – Remediation History](images/02_posture_inactive.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Resolved – Remediation History - List](images/02_posture_inactive.png) | ![Resolved – Remediation History - Detail](images/02_posture_inactive_selected.png) |
 
-*Screenshot of Resolved – Remediation History*
+*Screenshot of Resolved – Remediation History - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -143,9 +147,11 @@ Maps each security check to compliance frameworks: CIS Level 1 Benchmarks, SOC 2
 
 <div align="center">
 
-![Compliance – Framework Alignment](images/02_posture_compliance.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Compliance – Framework Alignment - List](images/02_posture_compliance.png) | ![Compliance – Framework Alignment - Detail](images/02_posture_compliance_selected.png) |
 
-*Screenshot of Compliance – Framework Alignment*
+*Screenshot of Compliance – Framework Alignment - Multi-pane layout showing list and detail views*
 
 </div>
 

@@ -34,9 +34,11 @@ Add email addresses to monitor for data breaches. Each breach shows the affected
 
 <div align="center">
 
-![Breach Monitoring – Compromised Credentials](images/03_identity_main.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Breach Monitoring – Compromised Credentials - List](images/03_identity_main.png) | ![Breach Monitoring – Compromised Credentials - Detail](images/03_identity_main_selected.png) |
 
-*Screenshot of Breach Monitoring – Compromised Credentials*
+*Screenshot of Breach Monitoring – Compromised Credentials - Multi-pane layout showing list and detail views*
 
 </div>
 

@@ -37,9 +37,11 @@ Animated sunburst diagram showing real-time network connections organized by dom
 
 <div align="center">
 
-![Sunburst – Live Traffic Visualization](images/06_capture_sunburst.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Sunburst – Live Traffic Visualization - List](images/06_capture_sunburst.png) | ![Sunburst – Live Traffic Visualization - Detail](images/06_capture_sunburst_selected.png) |
 
-*Screenshot of Sunburst – Live Traffic Visualization*
+*Screenshot of Sunburst – Live Traffic Visualization - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -71,9 +73,11 @@ Sortable table view of all network sessions with detailed connection information
 
 <div align="center">
 
-![Sessions – Connection Details Table](images/06_capture_sessions.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Sessions – Connection Details Table - List](images/06_capture_sessions.png) | ![Sessions – Connection Details Table - Detail](images/06_capture_sessions_selected.png) |
 
-*Screenshot of Sessions – Connection Details Table*
+*Screenshot of Sessions – Connection Details Table - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -102,7 +106,7 @@ Hierarchical view of network activity grouped by process. See which applications
 
 <div align="center">
 
-![Processes – Per-Application Traffic](images/07_capture_processes.png)
+![Processes – Per-Application Traffic](images/06_capture_processes.png)
 
 *Screenshot of Processes – Per-Application Traffic*
 
@@ -124,9 +128,11 @@ Chronological timeline of all captured sessions and detected anomalies. Review h
 
 <div align="center">
 
-![History – Session Timeline](images/06_capture_history.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![History – Session Timeline - List](images/06_capture_history.png) | ![History – Session Timeline - Detail](images/06_capture_history_selected.png) |
 
-*Screenshot of History – Session Timeline*
+*Screenshot of History – Session Timeline - Multi-pane layout showing list and detail views*
 
 </div>
 

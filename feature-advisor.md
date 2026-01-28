@@ -35,9 +35,11 @@ The central security dashboard displaying your current security score (0-5 stars
 
 <div align="center">
 
-![Dashboard – Real-Time Security Overview](images/01_advisor_main.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Dashboard – Real-Time Security Overview - List](images/01_advisor_main.png) | ![Dashboard – Real-Time Security Overview - Detail](images/01_advisor_main_selected.png) |
 
-*Screenshot of Dashboard – Real-Time Security Overview*
+*Screenshot of Dashboard – Real-Time Security Overview - Multi-pane layout showing list and detail views*
 
 </div>
 

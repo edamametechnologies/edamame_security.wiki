@@ -11,7 +11,7 @@ Network Discovery & Security
 		* [2. 🔧 Table – Sortable Device List](#2--table--sortable-device-list)
 		* [3. 🔧 Detailed – Comprehensive Device Cards](#3--detailed--comprehensive-device-cards)
 		* [4. 🔧 Networks – Connection History](#4--networks--connection-history)
-		* [5. 🔧 Devices – Historical Timeline](#5--devices--historical-timeline)
+		* [5. 🔧 Events – Device Activity Timeline](#5--events--device-activity-timeline)
 		* [6. 🔧 Discovery Features – How Scanning Works](#6--discovery-features--how-scanning-works)
 	* [📋 Contents](#-contents)
 
@@ -39,9 +39,11 @@ Real-time radar visualization showing all discovered devices positioned by netwo
 
 <div align="center">
 
-![Radar – Interactive Device Map](images/04_lan_radar.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Radar – Interactive Device Map - List](images/04_lan_radar.png) | ![Radar – Interactive Device Map - Detail](images/04_lan_radar_selected.png) |
 
-*Screenshot of Radar – Interactive Device Map*
+*Screenshot of Radar – Interactive Device Map - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -61,9 +63,11 @@ Sortable table view with columns for IP address, hostname, MAC address (with ven
 
 <div align="center">
 
-![Table – Sortable Device List](images/04_lan_table.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Table – Sortable Device List - List](images/04_lan_table.png) | ![Table – Sortable Device List - Detail](images/04_lan_table_selected.png) |
 
-*Screenshot of Table – Sortable Device List*
+*Screenshot of Table – Sortable Device List - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -83,9 +87,11 @@ Expanded card view showing comprehensive information for each device: all open p
 
 <div align="center">
 
-![Detailed – Comprehensive Device Cards](images/04_lan_detailed.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Detailed – Comprehensive Device Cards - List](images/04_lan_detailed.png) | ![Detailed – Comprehensive Device Cards - Detail](images/04_lan_detailed_selected.png) |
 
-*Screenshot of Detailed – Comprehensive Device Cards*
+*Screenshot of Detailed – Comprehensive Device Cards - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -116,20 +122,22 @@ Historical timeline of all networks you've connected to, with device counts, sca
 
 ---
 
-### 5. 🔧 Devices – Historical Timeline
+### 5. 🔧 Events – Device Activity Timeline
 
 
 **Description:**
-Historical timeline of all devices ever seen across all networks. Track when devices first appeared, when they were last seen, and any changes over time. Delete individual device records from history. Customize device names for easier identification.
+Historical timeline of all device events across all networks. Track when devices first appeared, when they were last seen, and any changes over time. Delete individual device records from history. Customize device names for easier identification.
 
 
 ---
 
 <div align="center">
 
-![Devices – Historical Timeline](images/04_lan_devices.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Events – Device Activity Timeline - List](images/04_lan_events.png) | ![Events – Device Activity Timeline - Detail](images/04_lan_events_selected.png) |
 
-*Screenshot of Devices – Historical Timeline*
+*Screenshot of Events – Device Activity Timeline - Multi-pane layout showing list and detail views*
 
 </div>
 

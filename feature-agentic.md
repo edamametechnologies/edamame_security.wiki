@@ -35,9 +35,11 @@ Automated security todo processing powered by LLM analysis. Choose between 'Do I
 
 <div align="center">
 
-![Agent – AI-Powered Security Automation](images/00_agentic_agent.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Agent – AI-Powered Security Automation - List](images/00_ai_agent.png) | ![Agent – AI-Powered Security Automation - Detail](images/00_ai_agent_selected.png) |
 
-*Screenshot of Agent – AI-Powered Security Automation*
+*Screenshot of Agent – AI-Powered Security Automation - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -84,7 +86,7 @@ Model Context Protocol (MCP) server for integrating EDAMAME with external AI too
 
 <div align="center">
 
-![MCP Server – External AI Integration](images/00_agentic_mcp_server.png)
+![MCP Server – External AI Integration](images/00_ai_mcp_server.png)
 
 *Screenshot of MCP Server – External AI Integration*
 

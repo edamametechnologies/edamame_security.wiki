@@ -7,7 +7,7 @@ Zero Trust & Compliance
 
 * [🔐 Zero Trust & Compliance](#-zero-trust--compliance)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Domain Connection – Organizational Link](#1--domain-connection--organizational-link)
+		* [1. 🔧 Connect – Domain Connection](#1--connect--domain-connection)
 		* [2. 🔧 Certify – Shareable Security Proof](#2--certify--shareable-security-proof)
 		* [3. 🔧 Policies – Compliance Status](#3--policies--compliance-status)
 	* [📋 Contents](#-contents)
@@ -25,7 +25,7 @@ Zero Trust & Compliance
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Domain Connection – Organizational Link
+### 1. 🔧 Connect – Domain Connection
 
 
 **Description:**
@@ -36,9 +36,9 @@ Connect your device to your organization's EDAMAME domain using your user@domain
 
 <div align="center">
 
-![Domain Connection – Organizational Link](images/05_secured_main.png)
+![Connect – Domain Connection](images/05_secured_connect.png)
 
-*Screenshot of Domain Connection – Organizational Link*
+*Screenshot of Connect – Domain Connection*
 
 </div>
 
@@ -98,9 +98,11 @@ Live summary of all organizational policies with pass/fail status. Policies are 
 
 <div align="center">
 
-![Policies – Compliance Status](images/05_secured_policy.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Policies – Compliance Status - List](images/05_secured_policy.png) | ![Policies – Compliance Status - Detail](images/05_secured_policy_selected.png) |
 
-*Screenshot of Policies – Compliance Status*
+*Screenshot of Policies – Compliance Status - Multi-pane layout showing list and detail views*
 
 </div>
 

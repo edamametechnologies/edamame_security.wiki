@@ -37,9 +37,11 @@ Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat mo
 
 <div align="center">
 
-![Info – App & System Status](images/07_config_info.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Info – App & System Status - List](images/07_config_info.png) | ![Info – App & System Status - Detail](images/07_config_info_selected.png) |
 
-*Screenshot of Info – App & System Status*
+*Screenshot of Info – App & System Status - Multi-pane layout showing list and detail views*
 
 </div>
 
