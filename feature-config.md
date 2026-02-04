@@ -1,11 +1,11 @@
 
-Configuration & Settings
-========================
+Config
+======
 
 
 
 
-* [🔐 Configuration & Settings](#-configuration--settings)
+* [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 		* [2. 🔧 Notifications – Settings & History](#2--notifications--settings--history)
@@ -17,11 +17,11 @@ Configuration & Settings
 
 ![Feature: config](https://img.shields.io/badge/Feature%3A%20config-blue)
 
-# 🔐 Configuration & Settings
+# 🔐 Config
 
 
 > **Overview**
-> Centralized app configuration hub providing access to version info, notification settings with persistent history and deep linking, network traffic statistics (desktop only), and debug logging. Customize notification preferences per category and view complete notification history.
+> The Config tab provides system information and settings with four sub-views. Info displays Device ID, IP addresses (IPv4/IPv6), version, threat model date, and an elevation requirements table showing which privileges each threat needs for detection, remediation, and rollback. Notifications lets you toggle alerts per category (Score, Traffic, Network, Advisor, Policy, AI, Identity) and shows a scrollable notification history with timestamps and deep-links. Traffic (desktop-only) shows packet capture statistics, ML analyzer status with training metrics, detection thresholds, and session analysis counts. Debug provides a real-time log viewer with INFO/ERROR/WARN filters, search, and copy functionality for troubleshooting. The elevation table helps you understand which features require the EDAMAME Helper daemon.
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Configuration & Settings
 
 
 **Description:**
-Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat model version, and elevation status. Shows detailed threat elevation requirements table indicating which threats require admin privileges, full disk access, or helper daemon for detection and remediation. On desktop, clicking a threat in the elevation table opens a detail pane showing remediation options.
+The Info tab displays comprehensive system information. At the top, a description of EDAMAME Security's purpose, followed by: Device ID (unique identifier), IP addresses (IPv4 and IPv6), Version (e.g., '1.0.1 (Standalone)'), and Threat model version with date. Below, an explanation of the 5 elevation levels on macOS (user, global preferences, admin, system, full disk access). The main content is an elevation requirements table with columns: Threat (name of each security check), Capture (privilege needed to detect - 'user' or 'globalpreferences'), Remediation (privilege to fix - 'user', 'system', 'fulldisk'), Rollback (privilege to undo - 'user', 'system', 'fulldisk'), and Status (green/pink circle showing if currently achievable). This table helps you understand which threats require the EDAMAME Helper daemon or elevated permissions to remediate.
 
 
 ---
@@ -63,7 +63,7 @@ Displays app version, build info, device ID, IP addresses (IPv4/IPv6), threat mo
 
 
 **Description:**
-Configure notification preferences per category (Score, Session, LAN Scan, Advisor, Policy, General, Agentic, Identity) and view persistent notification history with timestamps. Click any historical notification to deep-link to its related content. Clear history button to remove all entries.
+The Notifications tab is divided into two sections. 'Notification Settings' at the top shows a grid of toggle switches for each notification category: Score (security score changes), Traffic (anomalous sessions), Network (new LAN devices), General (rate limits), Advisor (todo updates), Policy (compliance changes), AI (agentic actions), and Identity (breach alerts). Toggle any switch to enable/disable notifications for that category - green means enabled. Below, 'Notification History' shows a scrollable timeline with a pink 'Clear' button to delete all entries. Each notification entry displays: a category icon (home for Advisor, star for Score, shield for Policy), the notification title and description (e.g., 'Security Advisor - 33 security issues detected +22 issues', 'Policy Status - Compliant with 3/4 policies', 'Security Score - Your score increased to 3.0'), and timestamp. Click any notification to navigate directly to its related content.
 
 
 ---
@@ -94,7 +94,7 @@ Configure notification preferences per category (Score, Session, LAN Scan, Advis
 
 
 **Description:**
-Embedded network traffic statistics showing packet counts (captured, dropped, processed), ML analyzer training status and health, session statistics (active, historical, anomalous), and capture pipeline metrics. Desktop platforms only (macOS, Windows, Linux).
+The Traffic tab (desktop-only) displays detailed packet capture and ML analyzer statistics in a two-column layout. Left column 'Packet Statistics' shows Current Interval metrics (Total Processed, TCP, UDP, IPv4, IPv6, New Sessions, Updated Sessions) and Cumulative Totals with the same breakdowns showing lifetime counts (e.g., 14,504,160 total processed). A 'Last Update' timestamp appears at the bottom. Right column 'Analyzer Status' shows operational badges: 'Running' (green), 'Complete' (yellow), 'Trained' (green checkmark). 'Detection Thresholds' displays Suspicious Threshold (0.85), Abnormal Threshold (0.89), and percentile settings. 'Model Statistics' shows Buffer Usage (e.g., 472/800), Unique Samples, Feature Count (12 dimensions), and Downsample Factor. 'Score Distribution' displays min/mean/max values with P50/P90/P95/P99 percentiles. 'Session Analysis' summarizes Total Sessions with Normal (green) and Anomalous (red) counts.
 
 
 ---
@@ -116,7 +116,7 @@ Embedded network traffic statistics showing packet counts (captured, dropped, pr
 
 
 **Description:**
-Real-time debug log viewer with color-coded log levels (Error, Warn, Info, Debug, Trace). Multi-line text selection support for copying log output. Shows core engine logs, API calls, and system events for troubleshooting. Useful for diagnosing issues and reporting bugs.
+The Debug tab provides a real-time log viewer for troubleshooting. At the top, a header shows the core version string (e.g., 'Core version is 1.0.1, built on 2026-01-28 with branch main on macOS 26.2 by flyonnet, memory usage: 0.0 MB'). Below, three filter buttons toggle log levels: 'INFO' (green), 'ERROR' (red), 'WARN' (yellow). A search field lets you filter log messages by text. The main area shows scrolling log output in a dark terminal-style view - though often empty during normal operation. A copy button (clipboard icon) on the right copies selected log content. This view is essential for diagnosing connection issues, API errors, or unexpected behavior when working with EDAMAME support. Log messages appear in real-time as the core engine processes security checks, network captures, and AI operations.
 
 
 ---

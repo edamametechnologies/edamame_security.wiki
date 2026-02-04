@@ -1,11 +1,11 @@
 
-Zero Trust & Compliance
-=======================
+Trust
+=====
 
 
 
 
-* [🔐 Zero Trust & Compliance](#-zero-trust--compliance)
+* [🔐 Trust](#-trust)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Connect – Domain Connection](#1--connect--domain-connection)
 		* [2. 🔧 Certify – Shareable Security Proof](#2--certify--shareable-security-proof)
@@ -16,11 +16,11 @@ Zero Trust & Compliance
 
 ![Feature: secured](https://img.shields.io/badge/Feature%3A%20secured-blue)
 
-# 🔐 Zero Trust & Compliance
+# 🔐 Trust
 
 
 > **Overview**
-> Zero-trust integration layer connecting your workstation to organizational security policies via EDAMAME Hub (hub.edamame.tech). Continuously report your security posture without compromising privacy to gain access to protected resources (GitHub, Google Workspace, Azure AD, VPNs, firewalls). Generate cryptographically signed compliance reports for third-party validation (employers, partners, auditors).
+> The Trust tab enables zero-trust enterprise integration with three sub-views. Connect lets you join your organization's EDAMAME domain using your user@domain identity and one-time PIN - once connected, your security posture is continuously reported to enable policy-based access control. Certify generates cryptographically signed compliance reports that third parties (employers, partners, auditors) can verify via EDAMAME Hub without accessing your device. Policies displays your compliance status against organizational policies (e.g., 'github_private_repo_security_policy', 'google_workspace_security_policy'), showing Passed/Failed status and which resource providers (GitHub, GitLab, Google Context Aware Access, Azure Conditional Access) are gated by each policy. When policies fail, access to protected resources is blocked until you remediate the required threats.
 
 ## ⚙️ Sub-Features
 
@@ -29,7 +29,7 @@ Zero Trust & Compliance
 
 
 **Description:**
-Connect your device to your organization's EDAMAME domain using your user@domain identity and a one-time PIN. Once connected, your security score is continuously reported to the EDAMAME backend, enabling policy-based access control to protected resources without traditional MDM/UEM enrollment.
+The Connect tab provides enterprise domain connection. When connected, it displays your identity (e.g., 'john@acme.com') in an input field at the top, followed by 'Connected through: [user@domain]' status text and a pink 'Disconnect' button to end the session. Below, informational text explains that 'If configured by the domain administrators, your compliance to their policies will be displayed in this tab shortly after successful connection to the domain.' A link to 'EDAMAME Hub' opens the web dashboard for enterprise management. When disconnected, the view shows input fields for user identity and a one-time PIN to initiate connection. This zero-trust integration lets organizations enforce security policies without full MDM enrollment - your device continuously reports its security posture to gain access to protected resources like GitHub, Google Workspace, or corporate VPNs.
 
 
 ---
@@ -60,7 +60,7 @@ Connect your device to your organization's EDAMAME domain using your user@domain
 
 
 **Description:**
-Generate a cryptographically signed, tamper-proof report of your current Security Score for third-party validation. Ideal for proving compliance to employers, clients, or partners. Reports can be verified independently via EDAMAME Hub without revealing sensitive device details.
+The Certify tab allows you to generate and share cryptographically signed proof of your security posture. At the top, an input field accepts a report signature (with validation text 'Please enter a valid signature of 32 bytes in base64 format'). Below, an email field lets you specify where the compliance report should be sent. The 'Get report from signature' button (disabled until valid signature) triggers report generation. At the bottom, explanatory text states: 'We allow you to certify your security score so that your computer can be recognized as secure. Only your overall score (number of stars), IP addresses, MAC addresses, operating system name and version, the list of threats and their status (active/inactive/unknown) and the history of remediations and rollbacks you performed will be reported.' This enables contractors, remote workers, or partners to prove their security compliance without sharing sensitive data.
 
 
 ---
@@ -91,7 +91,7 @@ Generate a cryptographically signed, tamper-proof report of your current Securit
 
 
 **Description:**
-Live summary of all organizational policies with pass/fail status. Policies are defined by your administrator in EDAMAME Hub and can include minimum score thresholds, required security checks, compliance tags, and resource-specific requirements. Non-compliant policies block access to protected resources.
+The Policies tab displays 'Policies status for [domain]' as a header, followed by a list of all organizational policies. Each policy card shows: the policy name (e.g., 'github_private_repo_security_policy', 'gitlab_private_repo_security_policy', 'google_workspace_security_policy', 'office365_security_policy'), a 'Passed' (green checkmark) or 'Failed' (red warning triangle) status indicator, a threat count if applicable (e.g., '1 threat'), and the protected resource provider on the right (GitHub, GitLab, Google Context Aware Access, Azure Conditional Access). Click any policy to see detailed requirements and which specific threats are causing failures. When a policy shows 'Failed', your access to that resource may be blocked until you remediate the required threats. This view gives you immediate visibility into your compliance posture across all enterprise resources.
 
 
 ---

@@ -1,28 +1,28 @@
 
-Security Posture & Threats
-==========================
+Threats
+=======
 
 
 
 
-* [🔐 Security Posture & Threats](#-security-posture--threats)
+* [🔐 Threats](#-threats)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Score – Multi-Dimensional Security Assessment](#1--score--multi-dimensional-security-assessment)
-		* [2. 🔧 Active – Unresolved Threats](#2--active--unresolved-threats)
-		* [3. 🔧 Resolved – Remediation History](#3--resolved--remediation-history)
+		* [2. 🔧 Threats – Active Security Issues](#2--threats--active-security-issues)
+		* [3. 🔧 Handled – Resolved Threats](#3--handled--resolved-threats)
 		* [4. 🔧 Compliance – Framework Alignment](#4--compliance--framework-alignment)
-		* [5. 🔧 History – Score & Remediation Timeline](#5--history--score--remediation-timeline)
+		* [5. 🔧 Remediations – Action History Timeline](#5--remediations--action-history-timeline)
 	* [📋 Contents](#-contents)
 
 ---
 
 ![Feature: posture](https://img.shields.io/badge/Feature%3A%20posture-blue)
 
-# 🔐 Security Posture & Threats
+# 🔐 Threats
 
 
 > **Overview**
-> Comprehensive security assessment engine that evaluates your workstation against industry best practices (CIS Benchmarks) and compliance frameworks (SOC 2, ISO 27001, PCI-DSS, HIPAA). Provides real-time threat detection with severity-based prioritization, one-click automated remediation, and complete rollback capability. All 400+ security checks are documented with technical explanations.
+> The Threats tab provides comprehensive security assessment with five sub-views. Score displays a radar chart showing your standing across five domains (Credentials, Network, System services, System integrity, Applications) with an overall star rating and 'Show me how to improve!' button. Threats shows an interactive red-toned treemap of active security issues grouped by category - click any threat for remediation details and one-click fix. Handled displays a green treemap of resolved threats with rollback options. Compliance maps each threat to frameworks (CIS Benchmark Level 1, ISO 27001/2, SOC 2, Personal Posture) with pass/fail status - filter by framework to focus on specific requirements. Remediations shows a timeline of all fix/rollback actions with status and timestamps. The 'Automatically manage X threat(s)' button triggers batch remediation.
 
 ## ⚙️ Sub-Features
 
@@ -31,7 +31,7 @@ Security Posture & Threats
 
 
 **Description:**
-Your security score broken down across five critical domains: Network Security (firewall, open ports, traffic), System Integrity (OS hardening, encryption, updates), System Services (privileged processes, background services), Applications (patch status, sandbox restrictions), and Credentials (password strength, MFA, breach exposure). Each domain score contributes to your overall rating based on EDAMAME's threat model weightings.
+The Score tab displays a radar/spider chart visualization centered on the screen, with five axes representing security domains: Credentials (top), Network (right), System services (bottom-right), System integrity (bottom-left), and Applications (left). The purple filled area shows your current score in each domain - areas that extend further toward the outer ring indicate stronger security. Concentric circles mark the 25, 50, and 75 percentile levels. Below the chart, your overall star rating is displayed (0-5 stars, with partial stars for fractional scores). A prominent green 'Show me how to improve!' button links directly to the Threats view where you can remediate issues to raise your score.
 
 
 ---
@@ -70,11 +70,11 @@ Your security score broken down across five critical domains: Network Security (
 
 ---
 
-### 2. 🔧 Active – Unresolved Threats
+### 2. 🔧 Threats – Active Security Issues
 
 
 **Description:**
-Visual treemap of all currently active threats, color-coded by severity (Critical=red, High=orange, Medium=yellow, Low=blue) and grouped by security domain. Click any threat to see detailed technical information, risk assessment, and remediation options. Newly detected threats are highlighted with a badge.
+The Threats tab displays an interactive treemap visualization where each rectangle represents an active threat. Rectangles are sized proportionally to threat severity and grouped by category (System integrity, System services, Applications, Credentials, Network). Critical and high-severity threats appear in red/coral, while medium threats show in orange. Each rectangle displays the threat name (e.g., 'Remote login enabled', 'Disk encryption disabled', 'No antivirus enabled'). Small yellow stars indicate new threats. At the bottom, two action buttons appear: 'Go back to my score!' returns to the radar chart, and 'Automatically manage X threat(s)' triggers batch remediation. Click any threat rectangle to open a detail pane on the right showing the threat description, severity badge, remediation command preview, and a 'Push to execute' button to fix the issue with one click.
 
 
 ---
@@ -83,9 +83,9 @@ Visual treemap of all currently active threats, color-coded by severity (Critica
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Active – Unresolved Threats - List](images/02_posture_active.png) | ![Active – Unresolved Threats - Detail](images/02_posture_active_selected.png) |
+| ![Threats – Active Security Issues - List](images/02_posture_active.png) | ![Threats – Active Security Issues - Detail](images/02_posture_active_selected.png) |
 
-*Screenshot of Active – Unresolved Threats - Multi-pane layout showing list and detail views*
+*Screenshot of Threats – Active Security Issues - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -106,11 +106,11 @@ Visual treemap of all currently active threats, color-coded by severity (Critica
 
 ---
 
-### 3. 🔧 Resolved – Remediation History
+### 3. 🔧 Handled – Resolved Threats
 
 
 **Description:**
-Historical list of threats that have been remediated or are no longer active. Each resolved threat shows when it was fixed and provides a rollback option to restore the previous state if the fix caused issues. Safe rollback ensures you can experiment with security settings confidently.
+The Handled tab displays a green-tinted treemap of all resolved or inactive threats, with a header message: 'Handled threats and how to roll them back (proceed with caution)'. Rectangles are sized similarly to the Threats view but use green shades to indicate safe/resolved status. Categories are still grouped (System integrity, Applications, Network, Credentials, System services). Threat names like 'Root user enabled', 'Chrome browser not up to date', 'Wake On LAN enabled', and 'Local firewall disabled' show issues that have been addressed. Click any rectangle to view details about when it was resolved and access the rollback option if you need to undo the fix. The 'Go back to my score!' button at the bottom returns you to the Score view.
 
 
 ---
@@ -119,9 +119,9 @@ Historical list of threats that have been remediated or are no longer active. Ea
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Resolved – Remediation History - List](images/02_posture_inactive.png) | ![Resolved – Remediation History - Detail](images/02_posture_inactive_selected.png) |
+| ![Handled – Resolved Threats - List](images/02_posture_inactive.png) | ![Handled – Resolved Threats - Detail](images/02_posture_inactive_selected.png) |
 
-*Screenshot of Resolved – Remediation History - Multi-pane layout showing list and detail views*
+*Screenshot of Handled – Resolved Threats - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -140,7 +140,7 @@ Historical list of threats that have been remediated or are no longer active. Ea
 
 
 **Description:**
-Maps each security check to compliance frameworks: CIS Level 1 Benchmarks, SOC 2 Type II, ISO 27001/27002, PCI-DSS, HIPAA, and privacy requirements. Filter by framework to see only relevant controls. Each check shows pass/fail status with detailed compliance evidence for audits.
+The Compliance tab displays a table view of all threats mapped to compliance frameworks. At the top, clickable filter buttons let you focus on specific frameworks: 'CIS Benchmark Level 1' (green), 'Personal Posture' (blue), 'ISO 27001/2' (purple), and 'SOC 2' (cyan). The table has three columns: Threat (listing issues like 'EDAMAME helper inactive', 'Remote events enabled', 'Disk encryption disabled'), Tags (showing which frameworks each threat relates to), and Status (green circle for pass, pink circle for fail). Click column headers to sort. This view helps compliance officers quickly identify which security gaps impact specific regulatory requirements and prioritize remediation accordingly.
 
 
 ---
@@ -166,20 +166,20 @@ Maps each security check to compliance frameworks: CIS Level 1 Benchmarks, SOC 2
 
 ---
 
-### 5. 🔧 History – Score & Remediation Timeline
+### 5. 🔧 Remediations – Action History Timeline
 
 
 **Description:**
-Complete timeline of your security posture evolution. Track when threats appeared and were resolved, view remediation and rollback history, and monitor score changes over time. Searchable by date, threat name, or action type.
+The Remediations tab displays a chronological timeline of all remediation and rollback actions. At the top, filter buttons let you show only 'Remediation' or 'Rollback' actions, plus a search field to find specific threats by name. Each entry shows: a status icon (green checkmark for Passed, orange exclamation for Failed), the threat name, action type badge ('Remediation' in green or 'Rollback' in blue), and timestamp. For successful remediations, a green 'Rollback' button appears on the right to undo the change if needed. Failed remediations show a 'Remediation' button to retry. The list scrolls to show your complete remediation history, making it easy to audit what changes were made and when.
 
 
 ---
 
 <div align="center">
 
-![History – Score & Remediation Timeline](images/02_posture_history.png)
+![Remediations – Action History Timeline](images/02_posture_history.png)
 
-*Screenshot of History – Score & Remediation Timeline*
+*Screenshot of Remediations – Action History Timeline*
 
 </div>
 

@@ -1,11 +1,11 @@
 
-AI Assistant
-============
+AI
+==
 
 
 
 
-* [🔐 AI Assistant](#-ai-assistant)
+* [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Agent – AI-Powered Security Automation](#1--agent--ai-powered-security-automation)
 		* [2. 🔧 MCP Server – External AI Integration](#2--mcp-server--external-ai-integration)
@@ -15,11 +15,11 @@ AI Assistant
 
 ![Feature: agentic](https://img.shields.io/badge/Feature%3A%20agentic-blue)
 
-# 🔐 AI Assistant
+# 🔐 AI
 
 
 > **Overview**
-> Intelligent security automation that analyzes and resolves security issues using Large Language Models (LLMs). Features two subtabs: Agent for automated security management with Cloud LLM or your own API keys (Claude, OpenAI, Ollama), and MCP Server for external AI tool integration with Claude Desktop or custom workflows. Every action is transactional and reversible—remediate/rollback, dismiss/undismiss—enabling confident automation with undo capability.
+> The AI tab provides LLM-powered security automation with two subtabs. Agent shows 'Settings and Status' with 'Do it for me'/'Recommend' buttons, Cloud LLM OAuth connection (or 'Use your own LLM' dropdown for Claude/OpenAI/Ollama), and 'Auto run' toggle for scheduled processing. The Action History section displays all AI decisions with color-coded status badges (Resolved/Pending confirmation/Escalated/Failed/Obsolete), filterable by type (Threats, Policies, Network, Traffic, Identity breaches). Click any action to see reasoning, token usage, and Undo/Confirm buttons. MCP Server (desktop-only) shows server status, port configuration (default 3000), 'Listen on all interfaces' toggle, PSK generation for authentication, and 'Enable MCP Server' button. This enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ AI Assistant
 
 
 **Description:**
-Automated security todo processing powered by LLM analysis. Choose between 'Do It For Me' (fully automatic with safe action execution) or 'Analyze & Recommend' (review before execution). Schedule automated runs at 5-minute, hourly, or daily intervals with optional auto-confirm for unattended operation. Complete audit trail with filterable history, bulk operations, and one-click undo for any action.
+The Agent tab displays a 'Settings and Status' panel at the top with 'Do it for me' and 'Recommend' action buttons, Cloud LLM connection status with OAuth sign-in, and a 'Use your own LLM' dropdown for BYOLLM configuration. Toggle 'Auto run' to enable scheduled processing. Below, the Action History section shows all AI decisions with color-coded status badges and counts. Filter actions by status (Resolved in green, Pending confirmation in yellow, Escalated for review in orange, Failed in red, Obsolete in gray) or by type (Threats, Policies, Network, Traffic, Identity breaches). Each action card shows the process name, destination, timestamp, and AI reasoning. Click any action to open a detail pane with session information, token usage, and Undo/Confirm buttons.
 
 
 ---
@@ -79,7 +79,7 @@ Automated security todo processing powered by LLM analysis. Choose between 'Do I
 
 
 **Description:**
-Model Context Protocol (MCP) server for integrating EDAMAME with external AI tools like Claude Desktop or custom LLM workflows. The server exposes 9 security automation tools via a localhost-only HTTP endpoint with PSK authentication. Build your own AI-powered security assistant or connect Claude Desktop for conversational security management.
+The MCP Server tab displays a clean configuration interface for the Model Context Protocol server. At the top, a status indicator shows 'Not running' (red) or 'Running' (green). Configure the server port (default: 3000) in the Port field. Toggle 'Listen on all network interfaces' to expose beyond localhost (use with caution). The Authentication Key (PSK) section provides a 'Generate New Key' button to create a secure pre-shared key that external AI clients like Claude Desktop must use to connect. Click 'Enable MCP Server' to start the server. The PSK acts as a Bearer token for HTTP authentication. This is a desktop-only feature for integrating with Claude Desktop, MCP Inspector, or custom AI workflows.
 
 
 ---

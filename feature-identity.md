@@ -1,11 +1,11 @@
 
-Identity & Credential Security
-==============================
+Identity
+========
 
 
 
 
-* [🔐 Identity & Credential Security](#-identity--credential-security)
+* [🔐 Identity](#-identity)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Breach Monitoring – Compromised Credentials](#1--breach-monitoring--compromised-credentials)
 	* [📋 Contents](#-contents)
@@ -14,11 +14,11 @@ Identity & Credential Security
 
 ![Feature: identity](https://img.shields.io/badge/Feature%3A%20identity-blue)
 
-# 🔐 Identity & Credential Security
+# 🔐 Identity
 
 
 > **Overview**
-> Credential leak monitoring powered by HaveIBeenPwned.com integration. Continuously monitors your professional and personal email addresses against known data breaches and dark web credential dumps. Automatically detects compromised accounts and provides AI-driven remediation guidance to secure your credentials before attackers exploit them.
+> The Identity tab monitors your email addresses for data breaches via HaveIBeenPwned.com. The left panel shows your monitored emails with an '+ Add Email' button and breach counts (e.g., '6 breach(es)' with 'Pwned' badge). The right panel lists detected breaches sorted by date or criticality, with Active/Dismissed filters. Each breach card shows the service name and logo (Canva, Facebook, MyFitnessPal, Adobe, Dropbox), breach date, and colorful badges for exposed data types (Email addresses, Passwords, Names, IP addresses, Geographic locations, Phone numbers). Click any breach to open a detail pane with the full breach narrative, affected account count, data classes, and 'Mark as handled'/'AI report' buttons. An 'Info' button opens additional context. This helps you identify which credentials need immediate rotation.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Identity & Credential Security
 
 
 **Description:**
-Add email addresses to monitor for data breaches. Each breach shows the affected service, breach date, exposed data types (passwords, tokens, addresses, payment data), and criticality level based on risk. Dismiss handled breaches to clear alerts. Get real-time notifications when new breaches affect your monitored addresses.
+The Identity tab opens with a split-panel layout. On the left, 'Compromised emails?' shows your monitored email addresses with an '+ Add Email' button at the top. Each email displays as a card showing the address, a 'Pwned' badge if compromised, and the breach count (e.g., '6 breach(es)'). A trash icon allows removal. On the right, 'Below are the breaches your email address has been found in' shows breach cards sorted by Date or Criticality with Active/Dismissed filters. Each breach card displays: the service logo and name (Canva, Facebook, MyFitnessPal, Adobe, Dropbox), the breach date, and colored badges for exposed data types (Email addresses in green, Passwords in red, Names in blue, IP addresses in purple, Geographic locations in teal). Click any breach to open a detail pane with the full narrative, total affected accounts, data classes, and 'Mark as handled'/'Close' buttons.
 
 
 ---

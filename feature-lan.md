@@ -1,15 +1,15 @@
 
-Network Discovery & Security
-============================
+Network
+=======
 
 
 
 
-* [🔐 Network Discovery & Security](#-network-discovery--security)
+* [🔐 Network](#-network)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Radar – Interactive Device Map](#1--radar--interactive-device-map)
 		* [2. 🔧 Table – Sortable Device List](#2--table--sortable-device-list)
-		* [3. 🔧 Detailed – Comprehensive Device Cards](#3--detailed--comprehensive-device-cards)
+		* [3. 🔧 Detailed – Device Card View](#3--detailed--device-card-view)
 		* [4. 🔧 Networks – Connection History](#4--networks--connection-history)
 		* [5. 🔧 Events – Device Activity Timeline](#5--events--device-activity-timeline)
 		* [6. 🔧 Discovery Features – How Scanning Works](#6--discovery-features--how-scanning-works)
@@ -19,11 +19,11 @@ Network Discovery & Security
 
 ![Feature: lan](https://img.shields.io/badge/Feature%3A%20lan-blue)
 
-# 🔐 Network Discovery & Security
+# 🔐 Network
 
 
 > **Overview**
-> Advanced network scanning inspired by Nmap that identifies all devices on your network. Uses multiple discovery techniques (ICMP, ARP, mDNS, TCP/UDP port scanning) with AI-powered risk analysis to detect vulnerable devices, open services, and potential security misconfigurations. Community sharing enables device metadata exchange between EDAMAME users on the same network.
+> The Network tab provides Nmap-style LAN discovery with five sub-views. Radar displays an interactive circular map with devices positioned by proximity, color-coded by criticality (red for high-risk, green for safe). Table shows a sortable spreadsheet with IP, hostname, MAC, vendor, and criticality columns. Detailed presents rich device cards with icons, names, and status indicators. Networks logs your Wi-Fi connection history with network details. Events tracks device activity timeline (new devices, reactivations, inactivations). Each device card reveals open ports, CVE vulnerabilities, vendor info, and 'AI report' for LLM analysis. Toggle 'Auto scan' for continuous discovery, or click 'Scan' for manual refresh. The legend shows counts by criticality level and device type (computers, phones, cameras, routers, IoT). 'Forget' clears the network history.
 
 ## ⚙️ Sub-Features
 
@@ -32,7 +32,7 @@ Network Discovery & Security
 
 
 **Description:**
-Real-time radar visualization showing all discovered devices positioned by network proximity. Devices are color-coded by risk level (High=red, Medium=orange, Low=green) and sized by number of open ports. Filter by device type (computers, routers, cameras, IoT, etc.) to focus on specific categories.
+The Radar tab displays an interactive circular visualization with devices positioned around concentric rings based on network proximity. At the top, a search bar lets you filter by 'Name, IP, ports...', and an 'Auto scan' toggle enables continuous discovery. Network interface details are shown (Wi-Fi IP, Gateway, BSSID, last scan time). Devices appear as colored icons: red/orange for high-criticality devices, green for low-criticality. Device types are visually distinguished with icons (computer monitors, phones, cameras, routers, IoT devices). Device names appear as labels (e.g., 'iphone-amy', 'router-media', 'camera-office', 'raspberrypi'). On the left, a legend shows counts by category: Devices, New devices, Reactivated devices, Unusual ports, High/Medium/Low criticality, and device types (Computers, Phones, Cameras, Stealth, Dismissed, Deleted). Click 'Scan' button in the corner to trigger a manual network scan, or 'Forget' to clear the network history.
 
 
 ---
@@ -56,7 +56,7 @@ Real-time radar visualization showing all discovered devices positioned by netwo
 
 
 **Description:**
-Sortable table view with columns for IP address, hostname, MAC address (with vendor lookup), device type, open ports count, and risk level. Text search filters across all fields. Click any row to see detailed device information.
+The Table tab displays a sortable spreadsheet view of all discovered devices. Columns include: IP (e.g., 192.168.11.212), Identifier (device hostname like 'ps5', 'modem', 'camera-garage'), MAC (hardware address), Vendor (manufacturer like 'microsoft', 'dell', 'foscam', 'hikvision'), Criticality (High/Medium/Low), and Active (Yes/No). Click column headers to sort. A search bar at the top filters across all fields. Click any row to open a detail pane showing: Last seen timestamp, First seen date, IPv4 address, Hostname, editable Custom name field, Criticality level, Device type with icon, Vendor, Operating system info, and a list of open ports with IANA service names and CVE references. Action buttons at the bottom: 'I verified all ports' (green) dismisses all port alerts, 'Delete' removes the device, and 'Close' hides the pane. An 'AI report' button generates an LLM analysis of device security.
 
 
 ---
@@ -76,11 +76,11 @@ Sortable table view with columns for IP address, hostname, MAC address (with ven
 
 ---
 
-### 3. 🔧 Detailed – Comprehensive Device Cards
+### 3. 🔧 Detailed – Device Card View
 
 
 **Description:**
-Expanded card view showing comprehensive information for each device: all open ports with service identification, CVE vulnerabilities for discovered services, manufacturer details from OUI database, mDNS advertised services, historical first-seen/last-seen timestamps, and AI-generated security analysis. Dismiss safe ports to reduce noise.
+The Detailed tab displays each discovered device as an expanded card with rich information at a glance. At the top, filter statistics show device counts by status (Devices, New, Reactivated, Unusual ports, Inactive) and criticality (High in red, Medium in orange, Low in green), plus device type counts (Computers, Phones, Cameras, Stealth, Dismissed, Deleted). Each card shows: device name in bold (e.g., 'pc-gaming', 'printer-kitchen', 'ps4', 'modem'), an icon representing the device type (red for high-criticality, orange for medium, green for low), IP address, MAC address, and Vendor name. Status indicators on the right show new/active status with colored dots. Cards are scrollable and can be clicked to open the full detail pane. The layout provides quick visual scanning of your entire network inventory.
 
 
 ---
@@ -89,9 +89,9 @@ Expanded card view showing comprehensive information for each device: all open p
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Detailed – Comprehensive Device Cards - List](images/04_lan_detailed.png) | ![Detailed – Comprehensive Device Cards - Detail](images/04_lan_detailed_selected.png) |
+| ![Detailed – Device Card View - List](images/04_lan_detailed.png) | ![Detailed – Device Card View - Detail](images/04_lan_detailed_selected.png) |
 
-*Screenshot of Detailed – Comprehensive Device Cards - Multi-pane layout showing list and detail views*
+*Screenshot of Detailed – Device Card View - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -104,7 +104,7 @@ Expanded card view showing comprehensive information for each device: all open p
 
 
 **Description:**
-Historical timeline of all networks you've connected to, with device counts, scan history, and security assessments for each. Track which networks you've visited and what was discovered there. Useful for comparing security between home, office, and public networks.
+The Networks tab displays a history of all Wi-Fi and wired networks you've connected to. Each network entry shows as a card with: a Wi-Fi icon, the network details in the format 'Wi-Fi: [IP/subnet], Gateway: [gateway IP], BSSID: [access point MAC]', a 'Wi-Fi' badge indicating connection type, and the last scan timestamp on the right. This view helps you track which networks you've accessed, compare device discoveries across locations (home, office, coffee shop), and identify if you've connected to any potentially suspicious networks. Click a network entry to view the devices discovered on that network during your last visit.
 
 
 ---
@@ -126,7 +126,7 @@ Historical timeline of all networks you've connected to, with device counts, sca
 
 
 **Description:**
-Historical timeline of all device events across all networks. Track when devices first appeared, when they were last seen, and any changes over time. Delete individual device records from history. Customize device names for easier identification.
+The Events tab displays a chronological timeline of device activity across all networks. At the top, filter buttons let you focus on event types: 'New' (green), 'Reactivated' (blue), and 'Inactivated' (orange). A search field filters by 'Name, IP, ports...'. Each event card shows: the device icon with type-specific color, device name in bold (e.g., 'ps4', 'nas-home', 'ps5', 'iot-gateway2', 'router-security'), the network it was seen on (e.g., 'Wi-Fi: 192.168.67.32/24'), status badges indicating the event type, and an 'Active' badge if currently online. The timestamp appears on the right. A trash icon on each card allows you to delete the device record from history. This view is essential for monitoring network changes - detecting new unauthorized devices, tracking when devices come and go, and maintaining visibility into your network's evolution over time.
 
 
 ---

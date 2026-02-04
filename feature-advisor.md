@@ -19,7 +19,7 @@ Security Advisor
 
 
 > **Overview**
-> Your personal security advisor that provides a real-time overview of your workstation's security posture. Get prioritized, actionable recommendations to strengthen your system without impacting productivity. The advisor aggregates intelligence from multiple sources—system threats, network anomalies, identity breaches, and policy compliance—into a single, actionable dashboard.
+> The Advisor is your central security command center. At the top, a banner displays your Security Score as stars alongside a summary like 'Critical: 34 security issues need attention'. Five colorful category cards (Policies, Threats, Network, Identity breaches, Traffic) show todo counts with distinctive icons. The Recommendations section below lists all actionable items with priority badges (High/Medium/Low) and type filters. Filter by priority to tackle the most critical issues first, or by type to focus on specific categories. Clicking any recommendation opens a detail pane with full context and action buttons. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Security Advisor
 
 
 **Description:**
-The central security dashboard displaying your current security score (0-5 stars), active threats requiring attention, compliance status with organizational policies, and prioritized recommendations. All metrics update in real-time as your security posture changes.
+The Advisor dashboard opens with a prominent header showing your Security Score as a star rating (e.g., 3.0 stars) alongside a 'Security Advisor' banner that displays the total count of issues needing attention (e.g., 'Critical: 34 security issues need attention'). Below, five colorful summary cards display todo counts for each category: Policies (pink), Threats (orange warning triangle), Network (purple wifi icon), Identity breaches (fingerprint icon), and Traffic (connection icon). Click any card to filter the recommendations below. The 'Recommendations/Advices' section shows a scrollable list of action items, each with a colored priority badge (High in red, Medium in yellow, Low in green) and a type tag. Filter by priority to focus on the most critical items first, or by type to see specific categories like network sessions or identity breaches.
 
 
 ---
@@ -76,7 +76,7 @@ The central security dashboard displaying your current security score (0-5 stars
 
 
 **Description:**
-Detailed, prioritized recommendations to improve your security posture. Each recommendation includes a technical explanation of the issue, risk impact assessment, and step-by-step guidance. Many issues offer one-click automated remediation with full rollback capability.
+The Recommendations/Advices section (scrollable list below the dashboard) shows all actionable security items. Each card displays: a category icon (fingerprint for Identity breaches, traffic icon for suspicious sessions, shield for threats), type badge (colored label like 'Traffic', 'Identity breaches'), priority badge ('High' in red, 'Medium' in yellow, 'Low' in green), action description (e.g., 'Review suspicious network sessions and mark as safe if legitimate', 'Data breach detected for your email - review details and mark as handled if you've changed passwords'), source details (domain, email, or device), and timestamp. Click any card to open a detail pane on the right showing full context - for traffic sessions: process name, path, memory usage, session count, destination details with port/service, source IP, and action buttons ('Mark process as safe', 'Close'). The multi-pane layout lets you review details without losing your place in the list.
 
 
 ---

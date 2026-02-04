@@ -1,27 +1,27 @@
 
-Network Traffic Analysis
-========================
+Traffic
+=======
 
 
 
 
-* [🔐 Network Traffic Analysis](#-network-traffic-analysis)
+* [🔐 Traffic](#-traffic)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Sunburst – Live Traffic Visualization](#1--sunburst--live-traffic-visualization)
 		* [2. 🔧 Sessions – Connection Details Table](#2--sessions--connection-details-table)
 		* [3. 🔧 Processes – Per-Application Traffic](#3--processes--per-application-traffic)
-		* [4. 🔧 History – Session Timeline](#4--history--session-timeline)
+		* [4. 🔧 Anomaly history – Flagged Sessions](#4--anomaly-history--flagged-sessions)
 	* [📋 Contents](#-contents)
 
 ---
 
 ![Feature: capture](https://img.shields.io/badge/Feature%3A%20capture-blue)
 
-# 🔐 Network Traffic Analysis
+# 🔐 Traffic
 
 
 > **Overview**
-> Real-time packet capture inspired by Wireshark with ML-based anomaly detection (Extended Isolation Forest) and process-level attribution. Desktop-only feature requiring EDAMAME Helper for elevated privileges. Visualize network connections in real-time, identify suspicious traffic patterns, and enforce whitelist/blacklist policies for CI/CD security gates.
+> The Traffic tab (desktop-only, requires EDAMAME Helper) provides real-time network monitoring with four sub-views. The Sunburst displays an animated circular visualization of connections organized by country, organization, and domain. Sessions shows a sortable table with destination, protocol, throughput, and duration for each connection. Processes groups traffic by application (Safari, Mail, Terminal, etc.) with session counts and bandwidth. Anomaly history lists sessions flagged by the Extended Isolation Forest ML algorithm as Suspicious or Abnormal (e.g., tor connections to darkweb, netcat to fake-paypal, python to trojan-dropper). Filter toggles let you focus on TCP/UDP, Normal/Suspicious/Abnormal traffic. Click any session to see full details including ASN, country, process path, and PID. The Start button initiates packet capture.
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Network Traffic Analysis
 
 
 **Description:**
-Animated sunburst diagram showing real-time network connections organized by domain, protocol, and destination. Visual representation of traffic patterns with color-coding for normal (green), suspicious (orange), and anomalous (red) connections. Filter by protocol (TCP/UDP) and direction (inbound/outbound).
+The Sunburst tab displays a mesmerizing animated circular diagram showing your network traffic in real-time. The visualization uses concentric rings: the inner rings represent country codes (FR, US, DE), middle rings show organizations (Microsoft Corporation, Netflix Inc., Facebook Inc., LinkedIn Corp., Apple Inc., Amazon.com Inc.), and outer rings display domains (youtube.com, microsoft.com, facebook.com, apple.com, medium.com, zoom.us) and protocols (ssh, ftp, smtp, imap). Colors gradient from center outward in warm tones. At the top, toggle switches filter: 'Activated', 'Added', 'Inbound', 'UDP', 'TCP'. Status buttons filter by 'Normal' (green), 'Suspicious' (yellow), 'Abnormal' (red). Traffic stats show Inbound/Outbound/Total MB and session count. A 'Sessions/Process' toggle switches the organization method. The 'Depth' control (adjustable with +/-) changes ring count. The 'Start' button initiates packet capture. This desktop-only feature requires the EDAMAME Helper daemon.
 
 
 ---
@@ -66,7 +66,7 @@ Animated sunburst diagram showing real-time network connections organized by dom
 
 
 **Description:**
-Sortable table view of all network sessions with detailed connection information: source/destination IP and port, protocol (TCP/UDP), bytes transferred, ASN/organization, DNS domain, TLS info, and criticality assessment. Click any session for full details including process attribution.
+The Sessions tab displays a sortable table of all network connections. Columns include: Destination (domain name like api.facebook.com, api.youtube.com, cdn.youtube.com), Protocol (TCP/UDP), Port/Service (smtp, ssh, ftp, imap with port numbers), Throughput in/out (data rates like 404.5B/s), Last capture (timestamp), and Duration (seconds). Click column headers to sort. Click any row to open a detail pane showing the full session context: a green checkmark with 'Normal'/'Suspicious'/'Abnormal' status, the process-to-destination flow (e.g., 'Mail -> api.facebook.com:587'), Port/Service details, Source and Destination IPs, ASN Owner (organization name), ASN Country, Domain, Top Level Domain, Process name and PID, executable Path, User, and CPU usage. The same filter toggles from the Sunburst view appear at the top. This provides deep packet inspection visibility for security investigations.
 
 
 ---
@@ -99,7 +99,7 @@ Sortable table view of all network sessions with detailed connection information
 
 
 **Description:**
-Hierarchical view of network activity grouped by process. See which applications are generating traffic, their connection counts, and bandwidth usage. Expand each process to see its individual network sessions. Great for identifying unexpected network activity from specific applications.
+The Processes tab displays network activity organized by application. A sortable table shows: Process (expandable with > arrow, showing app names like Safari, Mail, Notes, Terminal, Messages, Finder), User (the account running the process), # sessions (connection count), Throughput In (data rate received, e.g., 4.2KB/s, 770.9B/s), and Throughput Out (data rate sent, e.g., 1.8KB/s, 284.3B/s). Click the > arrow next to any process to expand and see its individual network sessions. This hierarchical view makes it easy to identify which applications are consuming bandwidth, detect unexpected network activity from apps that shouldn't be connecting to the internet, and monitor process-level traffic patterns for security analysis.
 
 
 ---
@@ -117,11 +117,11 @@ Hierarchical view of network activity grouped by process. See which applications
 
 ---
 
-### 4. 🔧 History – Session Timeline
+### 4. 🔧 Anomaly history – Flagged Sessions
 
 
 **Description:**
-Chronological timeline of all captured sessions and detected anomalies. Review historical network activity, search by domain/ASN/process/criticality, and investigate security events. Sessions are retained based on activity and connection retention timeouts.
+The Anomaly history tab displays a timeline of sessions flagged by the ML anomaly detection engine. At the top, filter buttons show 'Abnormal' (red, most severe) and 'Suspicious' (yellow, moderate), plus a search field for 'process, ASN, domain...'. A Status filter toggles between 'Active' and 'Dismissed' sessions. Each entry shows: a warning icon (triangle for Abnormal, shield for Suspicious), the process-to-destination flow in bold (e.g., 'tor -> evil-c2.darkweb.onion:443', 'iodine -> google-public-dns-a.google.com:53', 'netcat -> fake-paypal.net:8443', 'python3 -> trojan-dropper.evil.org:22'), protocol and port (TCP:443, UDP:53), status badges ('Abnormal' in red or 'Suspicious' in yellow), optional tags (like 'tor_exit_node'), and timestamp. This view surfaces potentially malicious activity detected by the Extended Isolation Forest algorithm for immediate investigation.
 
 
 ---
@@ -130,9 +130,9 @@ Chronological timeline of all captured sessions and detected anomalies. Review h
 
 | List View | Detail View |
 |:---:|:---:|
-| ![History – Session Timeline - List](images/06_capture_history.png) | ![History – Session Timeline - Detail](images/06_capture_history_selected.png) |
+| ![Anomaly history – Flagged Sessions - List](images/06_capture_history.png) | ![Anomaly history – Flagged Sessions - Detail](images/06_capture_history_selected.png) |
 
-*Screenshot of History – Session Timeline - Multi-pane layout showing list and detail views*
+*Screenshot of Anomaly history – Flagged Sessions - Multi-pane layout showing list and detail views*
 
 </div>
 
