@@ -31,6 +31,19 @@ AI
 **Description:**
 The Overview tab is the 'Easy Mode' landing page for quick AI activation. Two large activation buttons dominate the screen: 'AI Security Watchdog' (shield icon) analyzes security todos and recommends actions requiring your manual confirmation, while 'AI Security Assistant' (wand icon) auto-confirms safe actions and only escalates complex issues. Both buttons show a circling glow when active. Below, configuration status icons (Threats, Traffic, Identity, Network) indicate which modules are set up—green when configured, gray when not. Sign in to EDAMAME Portal using OAuth for Cloud LLM access. The 'Items Needing Attention' section lists escalated actions requiring your review, with filter chips for 'Escalated' and 'Pending Confirmation' when in Watchdog mode. This streamlined interface lets you activate AI protection in seconds without navigating complex settings.
 
+
+---
+
+<div align="center">
+
+![Overview – Easy Mode Activation](images/00_ai_overview.png)
+
+*Screenshot of Overview – Easy Mode Activation*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
