@@ -7,8 +7,9 @@ AI
 
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Agent – AI-Powered Security Automation](#1--agent--ai-powered-security-automation)
-		* [2. 🔧 MCP Server – External AI Integration](#2--mcp-server--external-ai-integration)
+		* [1. 🔧 Overview – Easy Mode Activation](#1--overview--easy-mode-activation)
+		* [2. 🔧 Agent – AI-Powered Security Automation](#2--agent--ai-powered-security-automation)
+		* [3. 🔧 MCP Server – External AI Integration](#3--mcp-server--external-ai-integration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -19,12 +20,36 @@ AI
 
 
 > **Overview**
-> The AI tab provides LLM-powered security automation with two subtabs. Agent shows 'Settings and Status' with 'Do it for me'/'Recommend' buttons, Cloud LLM OAuth connection (or 'Use your own LLM' dropdown for Claude/OpenAI/Ollama), and 'Auto run' toggle for scheduled processing. The Action History section displays all AI decisions with color-coded status badges (Resolved/Pending confirmation/Escalated/Failed/Obsolete), filterable by type (Threats, Policies, Network, Traffic, Identity breaches). Click any action to see reasoning, token usage, and Undo/Confirm buttons. MCP Server (desktop-only) shows server status, port configuration (default 3000), 'Listen on all interfaces' toggle, PSK generation for authentication, and 'Enable MCP Server' button. This enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
+> The AI tab provides LLM-powered security automation with three subtabs. Overview is the 'Easy Mode' landing page featuring big activation buttons for 'AI Security Watchdog' (manual confirmation required) and 'AI Security Assistant' (auto-confirm enabled), configuration status indicators for Threats/Traffic/Identity/Network modules, OAuth sign-in to EDAMAME Portal, and a list of escalated items requiring attention. Agent provides detailed LLM configuration, action history with filtering, and advanced automation settings. MCP Server (desktop-only) enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Agent – AI-Powered Security Automation
+### 1. 🔧 Overview – Easy Mode Activation
+
+
+**Description:**
+The Overview tab is the 'Easy Mode' landing page for quick AI activation. Two large activation buttons dominate the screen: 'AI Security Watchdog' (shield icon) analyzes security todos and recommends actions requiring your manual confirmation, while 'AI Security Assistant' (wand icon) auto-confirms safe actions and only escalates complex issues. Both buttons show a circling glow when active. Below, configuration status icons (Threats, Traffic, Identity, Network) indicate which modules are set up—green when configured, gray when not. Sign in to EDAMAME Portal using OAuth for Cloud LLM access. The 'Items Needing Attention' section lists escalated actions requiring your review, with filter chips for 'Escalated' and 'Pending Confirmation' when in Watchdog mode. This streamlined interface lets you activate AI protection in seconds without navigating complex settings.
+
+#### 📝 UI Elements & Data
+
+
+- **AI Security Watchdog – Manual Confirmation**
+  - Activate Watchdog mode for supervised AI automation. The AI analyzes security todos, makes decisions, but waits for your approval before executing any action. Shows both 'Escalated' and 'Pending Confirmation' items in the attention list. Perfect for learning AI behavior or sensitive environments.
+
+- **AI Security Assistant – Auto-Confirm**
+  - Activate Assistant mode for hands-free security. The AI auto-confirms safe actions immediately and only escalates complex or risky issues for your review. Shows only 'Escalated' items in the attention list. Ideal for set-and-forget protection.
+
+- **Configuration Status – Module Readiness**
+  - Four status icons indicate which security modules are configured: Threats (always ready), Traffic (requires capture), Identity (requires emails configured), Network (requires LAN scan). Green icons show configured modules; gray icons indicate modules that need setup for full AI coverage.
+
+- **Items Needing Attention – Action Queue**
+  - Scrollable list of AI actions requiring your attention. Filter chips allow toggling between 'Escalated' (high-risk items) and 'Pending Confirmation' (Watchdog mode only). Each item shows type, summary, and click to expand details. Items automatically update as the AI processes new todos.
+
+
+---
+
+### 2. 🔧 Agent – AI-Powered Security Automation
 
 
 **Description:**
@@ -75,7 +100,7 @@ The Agent tab displays a 'Settings and Status' panel at the top with 'Do it for 
 
 ---
 
-### 2. 🔧 MCP Server – External AI Integration
+### 3. 🔧 MCP Server – External AI Integration
 
 
 **Description:**

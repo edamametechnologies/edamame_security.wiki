@@ -46,7 +46,7 @@ EDAMAME Security - Feature Documentation
 
 ### AI
 
-**Description:** The AI tab provides LLM-powered security automation with two subtabs. Agent shows 'Settings and Status' with 'Do it for me'/'Recommend' buttons, Cloud LLM OAuth connection (or 'Use your own LLM' dropdown for Claude/OpenAI/Ollama), and 'Auto run' toggle for scheduled processing. The Action History section displays all AI decisions with color-coded status badges (Resolved/Pending confirmation/Escalated/Failed/Obsolete), filterable by type (Threats, Policies, Network, Traffic, Identity breaches). Click any action to see reasoning, token usage, and Undo/Confirm buttons. MCP Server (desktop-only) shows server status, port configuration (default 3000), 'Listen on all interfaces' toggle, PSK generation for authentication, and 'Enable MCP Server' button. This enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
+**Description:** The AI tab provides LLM-powered security automation with three subtabs. Overview is the 'Easy Mode' landing page featuring big activation buttons for 'AI Security Watchdog' (manual confirmation required) and 'AI Security Assistant' (auto-confirm enabled), configuration status indicators for Threats/Traffic/Identity/Network modules, OAuth sign-in to EDAMAME Portal, and a list of escalated items requiring attention. Agent provides detailed LLM configuration, action history with filtering, and advanced automation settings. MCP Server (desktop-only) enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
 
 **Action:** [📖 View Details](feature-agentic)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1770232753.292127
+- **Last Updated:** 1770327863.3822951
 
 ---
 
