@@ -23,8 +23,8 @@ EDAMAME Security - Feature Documentation
 
 ## 🚀 Quick Navigation
 
-1. [Security Advisor](feature-advisor)
-2. [AI](feature-agentic)
+1. [AI](feature-agentic)
+2. [Security Advisor](feature-advisor)
 3. [Threats](feature-posture)
 4. [Identity](feature-identity)
 5. [Network](feature-lan)
@@ -36,19 +36,19 @@ EDAMAME Security - Feature Documentation
 
 ## 📋 Feature Details
 
-### Security Advisor
-
-**Description:** The Advisor is your central security command center. At the top, a banner displays your Security Score as stars alongside a summary like 'Critical: 34 security issues need attention'. Five colorful category cards (Policies, Threats, Network, Identity breaches, Traffic) show todo counts with distinctive icons. The Recommendations section below lists all actionable items with priority badges (High/Medium/Low) and type filters. Filter by priority to tackle the most critical issues first, or by type to focus on specific categories. Clicking any recommendation opens a detail pane with full context and action buttons. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
-
-**Action:** [📖 View Details](feature-advisor)
-
----
-
 ### AI
 
 **Description:** The AI tab provides LLM-powered security automation with three subtabs. Overview is the 'Easy Mode' landing page featuring big activation buttons for 'AI Security Watchdog' (manual confirmation required) and 'AI Security Assistant' (auto-confirm enabled), configuration status indicators for Threats/Traffic/Identity/Network modules, OAuth sign-in to EDAMAME Portal, and a list of escalated items requiring attention. Agent provides detailed LLM configuration, action history with filtering, and advanced automation settings. MCP Server (desktop-only) enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
 
 **Action:** [📖 View Details](feature-agentic)
+
+---
+
+### Security Advisor
+
+**Description:** The Advisor is your central security command center. At the top, a banner displays your Security Score as stars alongside a summary like 'Critical: 34 security issues need attention'. Five colorful category cards (Policies, Threats, Network, Identity breaches, Traffic) show todo counts with distinctive icons. The Recommendations section below lists all actionable items with priority badges (High/Medium/Low) and type filters. Filter by priority to tackle the most critical issues first, or by type to focus on specific categories. Clicking any recommendation opens a detail pane with full context and action buttons. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
+
+**Action:** [📖 View Details](feature-advisor)
 
 ---
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1770359029.5500796
+- **Last Updated:** 1770372175.6696112
 
 ---
 
