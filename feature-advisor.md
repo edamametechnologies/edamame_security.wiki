@@ -101,6 +101,19 @@ The Recommendations/Advices section (scrollable list below the dashboard) shows 
 **Description:**
 The Score tab displays a radar/spider chart visualization centered on the screen, with five axes representing security domains: Credentials (top), Network (right), System services (bottom-right), System integrity (bottom-left), and Applications (left). The purple filled area shows your current score in each domain - areas that extend further toward the outer ring indicate stronger security. Concentric circles mark the 25, 50, and 75 percentile levels. Below the chart, your overall star rating is displayed (0-5 stars, with partial stars for fractional scores). A prominent green 'Show me how to improve!' button links directly to the Threats view where you can remediate issues to raise your score.
 
+
+---
+
+<div align="center">
+
+![Score – Multi-Dimensional Security Assessment](images/01_advisor_score.png)
+
+*Screenshot of Score – Multi-Dimensional Security Assessment*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 

@@ -36,9 +36,11 @@ The Overview tab is the 'Easy Mode' landing page for quick AI activation. Two la
 
 <div align="center">
 
-![Overview – Easy Mode Activation](images/00_ai_overview.png)
+| List View | Detail View |
+|:---:|:---:|
+| ![Overview – Easy Mode Activation - List](images/00_ai_overview.png) | ![Overview – Easy Mode Activation - Detail](images/00_ai_overview_selected.png) |
 
-*Screenshot of Overview – Easy Mode Activation*
+*Screenshot of Overview – Easy Mode Activation - Multi-pane layout showing list and detail views*
 
 </div>
 
