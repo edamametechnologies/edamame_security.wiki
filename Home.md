@@ -46,7 +46,7 @@ EDAMAME Security - Feature Documentation
 
 ### Security Advisor
 
-**Description:** The Advisor is your central security command center. At the top, a banner displays your Security Score as stars alongside a summary like 'Critical: 34 security issues need attention'. Five colorful category cards (Policies, Threats, Network, Identity breaches, Traffic) show todo counts with distinctive icons. The Recommendations section below lists all actionable items with priority badges (High/Medium/Low) and type filters. Filter by priority to tackle the most critical issues first, or by type to focus on specific categories. Clicking any recommendation opens a detail pane with full context and action buttons. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
+**Description:** The Advisor is your central security command center with two subtabs: Overview and Score. The Overview shows your Security Score as stars, category summary cards (Policies, Threats, Network, Identity breaches, Traffic) with todo counts, and a Recommendations list with priority badges (High/Medium/Low) and type filters. The Score subtab displays a radar chart visualization of your security posture across five domains (Credentials, Network, System services, System integrity, Applications) with an overall star rating. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
 
 **Action:** [📖 View Details](feature-advisor)
 
@@ -54,7 +54,7 @@ EDAMAME Security - Feature Documentation
 
 ### Threats
 
-**Description:** The Threats tab provides comprehensive security assessment with five sub-views. Score displays a radar chart showing your standing across five domains (Credentials, Network, System services, System integrity, Applications) with an overall star rating and 'Show me how to improve!' button. Threats shows an interactive red-toned treemap of active security issues grouped by category - click any threat for remediation details and one-click fix. Handled displays a green treemap of resolved threats with rollback options. Compliance maps each threat to frameworks (CIS Benchmark Level 1, ISO 27001/2, SOC 2, Personal Posture) with pass/fail status - filter by framework to focus on specific requirements. Remediations shows a timeline of all fix/rollback actions with status and timestamps. The 'Automatically manage X threat(s)' button triggers batch remediation.
+**Description:** The Threats tab provides security threat management with four sub-views. Overview shows an interactive red-toned treemap of active security issues grouped by category - click any threat for remediation details and one-click fix. Handled displays a green treemap of resolved threats with rollback options. Compliance maps each threat to frameworks (CIS Benchmark Level 1, ISO 27001/2, SOC 2, Personal Posture) with pass/fail status. Remediations shows a timeline of all fix/rollback actions with status and timestamps.
 
 **Action:** [📖 View Details](feature-posture)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1770376453.6221182
+- **Last Updated:** 1770403300.9932902
 
 ---
 

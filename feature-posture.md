@@ -7,11 +7,10 @@ Threats
 
 * [🔐 Threats](#-threats)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Score – Multi-Dimensional Security Assessment](#1--score--multi-dimensional-security-assessment)
-		* [2. 🔧 Threats – Active Security Issues](#2--threats--active-security-issues)
-		* [3. 🔧 Handled – Resolved Threats](#3--handled--resolved-threats)
-		* [4. 🔧 Compliance – Framework Alignment](#4--compliance--framework-alignment)
-		* [5. 🔧 Remediations – Action History Timeline](#5--remediations--action-history-timeline)
+		* [1. 🔧 Overview - Active Security Issues](#1--overview---active-security-issues)
+		* [2. 🔧 Handled – Resolved Threats](#2--handled--resolved-threats)
+		* [3. 🔧 Compliance – Framework Alignment](#3--compliance--framework-alignment)
+		* [4. 🔧 Remediations – Action History Timeline](#4--remediations--action-history-timeline)
 	* [📋 Contents](#-contents)
 
 ---
@@ -22,74 +21,16 @@ Threats
 
 
 > **Overview**
-> The Threats tab provides comprehensive security assessment with five sub-views. Score displays a radar chart showing your standing across five domains (Credentials, Network, System services, System integrity, Applications) with an overall star rating and 'Show me how to improve!' button. Threats shows an interactive red-toned treemap of active security issues grouped by category - click any threat for remediation details and one-click fix. Handled displays a green treemap of resolved threats with rollback options. Compliance maps each threat to frameworks (CIS Benchmark Level 1, ISO 27001/2, SOC 2, Personal Posture) with pass/fail status - filter by framework to focus on specific requirements. Remediations shows a timeline of all fix/rollback actions with status and timestamps. The 'Automatically manage X threat(s)' button triggers batch remediation.
+> The Threats tab provides security threat management with four sub-views. Overview shows an interactive red-toned treemap of active security issues grouped by category - click any threat for remediation details and one-click fix. Handled displays a green treemap of resolved threats with rollback options. Compliance maps each threat to frameworks (CIS Benchmark Level 1, ISO 27001/2, SOC 2, Personal Posture) with pass/fail status. Remediations shows a timeline of all fix/rollback actions with status and timestamps.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Score – Multi-Dimensional Security Assessment
+### 1. 🔧 Overview - Active Security Issues
 
 
 **Description:**
-The Score tab displays a radar/spider chart visualization centered on the screen, with five axes representing security domains: Credentials (top), Network (right), System services (bottom-right), System integrity (bottom-left), and Applications (left). The purple filled area shows your current score in each domain - areas that extend further toward the outer ring indicate stronger security. Concentric circles mark the 25, 50, and 75 percentile levels. Below the chart, your overall star rating is displayed (0-5 stars, with partial stars for fractional scores). A prominent green 'Show me how to improve!' button links directly to the Threats view where you can remediate issues to raise your score.
-
-
----
-
-<div align="center">
-
-![Score – Multi-Dimensional Security Assessment](images/02_posture_score.png)
-
-*Screenshot of Score – Multi-Dimensional Security Assessment*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Overall Score – 0 to 5 Stars**
-  - Your combined security score as a star rating (0-5). Based on weighted averages of all security domains using the EDAMAME threat model. A score of 4+ stars indicates strong security posture; below 3 stars requires attention.
-
-- **Network Security Score**
-  - Evaluates firewall configuration, response to ping, open ports exposure, VPN usage, and network-level attack surface. Includes checks for Wi-Fi security and network isolation.
-
-- **System Integrity Score**
-  - Assesses OS hardening (SIP, Secure Boot), disk encryption (FileVault, BitLocker), security software status (XProtect, Windows Defender), automatic updates, and critical system configuration. Platform-specific checks for macOS, Windows, and Linux.
-
-- **System Services Score**
-  - Analyzes privileged and background services running on your system. Checks for unnecessary services, proper service isolation, and potential security implications of running processes.
-
-- **Applications Security Score**
-  - Verifies application patch status, code signing, sandbox restrictions, and browser security settings. Checks for known vulnerable software versions and recommends updates.
-
-- **Credentials Security Score**
-  - Evaluates password manager usage, MFA/2FA configuration, credential storage security, and breach exposure status. Integrates with identity breach monitoring to detect compromised credentials.
-
-
----
-
-### 2. 🔧 Threats – Active Security Issues
-
-
-**Description:**
-The Threats tab displays an interactive treemap visualization where each rectangle represents an active threat. Rectangles are sized proportionally to threat severity and grouped by category (System integrity, System services, Applications, Credentials, Network). Critical and high-severity threats appear in red/coral, while medium threats show in orange. Each rectangle displays the threat name (e.g., 'Remote login enabled', 'Disk encryption disabled', 'No antivirus enabled'). Small yellow stars indicate new threats. At the bottom, two action buttons appear: 'Go back to my score!' returns to the radar chart, and 'Automatically manage X threat(s)' triggers batch remediation. Click any threat rectangle to open a detail pane on the right showing the threat description, severity badge, remediation command preview, and a 'Push to execute' button to fix the issue with one click.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Threats – Active Security Issues - List](images/02_posture_active.png) | ![Threats – Active Security Issues - Detail](images/02_posture_active_selected.png) |
-
-*Screenshot of Threats – Active Security Issues - Multi-pane layout showing list and detail views*
-
-</div>
-
----
+The Overview tab displays an interactive treemap visualization where each rectangle represents an active threat. Rectangles are sized proportionally to threat severity and grouped by category (System integrity, System services, Applications, Credentials, Network). Critical and high-severity threats appear in red/coral, while medium threats show in orange. Each rectangle displays the threat name (e.g., 'Remote login enabled', 'Disk encryption disabled', 'No antivirus enabled'). Small yellow stars indicate new threats. At the bottom, two action buttons appear: 'Go back to my score!' returns to the radar chart, and 'Automatically manage X threat(s)' triggers batch remediation. Click any threat rectangle to open a detail pane on the right showing the threat description, severity badge, remediation command preview, and a 'Push to execute' button to fix the issue with one click.
 
 #### 📝 UI Elements & Data
 
@@ -106,7 +47,7 @@ The Threats tab displays an interactive treemap visualization where each rectang
 
 ---
 
-### 3. 🔧 Handled – Resolved Threats
+### 2. 🔧 Handled – Resolved Threats
 
 
 **Description:**
@@ -136,7 +77,7 @@ The Handled tab displays a green-tinted treemap of all resolved or inactive thre
 
 ---
 
-### 4. 🔧 Compliance – Framework Alignment
+### 3. 🔧 Compliance – Framework Alignment
 
 
 **Description:**
@@ -166,7 +107,7 @@ The Compliance tab displays a table view of all threats mapped to compliance fra
 
 ---
 
-### 5. 🔧 Remediations – Action History Timeline
+### 4. 🔧 Remediations – Action History Timeline
 
 
 **Description:**

@@ -9,6 +9,7 @@ Security Advisor
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Dashboard – Real-Time Security Overview](#1--dashboard--real-time-security-overview)
 		* [2. 🔧 Recommendations – Prioritized Action Steps](#2--recommendations--prioritized-action-steps)
+		* [3. 🔧 Score – Multi-Dimensional Security Assessment](#3--score--multi-dimensional-security-assessment)
 	* [📋 Contents](#-contents)
 
 ---
@@ -19,7 +20,7 @@ Security Advisor
 
 
 > **Overview**
-> The Advisor is your central security command center. At the top, a banner displays your Security Score as stars alongside a summary like 'Critical: 34 security issues need attention'. Five colorful category cards (Policies, Threats, Network, Identity breaches, Traffic) show todo counts with distinctive icons. The Recommendations section below lists all actionable items with priority badges (High/Medium/Low) and type filters. Filter by priority to tackle the most critical issues first, or by type to focus on specific categories. Clicking any recommendation opens a detail pane with full context and action buttons. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
+> The Advisor is your central security command center with two subtabs: Overview and Score. The Overview shows your Security Score as stars, category summary cards (Policies, Threats, Network, Identity breaches, Traffic) with todo counts, and a Recommendations list with priority badges (High/Medium/Low) and type filters. The Score subtab displays a radar chart visualization of your security posture across five domains (Credentials, Network, System services, System integrity, Applications) with an overall star rating. The Advisor aggregates threats from system security, network anomalies, identity breaches, policy violations, and suspicious traffic into a single actionable dashboard.
 
 ## ⚙️ Sub-Features
 
@@ -90,6 +91,36 @@ The Recommendations/Advices section (scrollable list below the dashboard) shows 
 </div>
 
 ---
+
+
+---
+
+### 3. 🔧 Score – Multi-Dimensional Security Assessment
+
+
+**Description:**
+The Score tab displays a radar/spider chart visualization centered on the screen, with five axes representing security domains: Credentials (top), Network (right), System services (bottom-right), System integrity (bottom-left), and Applications (left). The purple filled area shows your current score in each domain - areas that extend further toward the outer ring indicate stronger security. Concentric circles mark the 25, 50, and 75 percentile levels. Below the chart, your overall star rating is displayed (0-5 stars, with partial stars for fractional scores). A prominent green 'Show me how to improve!' button links directly to the Threats view where you can remediate issues to raise your score.
+
+#### 📝 UI Elements & Data
+
+
+- **Overall Score – 0 to 5 Stars**
+  - Your combined security score as a star rating (0-5). Based on weighted averages of all security domains using the EDAMAME threat model. A score of 4+ stars indicates strong security posture; below 3 stars requires attention.
+
+- **Network Security Score**
+  - Evaluates firewall configuration, response to ping, open ports exposure, VPN usage, and network-level attack surface. Includes checks for Wi-Fi security and network isolation.
+
+- **System Integrity Score**
+  - Assesses OS hardening (SIP, Secure Boot), disk encryption (FileVault, BitLocker), security software status (XProtect, Windows Defender), automatic updates, and critical system configuration. Platform-specific checks for macOS, Windows, and Linux.
+
+- **System Services Score**
+  - Analyzes privileged and background services running on your system. Checks for unnecessary services, proper service isolation, and potential security implications of running processes.
+
+- **Applications Security Score**
+  - Verifies application patch status, code signing, sandbox restrictions, and browser security settings. Checks for known vulnerable software versions and recommends updates.
+
+- **Credentials Security Score**
+  - Evaluates password manager usage, MFA/2FA configuration, credential storage security, and breach exposure status. Integrates with identity breach monitoring to detect compromised credentials.
 
 ## 📋 Contents
 
