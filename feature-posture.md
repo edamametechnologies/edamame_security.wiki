@@ -32,6 +32,21 @@ Threats
 **Description:**
 The Overview tab displays an interactive treemap visualization where each rectangle represents an active threat. Rectangles are sized proportionally to threat severity and grouped by category (System integrity, System services, Applications, Credentials, Network). Critical and high-severity threats appear in red/coral, while medium threats show in orange. Each rectangle displays the threat name (e.g., 'Remote login enabled', 'Disk encryption disabled', 'No antivirus enabled'). Small yellow stars indicate new threats. At the bottom, two action buttons appear: 'Go back to my score!' returns to the radar chart, and 'Automatically manage X threat(s)' triggers batch remediation. Click any threat rectangle to open a detail pane on the right showing the threat description, severity badge, remediation command preview, and a 'Push to execute' button to fix the issue with one click.
 
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Overview - Active Security Issues - List](images/02_posture_overview.png) | ![Overview - Active Security Issues - Detail](images/02_posture_overview_selected.png) |
+
+*Screenshot of Overview - Active Security Issues - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
