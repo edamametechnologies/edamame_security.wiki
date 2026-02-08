@@ -8,8 +8,9 @@ AI
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Overview – Easy Mode Activation](#1--overview--easy-mode-activation)
-		* [2. 🔧 Agent – AI-Powered Security Automation](#2--agent--ai-powered-security-automation)
-		* [3. 🔧 MCP Server – External AI Integration](#3--mcp-server--external-ai-integration)
+		* [2. 🔧 Radar – Visual Action Priority Map](#2--radar--visual-action-priority-map)
+		* [3. 🔧 Agent – AI-Powered Security Automation](#3--agent--ai-powered-security-automation)
+		* [4. 🔧 MCP Server – External AI Integration](#4--mcp-server--external-ai-integration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -20,7 +21,7 @@ AI
 
 
 > **Overview**
-> The AI tab provides LLM-powered security automation with three subtabs. Overview is the 'Easy Mode' landing page featuring big activation buttons for 'AI Security Watchdog' (manual confirmation required) and 'AI Security Assistant' (auto-confirm enabled), configuration status indicators for Threats/Traffic/Identity/Network modules, OAuth sign-in to EDAMAME Portal, and a list of escalated items requiring attention. Agent provides detailed LLM configuration, action history with filtering, and advanced automation settings. MCP Server (desktop-only) enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
+> The AI tab provides LLM-powered security automation with four subtabs. Overview is the 'Easy Mode' landing page featuring big activation buttons for 'AI Security Watchdog' (manual confirmation required) and 'AI Security Assistant' (auto-confirm enabled), configuration status indicators for Threats/Traffic/Identity/Network modules, OAuth sign-in to EDAMAME Portal, and a list of escalated items requiring attention. Radar displays an interactive visual priority map of AI actions positioned by priority on concentric rings, with sweep animation, type/status filters, and activation controls. Agent provides detailed LLM configuration, action history with filtering, and advanced automation settings. MCP Server (desktop-only) enables Claude Desktop or custom AI tools to control EDAMAME via the Model Context Protocol.
 
 ## ⚙️ Sub-Features
 
@@ -64,7 +65,28 @@ The Overview tab is the 'Easy Mode' landing page for quick AI activation. Two la
 
 ---
 
-### 2. 🔧 Agent – AI-Powered Security Automation
+### 2. 🔧 Radar – Visual Action Priority Map
+
+
+**Description:**
+The Radar tab displays an interactive circular visualization of AI security actions positioned by priority on concentric rings (Critical, High, Medium, Low). A rotating sweep animation highlights items as it passes. Each action appears as a colored icon circle with a type badge (shield for threats, fingerprint for identity, wifi for network, swap for traffic, policy for compliance). Process icons, device type icons, and breach logos provide visual identification. Status and type filter chips at the top let you focus on specific categories. Two large activation buttons with glow animation (Watchdog and Assistant) sit at the bottom alongside OAuth connection controls. Click any item to open its detail card in a side pane (multi-pane mode on wide screens) or as an overlay. Items drift slowly within their priority ring with collision avoidance for organic motion.
+
+#### 📝 UI Elements & Data
+
+
+- **Priority Rings – Spatial Risk Mapping**
+  - Four concentric rings position actions by priority: Critical (innermost, red tint), High (orange), Medium (blue), Low (outermost, subtle). Items closer to center require more urgent attention. Cross-hairs and priority labels provide visual reference.
+
+- **Filters – Status and Type Selection**
+  - Top-left status filters toggle between All, Escalated, and Pending Confirmation items. Top-right type filters focus on specific categories: Threats, Traffic, Network, Identity, or Policy. Counts appear on each filter badge.
+
+- **Activation Controls – Quick AI Start**
+  - Large Watchdog and Assistant buttons at the bottom with glow animation when active. OAuth connection controls in the center provide sign-in, disconnect, and portal access. Matches the Overview tab controls for consistent activation.
+
+
+---
+
+### 3. 🔧 Agent – AI-Powered Security Automation
 
 
 **Description:**
@@ -115,7 +137,7 @@ The Agent tab displays a 'Settings and Status' panel at the top with 'Do it for 
 
 ---
 
-### 3. 🔧 MCP Server – External AI Integration
+### 4. 🔧 MCP Server – External AI Integration
 
 
 **Description:**
