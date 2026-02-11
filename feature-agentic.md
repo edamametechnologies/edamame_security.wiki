@@ -56,6 +56,21 @@ Start here for the quickest AI onboarding flow. Choose automation mode, verify m
 **Description:**
 Use Radar for visual prioritization when many actions are pending. Filter by type/status, open highest-priority points first, then confirm or escalate from details.
 
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Radar – Visual Action Priority Map - List](images/00_ai_radar.png) | ![Radar – Visual Action Priority Map - Detail](images/00_ai_radar_selected.png) |
+
+*Screenshot of Radar – Visual Action Priority Map - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
