@@ -38,7 +38,7 @@ EDAMAME Security - Feature Documentation
 
 ### AI
 
-**Description:** Use this tab to automate security triage and remediation with AI. Start in Overview to choose Watchdog or Assistant mode, then monitor decisions in Radar and Agent, and keep MCP disabled unless external integrations are required.
+**Description:** Use this tab to automate security triage and remediation with AI. Start in Radar to choose Watchdog or Assistant mode and visualize action priorities, then drill into Agent for detailed history and LLM configuration, and keep MCP disabled unless external integrations are required.
 
 **Action:** [📖 View Details](feature-agentic)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1770813911.4370081
+- **Last Updated:** 1770815221.081691
 
 ---
 

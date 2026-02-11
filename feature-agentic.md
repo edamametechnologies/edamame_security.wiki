@@ -7,10 +7,9 @@ AI
 
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Overview – Easy Mode Activation](#1--overview--easy-mode-activation)
-		* [2. 🔧 Radar – Visual Action Priority Map](#2--radar--visual-action-priority-map)
-		* [3. 🔧 Agent – AI-Powered Security Automation](#3--agent--ai-powered-security-automation)
-		* [4. 🔧 MCP Server – External AI Integration](#4--mcp-server--external-ai-integration)
+		* [1. 🔧 Radar – Easy Onboarding and Visual Action Priority Map](#1--radar--easy-onboarding-and-visual-action-priority-map)
+		* [2. 🔧 Agent – AI-Powered Security Automation](#2--agent--ai-powered-security-automation)
+		* [3. 🔧 MCP Server – External AI Integration](#3--mcp-server--external-ai-integration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -21,40 +20,16 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Overview to choose Watchdog or Assistant mode, then monitor decisions in Radar and Agent, and keep MCP disabled unless external integrations are required.
+> Use this tab to automate security triage and remediation with AI. Start in Radar to choose Watchdog or Assistant mode and visualize action priorities, then drill into Agent for detailed history and LLM configuration, and keep MCP disabled unless external integrations are required.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Overview – Easy Mode Activation
+### 1. 🔧 Radar – Easy Onboarding and Visual Action Priority Map
 
 
 **Description:**
-Start here for the quickest AI onboarding flow. Choose automation mode, verify module readiness, sign in if needed, then process the attention queue from highest risk to lowest.
-
-#### 📝 UI Elements & Data
-
-
-- **AI Security Watchdog – Manual Confirmation**
-  - Use Watchdog when human validation is required before any change. Review each proposal and approve only actions that match your policy.
-
-- **AI Security Assistant – Auto-Confirm**
-  - Use Assistant for autonomous handling of safe actions. Focus your review time on escalated decisions only.
-
-- **Configuration Status – Module Readiness**
-  - Check module readiness before relying on automation. Configure any gray module to improve decision quality.
-
-- **Items Needing Attention – Action Queue**
-  - Use this queue for daily AI reviews. Open each item, validate evidence, then confirm, undo, or defer explicitly.
-
-
----
-
-### 2. 🔧 Radar – Visual Action Priority Map
-
-
-**Description:**
-Use Radar for visual prioritization when many actions are pending. Filter by type/status, open highest-priority points first, then confirm or escalate from details.
+Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mode, verify module readiness via status indicators, sign in if needed, then visually prioritize actions from inner rings (critical) to outer rings (low). Filter by type/status and open highest-priority points first.
 
 #### 📝 UI Elements & Data
 
@@ -66,12 +41,12 @@ Use Radar for visual prioritization when many actions are pending. Filter by typ
   - Use filters to isolate one workload type at a time. This keeps triage focused and avoids missing urgent items.
 
 - **Activation Controls – Quick AI Start**
-  - Switch automation mode from Radar without losing context. Confirm sign-in state before launching cloud-backed runs.
+  - Activate or switch automation mode directly from Radar. Confirm sign-in state and module readiness before launching cloud-backed runs.
 
 
 ---
 
-### 3. 🔧 Agent – AI-Powered Security Automation
+### 2. 🔧 Agent – AI-Powered Security Automation
 
 
 **Description:**
@@ -122,7 +97,7 @@ Use Agent for full control of providers, schedules, and action audit. Configure 
 
 ---
 
-### 4. 🔧 MCP Server – External AI Integration
+### 3. 🔧 MCP Server – External AI Integration
 
 
 **Description:**
