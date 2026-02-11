@@ -31,6 +31,21 @@ AI
 **Description:**
 Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mode, verify module readiness via status indicators, sign in if needed, then visually prioritize actions from inner rings (critical) to outer rings (low). Filter by type/status and open highest-priority points first.
 
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Radar – Easy Onboarding and Visual Action Priority Map - List](images/00_ai_radar.png) | ![Radar – Easy Onboarding and Visual Action Priority Map - Detail](images/00_ai_radar_selected.png) |
+
+*Screenshot of Radar – Easy Onboarding and Visual Action Priority Map - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
