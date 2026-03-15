@@ -151,6 +151,19 @@ Use AI Settings as the single admin surface for portal sign-in, custom providers
 **Description:**
 Use Agent Divergence to compare declared intent against current telemetry and to review high-signal safety-floor findings. The divergence surface focuses on intent mismatch for otherwise normal behavior, while the vulnerability detector retains handled-session sensitive-file access and other model-independent critical signals.
 
+
+---
+
+<div align="center">
+
+![Agent Divergence – Behavioral Intent vs Live Security Reality](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence.png)
+
+*Screenshot of Agent Divergence – Behavioral Intent vs Live Security Reality*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -171,6 +184,21 @@ Use Agent Divergence to compare declared intent against current telemetry and to
 
 **Description:**
 Use Divergence History to review how the behavioral model evolved over time, how verdicts changed, and which safety-floor findings were raised or dismissed across detector runs.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history.png) | ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history_selected.png) |
+
+*Screenshot of Divergence History – Injection, Verdict, and Safety-Floor Timeline - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 
