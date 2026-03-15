@@ -38,7 +38,7 @@ Use this dashboard as your operational security cockpit. Review score and catego
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Dashboard – Real-Time Security Overview - List](images/01_advisor_main.png) | ![Dashboard – Real-Time Security Overview - Detail](images/01_advisor_main_selected.png) |
+| ![Dashboard – Real-Time Security Overview - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_advisor_main.png) | ![Dashboard – Real-Time Security Overview - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_advisor_main_selected.png) |
 
 *Screenshot of Dashboard – Real-Time Security Overview - Multi-pane layout showing list and detail views*
 
@@ -84,7 +84,7 @@ Treat recommendations as your execution queue. Open each card, validate context,
 
 <div align="center">
 
-![Recommendations – Prioritized Action Steps](images/01_advisor_advices.png)
+![Recommendations – Prioritized Action Steps](https://github.com/edamametechnologies/edamame_security/wiki/images/01_advisor_advices.png)
 
 *Screenshot of Recommendations – Prioritized Action Steps*
 
@@ -106,7 +106,7 @@ Use the radar to find weakest security domains quickly. Prioritize remediation o
 
 <div align="center">
 
-![Score – Multi-Dimensional Security Assessment](images/01_advisor_score.png)
+![Score – Multi-Dimensional Security Assessment](https://github.com/edamametechnologies/edamame_security/wiki/images/01_advisor_score.png)
 
 *Screenshot of Score – Multi-Dimensional Security Assessment*
 
@@ -143,7 +143,7 @@ Use the radar to find weakest security domains quickly. Prioritize remediation o
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

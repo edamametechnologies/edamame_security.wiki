@@ -41,7 +41,7 @@ Use Radar for fast situational awareness of your LAN perimeter. Trigger scans, i
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Radar – Interactive Device Map - List](images/04_lan_radar.png) | ![Radar – Interactive Device Map - Detail](images/04_lan_radar_selected.png) |
+| ![Radar – Interactive Device Map - List](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_radar.png) | ![Radar – Interactive Device Map - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_radar_selected.png) |
 
 *Screenshot of Radar – Interactive Device Map - Multi-pane layout showing list and detail views*
 
@@ -65,7 +65,7 @@ Use Table when you need precise filtering and sorting across many hosts. Validat
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Table – Sortable Device List - List](images/04_lan_table.png) | ![Table – Sortable Device List - Detail](images/04_lan_table_selected.png) |
+| ![Table – Sortable Device List - List](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_table.png) | ![Table – Sortable Device List - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_table_selected.png) |
 
 *Screenshot of Table – Sortable Device List - Multi-pane layout showing list and detail views*
 
@@ -89,7 +89,7 @@ Use Detailed cards for rapid visual triage. Open suspicious cards to confirm ven
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Detailed – Device Card View - List](images/04_lan_detailed.png) | ![Detailed – Device Card View - Detail](images/04_lan_detailed_selected.png) |
+| ![Detailed – Device Card View - List](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_detailed.png) | ![Detailed – Device Card View - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_detailed_selected.png) |
 
 *Screenshot of Detailed – Device Card View - Multi-pane layout showing list and detail views*
 
@@ -111,7 +111,7 @@ Use this history to compare posture by network location. Investigate unexpected 
 
 <div align="center">
 
-![Networks – Connection History](images/04_lan_networks.png)
+![Networks – Connection History](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_networks.png)
 
 *Screenshot of Networks – Connection History*
 
@@ -135,7 +135,7 @@ Use this timeline to monitor device churn. Track new, reactivated, and inactive 
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Events – Device Activity Timeline - List](images/04_lan_events.png) | ![Events – Device Activity Timeline - Detail](images/04_lan_events_selected.png) |
+| ![Events – Device Activity Timeline - List](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_events.png) | ![Events – Device Activity Timeline - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/04_lan_events_selected.png) |
 
 *Screenshot of Events – Device Activity Timeline - Multi-pane layout showing list and detail views*
 
@@ -172,7 +172,7 @@ Use this section to understand discovery and enrichment mechanisms. It helps you
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

@@ -7,9 +7,11 @@ AI
 
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Radar – Easy Onboarding and Visual Action Priority Map](#1--radar--easy-onboarding-and-visual-action-priority-map)
-		* [2. 🔧 Agent – AI-Powered Security Automation](#2--agent--ai-powered-security-automation)
-		* [3. 🔧 MCP Server – External AI Integration](#3--mcp-server--external-ai-integration)
+		* [1. 🔧 Security Agent – Easy Onboarding and Visual Action Priority Map](#1--security-agent--easy-onboarding-and-visual-action-priority-map)
+		* [2. 🔧 Agent History – AI Action Audit Trail](#2--agent-history--ai-action-audit-trail)
+		* [3. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#3--ai-settings--provider-delivery-and-mcp-configuration)
+		* [4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#4--agent-divergence--behavioral-intent-vs-live-security-reality)
+		* [5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline](#5--divergence-history--injection-verdict-and-safety-floor-timeline)
 	* [📋 Contents](#-contents)
 
 ---
@@ -20,16 +22,16 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Radar to choose Watchdog or Assistant mode and visualize action priorities, then drill into Agent for detailed history and LLM configuration, and keep MCP disabled unless external integrations are required.
+> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review, use Agent Divergence to compare declared intent against live telemetry, review timelines in Divergence History, and manage portal sign-in, delivery channels, custom LLMs, and MCP access from AI Settings.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Radar – Easy Onboarding and Visual Action Priority Map
+### 1. 🔧 Security Agent – Easy Onboarding and Visual Action Priority Map
 
 
 **Description:**
-Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mode, verify module readiness via status indicators, sign in if needed, then visually prioritize actions from inner rings (critical) to outer rings (low). Filter by type/status and open highest-priority points first.
+Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mode, set the loop cadence directly on the radar, sign in if needed, then visually prioritize actions from inner rings (critical) to outer rings (low). Filter by type/status and open highest-priority points first.
 
 
 ---
@@ -38,9 +40,9 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Radar – Easy Onboarding and Visual Action Priority Map - List](images/00_ai_radar.png) | ![Radar – Easy Onboarding and Visual Action Priority Map - Detail](images/00_ai_radar_selected.png) |
+| ![Security Agent – Easy Onboarding and Visual Action Priority Map - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_radar.png) | ![Security Agent – Easy Onboarding and Visual Action Priority Map - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_radar_selected.png) |
 
-*Screenshot of Radar – Easy Onboarding and Visual Action Priority Map - Multi-pane layout showing list and detail views*
+*Screenshot of Security Agent – Easy Onboarding and Visual Action Priority Map - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -55,17 +57,17 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 - **Filters – Status and Type Selection**
   - Use filters to isolate one workload type at a time. This keeps triage focused and avoids missing urgent items.
 
-- **Activation Controls – Quick AI Start**
-  - Activate or switch automation mode directly from Radar. Confirm sign-in state and module readiness before launching cloud-backed runs.
+- **Activation Controls and Loop Cadence – Quick AI Start**
+  - Activate or switch automation mode directly from the radar and tune cadence in place. Confirm sign-in state before launching cloud-backed runs.
 
 
 ---
 
-### 2. 🔧 Agent – AI-Powered Security Automation
+### 2. 🔧 Agent History – AI Action Audit Trail
 
 
 **Description:**
-Use Agent for full control of providers, schedules, and action audit. Configure your LLM source, run the right mode, and review outcomes continuously.
+Use Agent History as your audit trail of AI decisions. Filter by status or type, inspect reasoning, and confirm or undo actions from the detail pane.
 
 
 ---
@@ -74,9 +76,9 @@ Use Agent for full control of providers, schedules, and action audit. Configure 
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Agent – AI-Powered Security Automation - List](images/00_ai_agent.png) | ![Agent – AI-Powered Security Automation - Detail](images/00_ai_agent_selected.png) |
+| ![Agent History – AI Action Audit Trail - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agent.png) | ![Agent History – AI Action Audit Trail - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agent_selected.png) |
 
-*Screenshot of Agent – AI-Powered Security Automation - Multi-pane layout showing list and detail views*
+*Screenshot of Agent History – AI Action Audit Trail - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -84,21 +86,6 @@ Use Agent for full control of providers, schedules, and action audit. Configure 
 
 #### 📝 UI Elements & Data
 
-
-- **Do It For Me – Fully Automatic Mode**
-  - Run this mode for fast automated cleanup. Review escalated leftovers afterward to keep control.
-
-- **Analyze & Recommend – Review Before Execution**
-  - Use this mode when every change needs approval. Validate reasoning, then execute selected actions.
-
-- **Scheduled Automation – Hands-Free Security**
-  - Schedule recurring runs to maintain baseline hygiene. Start conservatively, then tighten cadence as confidence grows.
-
-- **Cloud LLM – EDAMAME Portal AI Service**
-  - Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
-
-- **Use Your Own LLM – BYOLLM**
-  - Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
 
 - **Action History – Complete Audit Trail**
   - Use history as your audit trail of AI decisions. Filter by status/type and apply confirm or undo actions safely.
@@ -106,26 +93,23 @@ Use Agent for full control of providers, schedules, and action audit. Configure 
 - **Token Usage – Monitor AI Consumption**
   - Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
 
-- **Slack Integration – Team Notifications**
-  - Send routine summaries and critical escalations to team channels. Separate channels to reduce alert fatigue.
-
 
 ---
 
-### 3. 🔧 MCP Server – External AI Integration
+### 3. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
-Use MCP Server only for external AI integrations. Configure port and PSK securely, validate connectivity, and disable when not actively used.
+Use AI Settings as the single admin surface for portal sign-in, custom providers, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
 
 
 ---
 
 <div align="center">
 
-![MCP Server – External AI Integration](images/00_ai_mcp_server.png)
+![AI Settings – Provider, Delivery, and MCP Configuration](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server.png)
 
-*Screenshot of MCP Server – External AI Integration*
+*Screenshot of AI Settings – Provider, Delivery, and MCP Configuration*
 
 </div>
 
@@ -133,6 +117,18 @@ Use MCP Server only for external AI integrations. Configure port and PSK securel
 
 #### 📝 UI Elements & Data
 
+
+- **Cloud LLM – EDAMAME Portal AI Service**
+  - Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
+
+- **Use Your Own LLM – BYOLLM**
+  - Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
+
+- **Slack Delivery – Team Notifications**
+  - Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
+
+- **Telegram Delivery – Interactive Predefined Replies**
+  - Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
 
 - **Server Controls – Start/Stop MCP**
   - Start MCP only when external tools need access. Stop it when idle to reduce exposure.
@@ -146,6 +142,48 @@ Use MCP Server only for external AI integrations. Configure port and PSK securel
 - **Available Tools – 9 Security APIs**
   - Review available tools to define a safe access scope. Enable only actions approved by your governance model.
 
+
+---
+
+### 4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
+
+
+**Description:**
+Use Agent Divergence to compare declared intent against current telemetry and to review high-signal safety-floor findings. The divergence surface focuses on intent mismatch for otherwise normal behavior, while the vulnerability detector retains handled-session sensitive-file access and other model-independent critical signals.
+
+#### 📝 UI Elements & Data
+
+
+- **Behavioral Model – Declared Intent Window**
+  - Use this section to confirm what Cursor said it would do before you interpret any divergence verdict.
+
+- **Divergence Verdict – Correlated Evidence Review**
+  - Use this section to determine whether observed behavior still matches the declared behavioral model.
+
+- **Safety Floor / CVE – Model-Independent Critical Checks**
+  - Use this section as a critical safety net: it raises high-signal findings even when there is no behavioral model or the model is stale, and it owns handled-session sensitive-file access instead of duplicating the divergence surface.
+
+
+---
+
+### 5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline
+
+
+**Description:**
+Use Divergence History to review how the behavioral model evolved over time, how verdicts changed, and which safety-floor findings were raised or dismissed across detector runs.
+
+#### 📝 UI Elements & Data
+
+
+- **Behavioral Model Injections – Published Intent Snapshots**
+  - Use this history to confirm which intent window was active before a later verdict or detector finding appeared.
+
+- **Divergence Verdicts – Correlated Outcome Timeline**
+  - Use this timeline to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
+
+- **Safety-Floor Reports – Detector Timeline**
+  - Use this section to audit which model-independent critical findings persisted, cleared, or were explicitly handled over time.
+
 ## 📋 Contents
 
 
@@ -154,7 +192,7 @@ Use MCP Server only for external AI integrations. Configure port and PSK securel
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

@@ -39,7 +39,7 @@ Use Sunburst for live macro traffic awareness. Start capture, filter by protocol
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Sunburst – Live Traffic Visualization - List](images/06_capture_sunburst.png) | ![Sunburst – Live Traffic Visualization - Detail](images/06_capture_sunburst_selected.png) |
+| ![Sunburst – Live Traffic Visualization - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sunburst.png) | ![Sunburst – Live Traffic Visualization - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sunburst_selected.png) |
 
 *Screenshot of Sunburst – Live Traffic Visualization - Multi-pane layout showing list and detail views*
 
@@ -75,7 +75,7 @@ Use Sessions for forensic-level review of individual connections. Inspect detail
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Sessions – Connection Details Table - List](images/06_capture_sessions.png) | ![Sessions – Connection Details Table - Detail](images/06_capture_sessions_selected.png) |
+| ![Sessions – Connection Details Table - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sessions.png) | ![Sessions – Connection Details Table - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sessions_selected.png) |
 
 *Screenshot of Sessions – Connection Details Table - Multi-pane layout showing list and detail views*
 
@@ -106,7 +106,7 @@ Use this view to baseline network behavior by application. Investigate processes
 
 <div align="center">
 
-![Processes – Per-Application Traffic](images/06_capture_processes.png)
+![Processes – Per-Application Traffic](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_processes.png)
 
 *Screenshot of Processes – Per-Application Traffic*
 
@@ -130,7 +130,7 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Anomaly history – Flagged Sessions - List](images/06_capture_history.png) | ![Anomaly history – Flagged Sessions - Detail](images/06_capture_history_selected.png) |
+| ![Anomaly history – Flagged Sessions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history.png) | ![Anomaly history – Flagged Sessions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history_selected.png) |
 
 *Screenshot of Anomaly history – Flagged Sessions - Multi-pane layout showing list and detail views*
 
@@ -146,7 +146,7 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

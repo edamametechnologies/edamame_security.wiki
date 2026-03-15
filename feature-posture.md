@@ -39,7 +39,7 @@ Use this view to triage active hardening issues. Open threat details, apply safe
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Overview - Active Security Issues - List](images/02_posture_overview.png) | ![Overview - Active Security Issues - Detail](images/02_posture_overview_selected.png) |
+| ![Overview - Active Security Issues - List](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_overview.png) | ![Overview - Active Security Issues - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_overview_selected.png) |
 
 *Screenshot of Overview - Active Security Issues - Multi-pane layout showing list and detail views*
 
@@ -75,7 +75,7 @@ Use this view to review resolved items and rollback options. Roll back only when
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Handled – Resolved Threats - List](images/02_posture_inactive.png) | ![Handled – Resolved Threats - Detail](images/02_posture_inactive_selected.png) |
+| ![Handled – Resolved Threats - List](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_inactive.png) | ![Handled – Resolved Threats - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_inactive_selected.png) |
 
 *Screenshot of Handled – Resolved Threats - Multi-pane layout showing list and detail views*
 
@@ -105,7 +105,7 @@ Use this table to align remediation work with audit priorities. Filter by framew
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Compliance – Framework Alignment - List](images/02_posture_compliance.png) | ![Compliance – Framework Alignment - Detail](images/02_posture_compliance_selected.png) |
+| ![Compliance – Framework Alignment - List](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_compliance.png) | ![Compliance – Framework Alignment - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_compliance_selected.png) |
 
 *Screenshot of Compliance – Framework Alignment - Multi-pane layout showing list and detail views*
 
@@ -133,7 +133,7 @@ Use remediation history as a security change log. Confirm what was fixed, retry 
 
 <div align="center">
 
-![Remediations – Action History Timeline](images/02_posture_history.png)
+![Remediations – Action History Timeline](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_history.png)
 
 *Screenshot of Remediations – Action History Timeline*
 
@@ -149,7 +149,7 @@ Use remediation history as a security change log. Confirm what was fixed, retry 
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

@@ -36,7 +36,7 @@ Use this workspace to manage breach response end to end. Keep your watch list cu
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Breach Monitoring – Compromised Credentials - List](images/03_identity_main.png) | ![Breach Monitoring – Compromised Credentials - Detail](images/03_identity_main_selected.png) |
+| ![Breach Monitoring – Compromised Credentials - List](https://github.com/edamametechnologies/edamame_security/wiki/images/03_identity_main.png) | ![Breach Monitoring – Compromised Credentials - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/03_identity_main_selected.png) |
 
 *Screenshot of Breach Monitoring – Compromised Credentials - Multi-pane layout showing list and detail views*
 
@@ -67,7 +67,7 @@ Use this workspace to manage breach response end to end. Keep your watch list cu
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

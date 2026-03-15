@@ -36,7 +36,7 @@ Use this view to connect or disconnect from your organization domain securely. C
 
 <div align="center">
 
-![Connect – Domain Connection](images/05_secured_connect.png)
+![Connect – Domain Connection](https://github.com/edamametechnologies/edamame_security/wiki/images/05_secured_connect.png)
 
 *Screenshot of Connect – Domain Connection*
 
@@ -67,7 +67,7 @@ Use this view to generate portable compliance proof for partners and auditors. C
 
 <div align="center">
 
-![Certify – Shareable Security Proof](images/05_secured_certification.png)
+![Certify – Shareable Security Proof](https://github.com/edamametechnologies/edamame_security/wiki/images/05_secured_certification.png)
 
 *Screenshot of Certify – Shareable Security Proof*
 
@@ -100,7 +100,7 @@ Use this board to monitor enterprise policy compliance and access readiness. Inv
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Policies – Compliance Status - List](images/05_secured_policy.png) | ![Policies – Compliance Status - Detail](images/05_secured_policy_selected.png) |
+| ![Policies – Compliance Status - List](https://github.com/edamametechnologies/edamame_security/wiki/images/05_secured_policy.png) | ![Policies – Compliance Status - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/05_secured_policy_selected.png) |
 
 *Screenshot of Policies – Compliance Status - Multi-pane layout showing list and detail views*
 
@@ -125,7 +125,7 @@ Use this board to monitor enterprise policy compliance and access readiness. Inv
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

@@ -39,7 +39,7 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Info – App & System Status - List](images/07_config_info.png) | ![Info – App & System Status - Detail](images/07_config_info_selected.png) |
+| ![Info – App & System Status - List](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_info.png) | ![Info – App & System Status - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_info_selected.png) |
 
 *Screenshot of Info – App & System Status - Multi-pane layout showing list and detail views*
 
@@ -63,14 +63,14 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 
 **Description:**
-Use this section to tune alert signal-to-noise for your workflow. Keep high-value categories enabled and review history regularly.
+Use this section to tune local alert signal-to-noise for your workflow. Keep high-value in-app categories enabled and review history regularly.
 
 
 ---
 
 <div align="center">
 
-![Notifications – Settings & History](images/07_config_notifications.png)
+![Notifications – Settings & History](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_notifications.png)
 
 *Screenshot of Notifications – Settings & History*
 
@@ -101,7 +101,7 @@ Use this diagnostics panel to monitor packet pipeline and analyzer health. Reche
 
 <div align="center">
 
-![Traffic – Network Statistics (Desktop)](images/07_config_traffic.png)
+![Traffic – Network Statistics (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_traffic.png)
 
 *Screenshot of Traffic – Network Statistics (Desktop)*
 
@@ -123,7 +123,7 @@ Use Debug logs for root-cause analysis with support or engineering. Filter by se
 
 <div align="center">
 
-![Debug – Real-Time Logs](images/07_config_debug.png)
+![Debug – Real-Time Logs](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_debug.png)
 
 *Screenshot of Debug – Real-Time Logs*
 
@@ -139,7 +139,7 @@ Use Debug logs for root-cause analysis with support or engineering. Filter by se
 
 ## 🏠 Navigation
 
-- [← Back to Feature Overview](Home)
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
 - [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
 
 ---

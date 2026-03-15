@@ -23,14 +23,14 @@ EDAMAME Security - Feature Documentation
 
 ## 🚀 Quick Navigation
 
-1. [AI](feature-agentic)
-2. [Security Advisor](feature-advisor)
-3. [Threats](feature-posture)
-4. [Identity](feature-identity)
-5. [Network](feature-lan)
-6. [Trust](feature-secured)
-7. [Traffic](feature-capture)
-8. [Config](feature-config)
+1. [AI](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
+2. [Security Advisor](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
+3. [Threats](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
+4. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
+5. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
+6. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
+7. [Traffic](https://github.com/edamametechnologies/edamame_security/wiki/feature-capture)
+8. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
 ---
 
@@ -38,9 +38,9 @@ EDAMAME Security - Feature Documentation
 
 ### AI
 
-**Description:** Use this tab to automate security triage and remediation with AI. Start in Radar to choose Watchdog or Assistant mode and visualize action priorities, then drill into Agent for detailed history and LLM configuration, and keep MCP disabled unless external integrations are required.
+**Description:** Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review, use Agent Divergence to compare declared intent against live telemetry, review timelines in Divergence History, and manage portal sign-in, delivery channels, custom LLMs, and MCP access from AI Settings.
 
-**Action:** [📖 View Details](feature-agentic)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
 
 ---
 
@@ -48,7 +48,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Advisor as your daily starting point. Review score and recommendations, prioritize high-impact items, then open the relevant tab to resolve each risk.
 
-**Action:** [📖 View Details](feature-advisor)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
 
 ---
 
@@ -56,7 +56,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, and use history for rollback and audit traceability.
 
-**Action:** [📖 View Details](feature-posture)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
 
 ---
 
@@ -64,7 +64,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Identity to monitor breach exposure for your email accounts. Add all relevant addresses, follow remediation steps quickly, and mark incidents handled only after verification.
 
-**Action:** [📖 View Details](feature-identity)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
 
 ---
 
@@ -72,7 +72,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Network to discover devices and detect risky exposure on local environments. Scan regularly, investigate high-critical hosts and unusual ports, and validate findings before dismissal.
 
-**Action:** [📖 View Details](feature-lan)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
 
 ---
 
@@ -80,7 +80,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Trust to connect your device to organizational zero-trust controls. Join with your domain identity, track policy status, and share signed compliance evidence when requested.
 
-**Action:** [📖 View Details](feature-secured)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
 
 ---
 
@@ -88,7 +88,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Traffic for real-time network visibility and anomaly investigation on desktop. Start capture during analysis windows, inspect suspicious sessions deeply, and dismiss only validated benign activity.
 
-**Action:** [📖 View Details](feature-capture)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-capture)
 
 ---
 
@@ -96,7 +96,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Config to verify runtime status, permissions, alerts, and diagnostics. Check helper/elevation readiness, tune notification noise, and consult debug tools when troubleshooting.
 
-**Action:** [📖 View Details](feature-config)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
 ---
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 1772790825.4584084
+- **Last Updated:** 1773611708.3314912
 
 ---
 
