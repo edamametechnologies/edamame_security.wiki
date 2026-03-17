@@ -133,13 +133,13 @@ Use AI Settings as the single admin surface for portal sign-in, custom providers
 - **Server Controls – Start/Stop MCP**
   - Start MCP only when external tools need access. Stop it when idle to reduce exposure.
 
-- **PSK Authentication – Secure Access Keys**
-  - Generate a strong PSK before first use and rotate it quickly after any suspected leak.
+- **MCP Authentication – Pairing and PSK**
+  - Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
 
-- **Integration Guide – Connect Claude Desktop**
-  - Follow the integration checklist step by step. Validate with MCP Inspector before production use.
+- **Integration Guide – Cursor, OpenClaw, Claude Desktop**
+  - Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
 
-- **Available Tools – 9 Security APIs**
+- **Available Tools – 19 Security APIs**
   - Review available tools to define a safe access scope. Enable only actions approved by your governance model.
 
 
