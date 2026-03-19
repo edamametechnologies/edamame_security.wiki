@@ -22,7 +22,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review, use Agent Divergence to compare declared intent against live telemetry, review timelines in Divergence History, and manage portal sign-in, delivery channels, custom LLMs, and MCP access from AI Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review with read-status tracking, use Agent Divergence to compare declared intent against live telemetry, review timelines in Divergence History, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
 
 ## ⚙️ Sub-Features
 
@@ -67,7 +67,7 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 
 
 **Description:**
-Use Agent History as your audit trail of AI decisions. Filter by status or type, inspect reasoning, and confirm or undo actions from the detail pane.
+Use Agent History as your audit trail of AI decisions. Filter by status, type, or read state, inspect reasoning, and confirm or undo actions from the detail pane. Use Mark all as read to triage large batches.
 
 
 ---
@@ -88,7 +88,7 @@ Use Agent History as your audit trail of AI decisions. Filter by status or type,
 
 
 - **Action History – Complete Audit Trail**
-  - Use history as your audit trail of AI decisions. Filter by status/type and apply confirm or undo actions safely.
+  - Use history as your audit trail of AI decisions. Filter by status, type, or read state and apply confirm, undo, or mark-as-read actions safely.
 
 - **Token Usage – Monitor AI Consumption**
   - Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
@@ -100,7 +100,7 @@ Use Agent History as your audit trail of AI decisions. Filter by status or type,
 
 
 **Description:**
-Use AI Settings as the single admin surface for portal sign-in, custom providers, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
+Use AI Settings as the single admin surface for portal sign-in, custom providers, engine cadence tuning, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
 
 
 ---
@@ -123,6 +123,9 @@ Use AI Settings as the single admin surface for portal sign-in, custom providers
 
 - **Use Your Own LLM – BYOLLM**
   - Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
+
+- **Refresh Frequency – Engine Cadence Control**
+  - Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
 
 - **Slack Delivery – Team Notifications**
   - Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
@@ -168,7 +171,7 @@ Use Agent Divergence to compare declared intent against current telemetry and to
 
 
 - **Behavioral Model – Declared Intent Window**
-  - Use this section to confirm what Cursor said it would do before you interpret any divergence verdict.
+  - Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
 
 - **Divergence Verdict – Correlated Evidence Review**
   - Use this section to determine whether observed behavior still matches the declared behavioral model.
