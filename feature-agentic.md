@@ -22,7 +22,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review with read-status tracking, use Agent Divergence to compare declared intent against live telemetry, review timelines in Divergence History, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review with read-status tracking, use Vulnerabilities to monitor model-independent exposures, use Divergence to compare declared intent against live telemetry, review timelines in their respective History tabs, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
 
 ## ⚙️ Sub-Features
 
