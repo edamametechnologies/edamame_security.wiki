@@ -9,9 +9,11 @@ AI
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security Agent – Easy Onboarding and Visual Action Priority Map](#1--security-agent--easy-onboarding-and-visual-action-priority-map)
 		* [2. 🔧 Agent History – AI Action Audit Trail](#2--agent-history--ai-action-audit-trail)
-		* [3. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#3--ai-settings--provider-delivery-and-mcp-configuration)
-		* [4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#4--agent-divergence--behavioral-intent-vs-live-security-reality)
-		* [5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline](#5--divergence-history--injection-verdict-and-safety-floor-timeline)
+		* [3. 🔧 Vulnerabilities – Model-Independent Exposure Monitoring](#3--vulnerabilities--model-independent-exposure-monitoring)
+		* [4. 🔧 Vulnerabilities History – Safety-Floor Detector Reports](#4--vulnerabilities-history--safety-floor-detector-reports)
+		* [5. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#5--agent-divergence--behavioral-intent-vs-live-security-reality)
+		* [6. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline](#6--divergence-history--injection-verdict-and-safety-floor-timeline)
+		* [7. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#7--ai-settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -96,7 +98,141 @@ Use Agent History as your audit trail of AI decisions. Filter by status, type, o
 
 ---
 
-### 3. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
+### 3. 🔧 Vulnerabilities – Model-Independent Exposure Monitoring
+
+
+**Description:**
+Use Vulnerabilities to monitor model-independent exposures and safety-floor findings. The detector runs on its own cadence and raises high-signal findings even when there is no behavioral model. Review the LLM adjudication narrative, then triage individual findings by severity.
+
+
+---
+
+<div align="center">
+
+![Vulnerabilities – Model-Independent Exposure Monitoring](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities.png)
+
+*Screenshot of Vulnerabilities – Model-Independent Exposure Monitoring*
+
+</div>
+
+---
+
+#### 📝 UI Elements & Data
+
+
+- **Vulnerability Monitor – Detector Status and Summary**
+  - Check detector status and finding count at a glance. Pause the detector when you need to freeze the state for investigation.
+
+- **Final Adjudication – LLM Reasoning Narrative**
+  - Read the adjudication narrative to understand the overall risk picture before drilling into individual findings.
+
+- **Effective Findings – Individual Vulnerability Details**
+  - Triage findings from highest severity down. Dismiss expected findings to reduce noise in future runs.
+
+
+---
+
+### 4. 🔧 Vulnerabilities History – Safety-Floor Detector Reports
+
+
+**Description:**
+Use Vulnerabilities History to review how safety-floor findings evolved across detector runs. Filter by severity, inspect report adjudication narratives, and compare active vs dismissed findings over time.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Vulnerabilities History – Safety-Floor Detector Reports - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities_history.png) | ![Vulnerabilities History – Safety-Floor Detector Reports - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities_history_selected.png) |
+
+*Screenshot of Vulnerabilities History – Safety-Floor Detector Reports - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
+#### 📝 UI Elements & Data
+
+
+- **Report List – Filtered Timeline of Findings**
+  - Filter by severity to focus on critical findings first. Use Active / Dismissed toggle to track triage progress.
+
+- **Report Detail – Full Adjudication and Findings**
+  - Review the full adjudication narrative and individual findings to understand the complete risk picture for each detector run.
+
+
+---
+
+### 5. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
+
+
+**Description:**
+Use Divergence to compare declared agent intent against live system telemetry. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Model-independent vulnerability monitoring lives in the separate Vulnerabilities subtab.
+
+
+---
+
+<div align="center">
+
+![Agent Divergence – Behavioral Intent vs Live Security Reality](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence.png)
+
+*Screenshot of Agent Divergence – Behavioral Intent vs Live Security Reality*
+
+</div>
+
+---
+
+#### 📝 UI Elements & Data
+
+
+- **Behavioral Model – Declared Intent Window**
+  - Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
+
+- **Divergence Verdict – Correlated Evidence Review**
+  - Use this section to determine whether observed behavior still matches the declared behavioral model.
+
+- **Contributing Agents – Per-Source Intent Breakdown**
+  - Use this section to confirm which agents contributed to the merged model and verify per-source slice details before interpreting any divergence verdict.
+
+
+---
+
+### 6. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline
+
+
+**Description:**
+Use Divergence History to review how the behavioral model evolved over time and how verdicts changed. Inspect intent injection snapshots to confirm which window was active before a verdict appeared. Safety-floor detector report history lives in the separate Vulnerabilities History subtab.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history.png) | ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history_selected.png) |
+
+*Screenshot of Divergence History – Injection, Verdict, and Safety-Floor Timeline - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
+#### 📝 UI Elements & Data
+
+
+- **Behavioral Model Injections – Published Intent Snapshots**
+  - Use this history to confirm which intent window was active before a later verdict or detector finding appeared.
+
+- **Divergence Verdicts – Correlated Outcome Timeline**
+  - Use this timeline to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
+
+
+---
+
+### 7. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
@@ -144,76 +280,6 @@ Use AI Settings as the single admin surface for portal sign-in, custom providers
 
 - **Available Tools – 19 Security APIs**
   - Review available tools to define a safe access scope. Enable only actions approved by your governance model.
-
-
----
-
-### 4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
-
-
-**Description:**
-Use Agent Divergence to compare declared intent against current telemetry and to review high-signal safety-floor findings. The divergence surface focuses on intent mismatch for otherwise normal behavior, while the vulnerability detector retains handled-session sensitive-file access and other model-independent critical signals.
-
-
----
-
-<div align="center">
-
-![Agent Divergence – Behavioral Intent vs Live Security Reality](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence.png)
-
-*Screenshot of Agent Divergence – Behavioral Intent vs Live Security Reality*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Behavioral Model – Declared Intent Window**
-  - Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
-
-- **Divergence Verdict – Correlated Evidence Review**
-  - Use this section to determine whether observed behavior still matches the declared behavioral model.
-
-- **Safety Floor / CVE – Model-Independent Critical Checks**
-  - Use this section as a critical safety net: it raises high-signal findings even when there is no behavioral model or the model is stale, and it owns handled-session sensitive-file access instead of duplicating the divergence surface.
-
-
----
-
-### 5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline
-
-
-**Description:**
-Use Divergence History to review how the behavioral model evolved over time, how verdicts changed, and which safety-floor findings were raised or dismissed across detector runs.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history.png) | ![Divergence History – Injection, Verdict, and Safety-Floor Timeline - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history_selected.png) |
-
-*Screenshot of Divergence History – Injection, Verdict, and Safety-Floor Timeline - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Behavioral Model Injections – Published Intent Snapshots**
-  - Use this history to confirm which intent window was active before a later verdict or detector finding appeared.
-
-- **Divergence Verdicts – Correlated Outcome Timeline**
-  - Use this timeline to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
-
-- **Safety-Floor Reports – Detector Timeline**
-  - Use this section to audit which model-independent critical findings persisted, cleared, or were explicitly handled over time.
 
 ## 📋 Contents
 
