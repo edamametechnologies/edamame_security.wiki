@@ -71,21 +71,6 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 **Description:**
 Use Agent History as your audit trail of AI decisions. Filter by status, type, or read state, inspect reasoning, and confirm or undo actions from the detail pane. Use Mark all as read to triage large batches.
 
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Agent History – AI Action Audit Trail - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agent.png) | ![Agent History – AI Action Audit Trail - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agent_selected.png) |
-
-*Screenshot of Agent History – AI Action Audit Trail - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
 #### 📝 UI Elements & Data
 
 
@@ -103,19 +88,6 @@ Use Agent History as your audit trail of AI decisions. Filter by status, type, o
 
 **Description:**
 Use Vulnerabilities to monitor model-independent exposures and safety-floor findings. The detector runs on its own cadence and raises high-signal findings even when there is no behavioral model. Review the LLM adjudication narrative, then triage individual findings by severity.
-
-
----
-
-<div align="center">
-
-![Vulnerabilities – Model-Independent Exposure Monitoring](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities.png)
-
-*Screenshot of Vulnerabilities – Model-Independent Exposure Monitoring*
-
-</div>
-
----
 
 #### 📝 UI Elements & Data
 
