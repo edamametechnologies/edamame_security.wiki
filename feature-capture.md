@@ -11,6 +11,7 @@ Traffic
 		* [2. 🔧 Sessions – Connection Details Table](#2--sessions--connection-details-table)
 		* [3. 🔧 Processes – Per-Application Traffic](#3--processes--per-application-traffic)
 		* [4. 🔧 Anomaly history – Flagged Sessions](#4--anomaly-history--flagged-sessions)
+		* [5. 🔧 File Events – File Integrity Monitoring](#5--file-events--file-integrity-monitoring)
 	* [📋 Contents](#-contents)
 
 ---
@@ -133,6 +134,30 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 | ![Anomaly history – Flagged Sessions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history.png) | ![Anomaly history – Flagged Sessions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history_selected.png) |
 
 *Screenshot of Anomaly history – Flagged Sessions - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
+
+---
+
+### 5. 🔧 File Events – File Integrity Monitoring
+
+
+**Description:**
+Use File Events to detect unauthorized file modifications, credential harvesting, and supply chain tampering. Filter for sensitive events to focus on security-critical changes.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![File Events – File Integrity Monitoring - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_file_events.png) | ![File Events – File Integrity Monitoring - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_file_events_selected.png) |
+
+*Screenshot of File Events – File Integrity Monitoring - Multi-pane layout showing list and detail views*
 
 </div>
 

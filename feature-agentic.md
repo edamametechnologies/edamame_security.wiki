@@ -8,12 +8,11 @@ AI
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security Agent – Easy Onboarding and Visual Action Priority Map](#1--security-agent--easy-onboarding-and-visual-action-priority-map)
-		* [2. 🔧 Agent History – AI Action Audit Trail](#2--agent-history--ai-action-audit-trail)
-		* [3. 🔧 Vulnerabilities – Model-Independent Exposure Monitoring](#3--vulnerabilities--model-independent-exposure-monitoring)
-		* [4. 🔧 Vulnerabilities History – Safety-Floor Detector Reports](#4--vulnerabilities-history--safety-floor-detector-reports)
-		* [5. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#5--agent-divergence--behavioral-intent-vs-live-security-reality)
-		* [6. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline](#6--divergence-history--injection-verdict-and-safety-floor-timeline)
-		* [7. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#7--ai-settings--provider-delivery-and-mcp-configuration)
+		* [2. 🔧 Action History – AI Action Audit Trail](#2--action-history--ai-action-audit-trail)
+		* [3. 🔧 Vulnerabilities History – Safety-Floor Detector Reports](#3--vulnerabilities-history--safety-floor-detector-reports)
+		* [4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#4--agent-divergence--behavioral-intent-vs-live-security-reality)
+		* [5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline](#5--divergence-history--injection-verdict-and-safety-floor-timeline)
+		* [6. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#6--ai-settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -24,7 +23,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities, continue in Agent History for audit and review with read-status tracking, use Vulnerabilities to monitor model-independent exposures, use Divergence to compare declared intent against live telemetry, review timelines in their respective History tabs, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security Agent to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in Action History for audit and review with read-status tracking, review safety-floor vulnerability reports in Vuln. History, use Divergence to compare declared intent against live telemetry, review divergence timelines in Diverge. History, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
 
 ## ⚙️ Sub-Features
 
@@ -65,11 +64,26 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 
 ---
 
-### 2. 🔧 Agent History – AI Action Audit Trail
+### 2. 🔧 Action History – AI Action Audit Trail
 
 
 **Description:**
-Use Agent History as your audit trail of AI decisions. Filter by status, type, or read state, inspect reasoning, and confirm or undo actions from the detail pane. Use Mark all as read to triage large batches.
+Use Action History as your audit trail of AI decisions. Filter by status, type, or read state, inspect reasoning, and confirm or undo actions from the detail pane. Use Mark all as read to triage large batches.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Action History – AI Action Audit Trail - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_action_history.png) | ![Action History – AI Action Audit Trail - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_action_history_selected.png) |
+
+*Screenshot of Action History – AI Action Audit Trail - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 
@@ -83,28 +97,7 @@ Use Agent History as your audit trail of AI decisions. Filter by status, type, o
 
 ---
 
-### 3. 🔧 Vulnerabilities – Model-Independent Exposure Monitoring
-
-
-**Description:**
-Use Vulnerabilities to monitor model-independent exposures and safety-floor findings. The detector runs on its own cadence and raises high-signal findings even when there is no behavioral model. Review the LLM adjudication narrative, then triage individual findings by severity.
-
-#### 📝 UI Elements & Data
-
-
-- **Vulnerability Monitor – Detector Status and Summary**
-  - Check detector status and finding count at a glance. Pause the detector when you need to freeze the state for investigation.
-
-- **Final Adjudication – LLM Reasoning Narrative**
-  - Read the adjudication narrative to understand the overall risk picture before drilling into individual findings.
-
-- **Effective Findings – Individual Vulnerability Details**
-  - Triage findings from highest severity down. Dismiss expected findings to reduce noise in future runs.
-
-
----
-
-### 4. 🔧 Vulnerabilities History – Safety-Floor Detector Reports
+### 3. 🔧 Vulnerabilities History – Safety-Floor Detector Reports
 
 
 **Description:**
@@ -137,11 +130,11 @@ Use Vulnerabilities History to review how safety-floor findings evolved across d
 
 ---
 
-### 5. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
+### 4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
 
 
 **Description:**
-Use Divergence to compare declared agent intent against live system telemetry. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Model-independent vulnerability monitoring lives in the separate Vulnerabilities subtab.
+Use Divergence to compare declared agent intent against live system telemetry. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Model-independent vulnerability findings also appear in the Security Agent radar.
 
 
 ---
@@ -171,7 +164,7 @@ Use Divergence to compare declared agent intent against live system telemetry. T
 
 ---
 
-### 6. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline
+### 5. 🔧 Divergence History – Injection, Verdict, and Safety-Floor Timeline
 
 
 **Description:**
@@ -204,7 +197,7 @@ Use Divergence History to review how the behavioral model evolved over time and 
 
 ---
 
-### 7. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
+### 6. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
