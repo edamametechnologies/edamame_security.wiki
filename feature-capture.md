@@ -33,21 +33,6 @@ Traffic
 **Description:**
 Use Sunburst for live macro traffic awareness. Start capture, filter by protocol/status, and drill into suspicious clusters.
 
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Sunburst – Live Traffic Visualization - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sunburst.png) | ![Sunburst – Live Traffic Visualization - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sunburst_selected.png) |
-
-*Screenshot of Sunburst – Live Traffic Visualization - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
 #### 📝 UI Elements & Data
 
 
@@ -68,21 +53,6 @@ Use Sunburst for live macro traffic awareness. Start capture, filter by protocol
 
 **Description:**
 Use Sessions for forensic-level review of individual connections. Inspect details deeply before deciding to dismiss or escalate.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Sessions – Connection Details Table - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sessions.png) | ![Sessions – Connection Details Table - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_sessions_selected.png) |
-
-*Screenshot of Sessions – Connection Details Table - Multi-pane layout showing list and detail views*
-
-</div>
-
----
 
 #### 📝 UI Elements & Data
 
@@ -105,19 +75,6 @@ Use this view to baseline network behavior by application. Investigate processes
 
 ---
 
-<div align="center">
-
-![Processes – Per-Application Traffic](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_processes.png)
-
-*Screenshot of Processes – Per-Application Traffic*
-
-</div>
-
----
-
-
----
-
 ### 4. 🔧 Anomaly history – Flagged Sessions
 
 
@@ -127,41 +84,11 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 
 ---
 
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Anomaly history – Flagged Sessions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history.png) | ![Anomaly history – Flagged Sessions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_history_selected.png) |
-
-*Screenshot of Anomaly history – Flagged Sessions - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
-
----
-
 ### 5. 🔧 File Events – File Integrity Monitoring
 
 
 **Description:**
 Use File Events to detect unauthorized file modifications, credential harvesting, and supply chain tampering. Filter for sensitive events to focus on security-critical changes.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![File Events – File Integrity Monitoring - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_file_events.png) | ![File Events – File Integrity Monitoring - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_capture_file_events_selected.png) |
-
-*Screenshot of File Events – File Integrity Monitoring - Multi-pane layout showing list and detail views*
-
-</div>
-
----
 
 ## 📋 Contents
 

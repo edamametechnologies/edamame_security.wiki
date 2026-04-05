@@ -99,19 +99,6 @@ Use this diagnostics panel to monitor packet pipeline and analyzer health. Reche
 
 ---
 
-<div align="center">
-
-![Traffic – Network Statistics (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_traffic.png)
-
-*Screenshot of Traffic – Network Statistics (Desktop)*
-
-</div>
-
----
-
-
----
-
 ### 4. 🔧 Debug – Real-Time Logs
 
 
