@@ -9,7 +9,7 @@ Config
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 		* [2. 🔧 Notifications – Settings & History](#2--notifications--settings--history)
-		* [3. 🔧 Traffic – Network Statistics (Desktop)](#3--traffic--network-statistics-desktop)
+		* [3. 🔧 System – Monitoring Statistics (Desktop)](#3--system--monitoring-statistics-desktop)
 		* [4. 🔧 Debug – Real-Time Logs](#4--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
@@ -90,11 +90,24 @@ Use this section to tune local alert signal-to-noise for your workflow. Keep hig
 
 ---
 
-### 3. 🔧 Traffic – Network Statistics (Desktop)
+### 3. 🔧 System – Monitoring Statistics (Desktop)
 
 
 **Description:**
 Use this diagnostics panel to monitor packet pipeline and analyzer health. Recheck thresholds and model stats when detection quality shifts.
+
+
+---
+
+<div align="center">
+
+![System – Monitoring Statistics (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_system.png)
+
+*Screenshot of System – Monitoring Statistics (Desktop)*
+
+</div>
+
+---
 
 
 ---

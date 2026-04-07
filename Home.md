@@ -29,7 +29,7 @@ EDAMAME Security - Feature Documentation
 4. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
 5. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
 6. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
-7. [Traffic](https://github.com/edamametechnologies/edamame_security/wiki/feature-capture)
+7. [System](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
 8. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
 ---
@@ -84,11 +84,11 @@ EDAMAME Security - Feature Documentation
 
 ---
 
-### Traffic
+### System
 
-**Description:** Use Traffic for real-time network visibility and anomaly investigation on desktop. Start capture during analysis windows, inspect suspicious sessions deeply, and dismiss only validated benign activity.
+**Description:** Use System for real-time network visibility, file-event review, and anomaly investigation on desktop. Start capture during analysis windows, inspect suspicious sessions deeply, and review sensitive file changes before dismissing activity as benign.
 
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-capture)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
 
 ---
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-04-05 21:28 UTC
+- **Last Updated:** 2026-04-07 12:49 UTC
 
 ---
 
