@@ -70,21 +70,6 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 **Description:**
 Use Action History as your audit trail of AI decisions. Filter by status, type, or read state, inspect reasoning, and confirm or undo actions from the detail pane. Use Mark all as read to triage large batches.
 
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Action History – AI Action Audit Trail - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_action_history.png) | ![Action History – AI Action Audit Trail - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_action_history_selected.png) |
-
-*Screenshot of Action History – AI Action Audit Trail - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
 #### 📝 UI Elements & Data
 
 
@@ -102,21 +87,6 @@ Use Action History as your audit trail of AI decisions. Filter by status, type, 
 
 **Description:**
 Use Vulnerabilities History to review how safety-floor findings evolved across detector runs. Filter by severity, inspect report adjudication narratives, and compare active vs dismissed findings over time.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Vulnerabilities History – Safety-Floor Detector Reports - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities_history.png) | ![Vulnerabilities History – Safety-Floor Detector Reports - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_vulnerabilities_history_selected.png) |
-
-*Screenshot of Vulnerabilities History – Safety-Floor Detector Reports - Multi-pane layout showing list and detail views*
-
-</div>
-
----
 
 #### 📝 UI Elements & Data
 
