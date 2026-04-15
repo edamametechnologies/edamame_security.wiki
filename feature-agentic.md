@@ -8,10 +8,9 @@ AI
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
-		* [2. 🔧 Sec. History – AI Actions and Vulnerability Findings](#2--sec-history--ai-actions-and-vulnerability-findings)
+		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
 		* [3. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#3--agent-divergence--behavioral-intent-vs-live-security-reality)
-		* [4. 🔧 Divergence History – Injection and Verdict Timeline](#4--divergence-history--injection-and-verdict-timeline)
-		* [5. 🔧 AI Settings – Provider, Delivery, and MCP Configuration](#5--ai-settings--provider-delivery-and-mcp-configuration)
+		* [4. 🔧 Settings – Provider, Delivery, and MCP Configuration](#4--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -22,7 +21,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in Sec. History for unified action and per-finding vulnerability review with read-status tracking, use Divergence to compare declared intent against live telemetry, review behavioral and divergence timelines in Diverge. History, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from AI Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
 
 ## ⚙️ Sub-Features
 
@@ -63,11 +62,11 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 
 ---
 
-### 2. 🔧 Sec. History – AI Actions and Vulnerability Findings
+### 2. 🔧 History – AI Actions and Vulnerability Findings
 
 
 **Description:**
-Use Sec. History as the single review surface for AI decisions and vulnerability findings. Triage actions by status, type, and read state; review vulnerability findings by severity and dismissed state; use Mark all as read for large batches.
+Use History as the single review surface for AI decisions and vulnerability findings. Triage actions by status, type, and read state; review vulnerability findings by severity and dismissed state; use Mark all as read for large batches.
 
 
 ---
@@ -76,9 +75,9 @@ Use Sec. History as the single review surface for AI decisions and vulnerability
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Sec. History – AI Actions and Vulnerability Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_history.png) | ![Sec. History – AI Actions and Vulnerability Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_history_selected.png) |
+| ![History – AI Actions and Vulnerability Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_history.png) | ![History – AI Actions and Vulnerability Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_history_selected.png) |
 
-*Screenshot of Sec. History – AI Actions and Vulnerability Findings - Multi-pane layout showing list and detail views*
+*Screenshot of History – AI Actions and Vulnerability Findings - Multi-pane layout showing list and detail views*
 
 </div>
 
@@ -106,7 +105,7 @@ Use Sec. History as the single review surface for AI decisions and vulnerability
 
 
 **Description:**
-Use Divergence to compare declared agent intent against live system telemetry. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Model-independent vulnerability findings also appear in the Security radar.
+Use Divergence to compare declared agent intent against live system telemetry and review behavioral injection and verdict history. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Expand the history sections to inspect past injections and verdict outcomes. Model-independent vulnerability findings also appear in the Security radar.
 
 
 ---
@@ -133,56 +132,29 @@ Use Divergence to compare declared agent intent against live system telemetry. T
 - **Contributing Agents – Per-Source Intent Breakdown**
   - Use this section to confirm which agents contributed to the merged model and verify per-source slice details before interpreting any divergence verdict.
 
+- **Injection History – Published Intent Snapshots**
+  - Expand this section to confirm which intent window was active before a later verdict or detector finding appeared.
+
+- **Verdict History – Correlated Outcome Timeline**
+  - Expand this section to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
+
 
 ---
 
-### 4. 🔧 Divergence History – Injection and Verdict Timeline
+### 4. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
-Use Diverge. History to review how the behavioral model evolved over time and how verdicts changed. Inspect intent injection snapshots to confirm which window was active before a verdict appeared. Review individual vulnerability findings in the Sec. History subtab.
+Use Settings as the single admin surface for portal sign-in, custom providers, engine cadence tuning, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
 
 
 ---
 
 <div align="center">
 
-| List View | Detail View |
-|:---:|:---:|
-| ![Divergence History – Injection and Verdict Timeline - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history.png) | ![Divergence History – Injection and Verdict Timeline - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence_history_selected.png) |
+![Settings – Provider, Delivery, and MCP Configuration](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server.png)
 
-*Screenshot of Divergence History – Injection and Verdict Timeline - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
-
-- **Behavioral Model Injections – Published Intent Snapshots**
-  - Use this history to confirm which intent window was active before a later verdict or detector finding appeared.
-
-- **Divergence Verdicts – Correlated Outcome Timeline**
-  - Use this timeline to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
-
-
----
-
-### 5. 🔧 AI Settings – Provider, Delivery, and MCP Configuration
-
-
-**Description:**
-Use AI Settings as the single admin surface for portal sign-in, custom providers, engine cadence tuning, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
-
-
----
-
-<div align="center">
-
-![AI Settings – Provider, Delivery, and MCP Configuration](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server.png)
-
-*Screenshot of AI Settings – Provider, Delivery, and MCP Configuration*
+*Screenshot of Settings – Provider, Delivery, and MCP Configuration*
 
 </div>
 
