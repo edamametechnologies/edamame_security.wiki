@@ -108,6 +108,19 @@ Use History as the single review surface for AI decisions and vulnerability find
 **Description:**
 Use Brain Scan to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far the real activity stayed inside the forecast. The tracking badge and the aligned/outside/forbidden/silent counters summarize the whole map. Rewind through recent detector snapshots on the timeline when one moment is not enough, and jump from a selected leaf or process straight into the underlying session or process details -- or mark a process safe, dismiss, or restore evidence -- without leaving the view.
 
+
+---
+
+<div align="center">
+
+![Brain Scan – Source Quadrants and Forecast Tracking](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_brainscan.png)
+
+*Screenshot of Brain Scan – Source Quadrants and Forecast Tracking*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
