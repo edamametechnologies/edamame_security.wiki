@@ -9,8 +9,9 @@ AI
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
-		* [3. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#3--agent-divergence--behavioral-intent-vs-live-security-reality)
-		* [4. 🔧 Settings – Provider, Delivery, and MCP Configuration](#4--settings--provider-delivery-and-mcp-configuration)
+		* [3. 🔧 Brain Scan – Source Quadrants and Forecast Tracking](#3--brain-scan--source-quadrants-and-forecast-tracking)
+		* [4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#4--agent-divergence--behavioral-intent-vs-live-security-reality)
+		* [5. 🔧 Settings – Provider, Delivery, and MCP Configuration](#5--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -21,7 +22,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Brain Scan to see how much of the agent's actual activity stayed inside the extrapolated forecast envelope (with divergence visible as activity escaping the envelope), use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
 
 ## ⚙️ Sub-Features
 
@@ -101,7 +102,28 @@ Use History as the single review surface for AI decisions and vulnerability find
 
 ---
 
-### 3. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
+### 3. 🔧 Brain Scan – Source Quadrants and Forecast Tracking
+
+
+**Description:**
+Use Brain Scan to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far the real activity stayed inside the forecast. The tracking badge and the aligned/outside/forbidden/silent counters summarize the whole map. Rewind through recent detector snapshots on the timeline when one moment is not enough, and jump from a selected leaf or process straight into the underlying session or process details -- or mark a process safe, dismiss, or restore evidence -- without leaving the view.
+
+#### 📝 UI Elements & Data
+
+
+- **Source Quadrants – Forecast Branches and Live Activity**
+  - Use the quadrant graph to answer who forecasted what, which process branch ran, and which part of the system that branch touched.
+
+- **Timeline Rewind – Historical Snapshot Scrubber**
+  - Use the timeline when a single snapshot is not enough. Scrub backward to see when a branch first drifted, when it returned to plan, and whether the source/process structure changed meaningfully between detector runs.
+
+- **Selected Branch Card – Source, Process, Forecast, Activity**
+  - Use the selected card to turn a visual branch signal into a concrete explanation and the right next action without leaving Brain Scan.
+
+
+---
+
+### 4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
 
 
 **Description:**
@@ -141,7 +163,7 @@ Use Divergence to compare declared agent intent against live system telemetry an
 
 ---
 
-### 4. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 5. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**

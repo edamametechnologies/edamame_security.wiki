@@ -38,7 +38,7 @@ EDAMAME Security - Feature Documentation
 
 ### AI
 
-**Description:** Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
+**Description:** Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Brain Scan to see how much of the agent's actual activity stayed inside the extrapolated forecast envelope (with divergence visible as activity escaping the envelope), use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
 
@@ -107,7 +107,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-04-17 12:57 UTC
+- **Last Updated:** 2026-04-22 19:42 UTC
 
 ---
 
