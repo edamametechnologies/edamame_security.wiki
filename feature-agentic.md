@@ -9,9 +9,8 @@ AI
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
-		* [3. 🔧 Brain Scan – Source Quadrants and Forecast Tracking](#3--brain-scan--source-quadrants-and-forecast-tracking)
-		* [4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality](#4--agent-divergence--behavioral-intent-vs-live-security-reality)
-		* [5. 🔧 Settings – Provider, Delivery, and MCP Configuration](#5--settings--provider-delivery-and-mcp-configuration)
+		* [3. 🔧 Agents – Divergence Monitor with Easy / Advanced Views](#3--agents--divergence-monitor-with-easy--advanced-views)
+		* [4. 🔧 Settings – Provider, Delivery, and MCP Configuration](#4--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -22,7 +21,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Brain Scan to see how much of the agent's actual activity stayed inside the extrapolated forecast envelope (with divergence visible as activity escaping the envelope), use Divergence to compare declared intent against live telemetry and review behavioral injection and verdict timelines, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Agents to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings.
 
 ## ⚙️ Sub-Features
 
@@ -102,61 +101,23 @@ Use History as the single review surface for AI decisions and vulnerability find
 
 ---
 
-### 3. 🔧 Brain Scan – Source Quadrants and Forecast Tracking
+### 3. 🔧 Agents – Divergence Monitor with Easy / Advanced Views
 
 
 **Description:**
-Use Brain Scan to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far the real activity stayed inside the forecast. The tracking badge and the aligned/outside/forbidden/silent counters summarize the whole map. Rewind through recent detector snapshots on the timeline when one moment is not enough, and jump from a selected leaf or process straight into the underlying session or process details -- or mark a process safe, dismiss, or restore evidence -- without leaving the view.
-
-
----
-
-<div align="center">
-
-![Brain Scan – Source Quadrants and Forecast Tracking](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_brainscan.png)
-
-*Screenshot of Brain Scan – Source Quadrants and Forecast Tracking*
-
-</div>
-
----
+Use Agents to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab.
 
 #### 📝 UI Elements & Data
 
 
-- **Source Quadrants – Forecast Branches and Live Activity**
+- **Easy View – Source Quadrants, Forecast Branches, and Live Activity**
   - Use the quadrant graph to answer who forecasted what, which process branch ran, and which part of the system that branch touched.
 
-- **Timeline Rewind – Historical Snapshot Scrubber**
+- **Easy View Rewind – Historical Snapshot Scrubber**
   - Use the timeline when a single snapshot is not enough. Scrub backward to see when a branch first drifted, when it returned to plan, and whether the source/process structure changed meaningfully between detector runs.
 
-- **Selected Branch Card – Source, Process, Forecast, Activity**
-  - Use the selected card to turn a visual branch signal into a concrete explanation and the right next action without leaving Brain Scan.
-
-
----
-
-### 4. 🔧 Agent Divergence – Behavioral Intent vs Live Security Reality
-
-
-**Description:**
-Use Divergence to compare declared agent intent against live system telemetry and review behavioral injection and verdict history. The divergence surface focuses on intent mismatch -- when observed behavior does not match the behavioral model. Check the MCP status badge to confirm external agents can inject intent. Expand the history sections to inspect past injections and verdict outcomes. Model-independent vulnerability findings also appear in the Security radar.
-
-
----
-
-<div align="center">
-
-![Agent Divergence – Behavioral Intent vs Live Security Reality](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_divergence.png)
-
-*Screenshot of Agent Divergence – Behavioral Intent vs Live Security Reality*
-
-</div>
-
----
-
-#### 📝 UI Elements & Data
-
+- **Easy View Selection Card – Source, Process, Forecast, Activity**
+  - Use the selected card to turn a visual branch signal into a concrete explanation and the right next action without leaving the Easy view.
 
 - **Behavioral Model – Declared Intent Window**
   - Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
@@ -176,7 +137,7 @@ Use Divergence to compare declared agent intent against live system telemetry an
 
 ---
 
-### 5. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 4. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
