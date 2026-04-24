@@ -107,6 +107,19 @@ Use History as the single review surface for AI decisions and vulnerability find
 **Description:**
 Use Agents to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab.
 
+
+---
+
+<div align="center">
+
+![Agents – Divergence Monitor with Easy / Advanced Views](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agents.png)
+
+*Screenshot of Agents – Divergence Monitor with Easy / Advanced Views*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
