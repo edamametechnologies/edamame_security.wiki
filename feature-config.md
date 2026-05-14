@@ -8,9 +8,10 @@ Config
 * [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
-		* [2. 🔧 Notifications – Settings & History](#2--notifications--settings--history)
-		* [3. 🔧 System – Monitoring Statistics (Desktop)](#3--system--monitoring-statistics-desktop)
-		* [4. 🔧 Debug – Real-Time Logs](#4--debug--real-time-logs)
+		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
+		* [3. 🔧 Notifications – Settings & History](#3--notifications--settings--history)
+		* [4. 🔧 System – Monitoring Statistics (Desktop)](#4--system--monitoring-statistics-desktop)
+		* [5. 🔧 Debug – Real-Time Logs](#5--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
 ---
@@ -59,7 +60,29 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 ---
 
-### 2. 🔧 Notifications – Settings & History
+### 2. 🔧 Privacy – Your Data, Your Control
+
+
+**Description:**
+Use Privacy to opt out of anonymous analytics or crash reports and to read an honest catalog of what each subsystem ships off-device. Other knobs (Hub connection, agentic provider, Slack/Telegram delivery, OS notifications) are linked from this view so you can find them in one place.
+
+
+---
+
+<div align="center">
+
+![Privacy – Your Data, Your Control](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_privacy.png)
+
+*Screenshot of Privacy – Your Data, Your Control*
+
+</div>
+
+---
+
+
+---
+
+### 3. 🔧 Notifications – Settings & History
 
 
 **Description:**
@@ -90,7 +113,7 @@ Use this section to tune local alert signal-to-noise for your workflow. Keep hig
 
 ---
 
-### 3. 🔧 System – Monitoring Statistics (Desktop)
+### 4. 🔧 System – Monitoring Statistics (Desktop)
 
 
 **Description:**
@@ -112,7 +135,7 @@ Use this diagnostics panel to monitor packet pipeline and analyzer health. Reche
 
 ---
 
-### 4. 🔧 Debug – Real-Time Logs
+### 5. 🔧 Debug – Real-Time Logs
 
 
 **Description:**
