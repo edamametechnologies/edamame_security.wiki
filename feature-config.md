@@ -122,6 +122,19 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 
 ---
 
+<div align="center">
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics.png)
+
+*Screenshot of Statistics – Network, Files & Agentic Telemetry (Desktop)*
+
+</div>
+
+---
+
+
+---
+
 ### 5. 🔧 Debug – Real-Time Logs
 
 
