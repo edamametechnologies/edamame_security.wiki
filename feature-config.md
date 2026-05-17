@@ -10,7 +10,7 @@ Config
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
 		* [3. 🔧 Notifications – Settings & History](#3--notifications--settings--history)
-		* [4. 🔧 System – Monitoring Statistics (Desktop)](#4--system--monitoring-statistics-desktop)
+		* [4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)](#4--statistics--network-files--agentic-telemetry-desktop)
 		* [5. 🔧 Debug – Real-Time Logs](#5--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
@@ -113,24 +113,11 @@ Use this section to tune local alert signal-to-noise for your workflow. Keep hig
 
 ---
 
-### 4. 🔧 System – Monitoring Statistics (Desktop)
+### 4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)
 
 
 **Description:**
-Use this diagnostics panel to monitor packet pipeline and analyzer health. Recheck thresholds and model stats when detection quality shifts.
-
-
----
-
-<div align="center">
-
-![System – Monitoring Statistics (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_system.png)
-
-*Screenshot of System – Monitoring Statistics (Desktop)*
-
-</div>
-
----
+Use this diagnostics panel to monitor the entire telemetry surface — packet pipeline, ML analyzer, vulnerability detector, divergence engine, file integrity monitor, agentic memory, and per-loop LLM token spend. Recheck thresholds and model stats when detection quality shifts.
 
 
 ---
