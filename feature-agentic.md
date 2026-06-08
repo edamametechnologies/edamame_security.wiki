@@ -9,8 +9,9 @@ AI
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
-		* [3. 🔧 Agents – Divergence Monitor with Easy / Advanced Views](#3--agents--divergence-monitor-with-easy--advanced-views)
-		* [4. 🔧 Settings – Provider, Delivery, and MCP Configuration](#4--settings--provider-delivery-and-mcp-configuration)
+		* [3. 🔧 Agents – Agent Visibility and Inventory](#3--agents--agent-visibility-and-inventory)
+		* [4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views](#4--alignment--divergence-monitor-with-easy--advanced-views)
+		* [5. 🔧 Settings – Provider, Delivery, and MCP Configuration](#5--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -21,7 +22,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Agents to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Agents to inventory which AI agents exist on this machine and which are observed (pausing or resuming the host-side transcript observer per agent) and to inspect MCP endpoints, the agent SBOM, the capability graph, and recursive-delegation abuse, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
 
 ## ⚙️ Sub-Features
 
@@ -101,20 +102,60 @@ Use History as the single review surface for AI decisions and vulnerability find
 
 ---
 
-### 3. 🔧 Agents – Divergence Monitor with Easy / Advanced Views
+### 3. 🔧 Agents – Agent Visibility and Inventory
 
 
 **Description:**
-Use Agents to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
+Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to. The Agent Inventory is the relocated, upgraded home of the transcript observer: pause or resume observation per agent and trigger an immediate observation tick. As the visibility panels light up, use them to inventory MCP endpoints and their risk, diff the agent supply chain against an approved baseline, read the capability graph, and catch recursive-delegation abuse. Security state is owned by EDAMAME, never by the agent.
 
 
 ---
 
 <div align="center">
 
-![Agents – Divergence Monitor with Easy / Advanced Views](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agents.png)
+![Agents – Agent Visibility and Inventory](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agents.png)
 
-*Screenshot of Agents – Divergence Monitor with Easy / Advanced Views*
+*Screenshot of Agents – Agent Visibility and Inventory*
+
+</div>
+
+---
+
+#### 📝 UI Elements & Data
+
+
+- **Agent Inventory – Discovered Agents and Observer Control**
+  - Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Resume any paused observer to clear its 'unsecured' state.
+
+- **MCP Servers – Discovery and Risk**
+  - Use MCP Servers to inventory every MCP endpoint an agent can reach and triage the risky ones.
+
+- **Agent SBOM – Supply Chain Projection and Diff**
+  - Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
+
+- **Capability Graph – Latent vs Effective Edges**
+  - Use the Capability Graph to spot over-provisioned agents whose latent reach far exceeds what they actually use.
+
+- **Recursive Delegation – Depth, Cycles, and Privilege**
+  - Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
+
+
+---
+
+### 4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views
+
+
+**Description:**
+Use Alignment to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
+
+
+---
+
+<div align="center">
+
+![Alignment – Divergence Monitor with Easy / Advanced Views](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment.png)
+
+*Screenshot of Alignment – Divergence Monitor with Easy / Advanced Views*
 
 </div>
 
@@ -150,7 +191,7 @@ Use Agents to watch the Divergence monitor in the view that best fits the questi
 
 ---
 
-### 4. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 5. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
