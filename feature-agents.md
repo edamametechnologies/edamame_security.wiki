@@ -1,0 +1,68 @@
+
+Agents
+======
+
+
+
+
+* [🔐 Agents](#-agents)
+	* [⚙️ Sub-Features](#-sub-features)
+		* [1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure](#1--agent-visibility--inventory-mcp-sbom-and-exposure)
+	* [📋 Contents](#-contents)
+
+---
+
+![Feature: agents](https://img.shields.io/badge/Feature%3A%20agents-blue)
+
+# 🔐 Agents
+
+
+> **Overview**
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. Start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge surface. Security state is owned by EDAMAME, never by the agent.
+
+## ⚙️ Sub-Features
+
+
+### 1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure
+
+
+**Description:**
+Use this page to confirm coverage and triage exposure entirely without an LLM. Start at the validate banner, approve or acknowledge per agent, then work down the structural panels.
+
+#### 📝 UI Elements & Data
+
+
+- **Agent Inventory – Discovered Agents and Approve / Acknowledge**
+  - Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Approve or acknowledge per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
+
+- **MCP Servers – Discovery, Risk, and Capability Graph**
+  - Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the risky ones, and flip to the graph to spot over-provisioned reach.
+
+- **Agent SBOM – Supply Chain Projection and Diff**
+  - Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
+
+- **Recursive Delegation – Depth, Cycles, and Privilege**
+  - Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
+
+- **Critical Subprocess Usage – Sensitive Spawns (LLM-Free)**
+  - Use Critical Subprocess Usage to catch an agent reaching for a shell or package manager when its task never called for one.
+
+- **Host Blast Radius and Exposure – Sandboxes Sorted by Danger**
+  - Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI-SDLC governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
+
+- **Flight Recorder – Structural Session Lifecycle (LLM-Free)**
+  - Use the Flight Recorder to reconstruct exactly what a session did and drill into any tool error -- structurally, without depending on an LLM.
+
+## 📋 Contents
+
+
+
+---
+
+## 🏠 Navigation
+
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_security/wiki)
+- [📖 Full Documentation](https://github.com/edamametechnologies/edamame_security/wiki)
+
+---
+*This page was automatically generated from feature definitions.*

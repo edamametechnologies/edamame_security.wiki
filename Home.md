@@ -10,7 +10,7 @@ EDAMAME Security - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Security-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-8-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-9-green?style=for-the-badge)
 
 </div>
 
@@ -23,22 +23,31 @@ EDAMAME Security - Feature Documentation
 
 ## 🚀 Quick Navigation
 
-1. [AI](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
-2. [Security Advisor](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
-3. [Threats](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
-4. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
-5. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
-6. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
-7. [System](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
-8. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
+1. [Agents](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
+2. [AI](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
+3. [Security Advisor](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
+4. [Threats](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
+5. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
+6. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
+7. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
+8. [System](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
+9. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
 ---
 
 ## 📋 Feature Details
 
+### Agents
+
+**Description:** Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. Start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge surface. Security state is owned by EDAMAME, never by the agent.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
+
+---
+
 ### AI
 
-**Description:** Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Agents to inventory which AI agents exist on this machine and which are observed (pausing or resuming the host-side transcript observer per agent) and to inspect MCP endpoints, the agent SBOM, the capability graph, and recursive-delegation abuse, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
+**Description:** Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
 
@@ -107,7 +116,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-06-09 04:54 UTC
+- **Last Updated:** 2026-06-10 07:06 UTC
 
 ---
 

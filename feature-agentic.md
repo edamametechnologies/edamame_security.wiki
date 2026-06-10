@@ -9,7 +9,7 @@ AI
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
-		* [3. 🔧 Agents – Agent Visibility and Inventory](#3--agents--agent-visibility-and-inventory)
+		* [3. 🔧 OWASP – GenAI Top 10 Scorecard](#3--owasp--genai-top-10-scorecard)
 		* [4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views](#4--alignment--divergence-monitor-with-easy--advanced-views)
 		* [5. 🔧 Settings – Provider, Delivery, and MCP Configuration](#5--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
@@ -22,7 +22,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open Agents to inventory which AI agents exist on this machine and which are observed (pausing or resuming the host-side transcript observer per agent) and to inspect MCP endpoints, the agent SBOM, the capability graph, and recursive-delegation abuse, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
 
 ## ⚙️ Sub-Features
 
@@ -102,42 +102,20 @@ Use History as the single review surface for AI decisions and vulnerability find
 
 ---
 
-### 3. 🔧 Agents – Agent Visibility and Inventory
+### 3. 🔧 OWASP – GenAI Top 10 Scorecard
 
 
 **Description:**
-Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to. The Agent Inventory is the relocated, upgraded home of the transcript observer: pause or resume observation per agent and trigger an immediate observation tick. As the visibility panels light up, use them to inventory MCP endpoints and their risk, diff the agent supply chain against an approved baseline, read the capability graph, and catch recursive-delegation abuse. Security state is owned by EDAMAME, never by the agent.
-
-
----
-
-<div align="center">
-
-![Agents – Agent Visibility and Inventory](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_agents.png)
-
-*Screenshot of Agents – Agent Visibility and Inventory*
-
-</div>
-
----
+Use OWASP to read agent posture against an industry-standard taxonomy at a glance. The scorecard is fully deterministic, so a grade reflects observed structural facts (MCP exposure, capability sprawl, recursive delegation, blast radius, critical subprocess usage), not a model opinion. Start with the at-risk categories, expand a card to read the contributing findings with their severity and alertable status, follow the OWASP reference link for the authoritative category definition, and pivot to the Agents tab for the underlying detail.
 
 #### 📝 UI Elements & Data
 
 
-- **Agent Inventory – Discovered Agents and Observer Control**
-  - Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Resume any paused observer to clear its 'unsecured' state.
+- **Scorecard Grid – Deterministic Category Grades**
+  - Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
 
-- **MCP Servers – Discovery and Risk**
-  - Use MCP Servers to inventory every MCP endpoint an agent can reach and triage the risky ones.
-
-- **Agent SBOM – Supply Chain Projection and Diff**
-  - Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
-
-- **Capability Graph – Latent vs Effective Edges**
-  - Use the Capability Graph to spot over-provisioned agents whose latent reach far exceeds what they actually use.
-
-- **Recursive Delegation – Depth, Cycles, and Privilege**
-  - Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
+- **Category Detail – Contributing Findings and OWASP Reference**
+  - Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
 
 ---
