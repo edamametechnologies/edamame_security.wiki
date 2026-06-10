@@ -6,6 +6,7 @@ Agents
 
 
 * [🔐 Agents](#-agents)
+	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure](#1--agent-visibility--inventory-mcp-sbom-and-exposure)
 	* [📋 Contents](#-contents)
@@ -20,6 +21,21 @@ Agents
 > **Overview**
 > Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. Start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge surface. Security state is owned by EDAMAME, never by the agent.
 
+## 🖼️ Feature Overview
+
+
+---
+
+<div align="center">
+
+![Agents](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
+
+*Main interface for Agents*
+
+</div>
+
+---
+
 ## ⚙️ Sub-Features
 
 
@@ -28,6 +44,19 @@ Agents
 
 **Description:**
 Use this page to confirm coverage and triage exposure entirely without an LLM. Start at the validate banner, approve or acknowledge per agent, then work down the structural panels.
+
+
+---
+
+<div align="center">
+
+![Agent Visibility – Inventory, MCP, SBOM, and Exposure](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
+
+*Screenshot of Agent Visibility – Inventory, MCP, SBOM, and Exposure*
+
+</div>
+
+---
 
 #### 📝 UI Elements & Data
 

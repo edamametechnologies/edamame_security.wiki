@@ -108,6 +108,19 @@ Use History as the single review surface for AI decisions and vulnerability find
 **Description:**
 Use OWASP to read agent posture against an industry-standard taxonomy at a glance. The scorecard is fully deterministic, so a grade reflects observed structural facts (MCP exposure, capability sprawl, recursive delegation, blast radius, critical subprocess usage), not a model opinion. Start with the at-risk categories, expand a card to read the contributing findings with their severity and alertable status, follow the OWASP reference link for the authoritative category definition, and pivot to the Agents tab for the underlying detail.
 
+
+---
+
+<div align="center">
+
+![OWASP – GenAI Top 10 Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp.png)
+
+*Screenshot of OWASP – GenAI Top 10 Scorecard*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
