@@ -9,6 +9,7 @@ Agents
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure](#1--agent-visibility--inventory-mcp-sbom-and-exposure)
+		* [2. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#2--agent-visibility--advanced-view-full-structural-page)
 	* [📋 Contents](#-contents)
 
 ---
@@ -81,6 +82,15 @@ Use this page to confirm coverage and triage exposure entirely without an LLM. S
 
 - **Flight Recorder – Structural Session Lifecycle (LLM-Free)**
   - Use the Flight Recorder to reconstruct exactly what a session did and drill into any tool error -- structurally, without depending on an LLM.
+
+
+---
+
+### 2. 🔧 Agent Visibility – Advanced View (Full Structural Page)
+
+
+**Description:**
+Switch the Agents tab to Advanced to review the full structural surface in one continuous page. Scroll from the inventory at the top down through MCP, SBOM, recursive delegation, critical subprocess usage, host blast radius, and the flight recorder. The wiki renders this view as a multi-part scroll gallery.
 
 ## 📋 Contents
 
