@@ -121,6 +121,25 @@ Use OWASP to read agent posture against an industry-standard taxonomy at a glanc
 
 ---
 
+
+---
+
+<div align="center">
+
+**OWASP – GenAI Top 10 Scorecard — full page (scroll to see every section)**
+
+*Part 2 of 3*
+
+![OWASP – GenAI Top 10 Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll1.png)
+
+*Part 3 of 3*
+
+![OWASP – GenAI Top 10 Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll2.png)
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 
@@ -196,6 +215,37 @@ Use Settings as the single admin surface for portal sign-in, custom providers, e
 ![Settings – Provider, Delivery, and MCP Configuration](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server.png)
 
 *Screenshot of Settings – Provider, Delivery, and MCP Configuration*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Settings – Provider, Delivery, and MCP Configuration — full page (scroll to see every section)**
+
+*Part 2 of 6*
+
+![Settings – Provider, Delivery, and MCP Configuration - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll1.png)
+
+*Part 3 of 6*
+
+![Settings – Provider, Delivery, and MCP Configuration - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll2.png)
+
+*Part 4 of 6*
+
+![Settings – Provider, Delivery, and MCP Configuration - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll3.png)
+
+*Part 5 of 6*
+
+![Settings – Provider, Delivery, and MCP Configuration - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll4.png)
+
+*Part 6 of 6*
+
+![Settings – Provider, Delivery, and MCP Configuration - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll5.png)
 
 </div>
 

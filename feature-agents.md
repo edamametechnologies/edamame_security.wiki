@@ -92,6 +92,62 @@ Use this page to confirm coverage and triage exposure entirely without an LLM. S
 **Description:**
 Switch the Agents tab to Advanced to review the full structural surface in one continuous page. Scroll from the inventory at the top down through MCP, SBOM, recursive delegation, critical subprocess usage, host blast radius, and the flight recorder. The wiki renders this view as a multi-part scroll gallery.
 
+
+---
+
+<div align="center">
+
+![Agent Visibility – Advanced View (Full Structural Page)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced.png)
+
+*Screenshot of Agent Visibility – Advanced View (Full Structural Page)*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Agent Visibility – Advanced View (Full Structural Page) — full page (scroll to see every section)**
+
+*Part 2 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll1.png)
+
+*Part 3 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll2.png)
+
+*Part 4 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll3.png)
+
+*Part 5 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll4.png)
+
+*Part 6 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll5.png)
+
+*Part 7 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll6.png)
+
+*Part 8 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll7.png)
+
+*Part 9 of 9*
+
+![Agent Visibility – Advanced View (Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll8.png)
+
+</div>
+
+---
+
 ## 📋 Contents
 
 

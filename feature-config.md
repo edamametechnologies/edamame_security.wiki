@@ -82,6 +82,29 @@ Use Privacy to opt out of anonymous analytics or crash reports and to read an ho
 
 ---
 
+<div align="center">
+
+**Privacy – Your Data, Your Control — full page (scroll to see every section)**
+
+*Part 2 of 4*
+
+![Privacy – Your Data, Your Control - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_privacy_scroll1.png)
+
+*Part 3 of 4*
+
+![Privacy – Your Data, Your Control - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_privacy_scroll2.png)
+
+*Part 4 of 4*
+
+![Privacy – Your Data, Your Control - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_privacy_scroll3.png)
+
+</div>
+
+---
+
+
+---
+
 ### 3. 🔧 Notifications – Settings & History
 
 
@@ -127,6 +150,37 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 ![Statistics – Network, Files & Agentic Telemetry (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics.png)
 
 *Screenshot of Statistics – Network, Files & Agentic Telemetry (Desktop)*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Statistics – Network, Files & Agentic Telemetry (Desktop) — full page (scroll to see every section)**
+
+*Part 2 of 6*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll1.png)
+
+*Part 3 of 6*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll2.png)
+
+*Part 4 of 6*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll3.png)
+
+*Part 5 of 6*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll4.png)
+
+*Part 6 of 6*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll5.png)
 
 </div>
 
