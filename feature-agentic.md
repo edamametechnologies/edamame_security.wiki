@@ -227,25 +227,21 @@ Use Settings as the single admin surface for portal sign-in, custom providers, e
 
 **Settings – Provider, Delivery, and MCP Configuration — full page (scroll to see every section)**
 
-*Part 2 of 6*
+*Part 2 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll1.png)
 
-*Part 3 of 6*
+*Part 3 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll2.png)
 
-*Part 4 of 6*
+*Part 4 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll3.png)
 
-*Part 5 of 6*
+*Part 5 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll4.png)
-
-*Part 6 of 6*
-
-![Settings – Provider, Delivery, and MCP Configuration - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll5.png)
 
 </div>
 
