@@ -59,30 +59,6 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 ---
 
-#### 📝 UI Elements & Data
-
-
-- **Agent Inventory – Discovered Agents and Approve / Acknowledge**
-  - Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Approve or acknowledge per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
-
-- **MCP Servers – Discovery, Risk, and Capability Graph**
-  - Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the risky ones, and flip to the graph to spot over-provisioned reach.
-
-- **Agent SBOM – Supply Chain Projection and Diff**
-  - Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
-
-- **Recursive Delegation – Depth, Cycles, and Privilege**
-  - Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
-
-- **Critical Subprocess Usage – Sensitive Spawns (LLM-Free)**
-  - Use Critical Subprocess Usage to catch an agent reaching for a shell or package manager when its task never called for one.
-
-- **Host Blast Radius and Exposure – Sandboxes Sorted by Danger**
-  - Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI-SDLC governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
-
-- **Flight Recorder – Structural Session Lifecycle (LLM-Free)**
-  - Use the Flight Recorder to reconstruct exactly what a session did and drill into any tool error -- structurally, without depending on an LLM.
-
 
 ---
 
@@ -105,46 +81,125 @@ Switch the Agents tab to Advanced to review the full structural surface in one c
 
 ---
 
+#### 📝 UI Elements & Data
+
+
 
 ---
 
 <div align="center">
 
-**Agent Visibility – Advanced View (Full Structural Page) — full page (scroll to see every section)**
-
 *Part 2 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll1.png)
+
+</div>
+
+**Host Blast Radius and Exposure – Sandboxes Sorted by Danger**
+
+Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI-SDLC governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
+
+
+---
+
+<div align="center">
 
 *Part 3 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll2.png)
 
+</div>
+
+**Agent Inventory – Discovered Agents and Approve / Acknowledge**
+
+Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Approve or acknowledge per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
+
+
+---
+
+<div align="center">
+
 *Part 4 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll3.png)
+
+</div>
+
+**MCP Servers – Discovery, Risk, and Capability Graph**
+
+Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the risky ones, and flip to the graph to spot over-provisioned reach.
+
+
+---
+
+<div align="center">
 
 *Part 5 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll4.png)
 
+</div>
+
+**Agent SBOM – Supply Chain Projection and Diff**
+
+Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
+
+
+---
+
+<div align="center">
+
 *Part 6 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll5.png)
+
+</div>
+
+**Critical Subprocess Usage – Sensitive Spawns (LLM-Free)**
+
+Use Critical Subprocess Usage to catch an agent reaching for a shell or package manager when its task never called for one.
+
+
+---
+
+<div align="center">
 
 *Part 7 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll6.png)
 
+</div>
+
+**Recursive Delegation – Depth, Cycles, and Privilege**
+
+Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
+
+
+---
+
+<div align="center">
+
 *Part 8 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll7.png)
+
+</div>
+
+**Flight Recorder – Structural Session Lifecycle (LLM-Free)**
+
+Use the Flight Recorder to reconstruct exactly what a session did and drill into any tool error -- structurally, without depending on an LLM.
+
+
+---
+
+<div align="center">
 
 *Part 9 of 9*
 
 ![Agent Visibility – Advanced View (Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll8.png)
 
 </div>
+
 
 ---
 
