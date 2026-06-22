@@ -122,16 +122,28 @@ Use OWASP to read agent posture against an industry-standard taxonomy at a glanc
 
 ---
 
+#### 📝 UI Elements & Data
+
+
+**Scorecard Grid – Deterministic Category Grades**
+
+Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
+
 
 ---
 
 <div align="center">
 
-**OWASP – GenAI Top 10 Scorecard — full page (scroll to see every section)**
-
 *Part 2 of 3*
 
 ![OWASP – GenAI Top 10 Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll1.png)
+
+</div>
+
+
+---
+
+<div align="center">
 
 *Part 3 of 3*
 
@@ -139,16 +151,12 @@ Use OWASP to read agent posture against an industry-standard taxonomy at a glanc
 
 </div>
 
+**Category Detail – Contributing Findings and OWASP Reference**
+
+Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
+
+
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Scorecard Grid – Deterministic Category Grades**
-  - Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
-
-- **Category Detail – Contributing Findings and OWASP Reference**
-  - Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
 
 ---
@@ -243,24 +251,86 @@ Use Settings as the single admin surface for portal sign-in, custom LLM provider
 
 ---
 
+#### 📝 UI Elements & Data
+
+
+**Cloud LLM – EDAMAME Portal AI Service**
+
+Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
+
+**Use Your Own LLM – BYOLLM**
+
+Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
+
+**Refresh Frequency – Engine Cadence Control**
+
+Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
+
 
 ---
 
 <div align="center">
 
-**Settings – Provider, Delivery, and MCP Configuration — full page (scroll to see every section)**
-
 *Part 2 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll1.png)
+
+</div>
+
+**Slack Delivery – Team Notifications**
+
+Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
+
+**Telegram Delivery – Interactive Predefined Replies**
+
+Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
+
+
+---
+
+<div align="center">
 
 *Part 3 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll2.png)
 
+</div>
+
+**Capture Detail – Agent Context Privacy Tiers**
+
+Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
+
+**Dismissal Rules – Recurrence-Aware Suppressions**
+
+Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
+
+
+---
+
+<div align="center">
+
 *Part 4 of 5*
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll3.png)
+
+</div>
+
+**Server Controls – Start/Stop MCP**
+
+Start MCP only when external tools need access. Stop it when idle to reduce exposure.
+
+**MCP Authentication – Pairing and PSK**
+
+Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
+
+**Available Tools – 19 Security APIs**
+
+Review available tools to define a safe access scope. Enable only actions approved by your governance model.
+
+
+---
+
+<div align="center">
 
 *Part 5 of 5*
 
@@ -268,46 +338,16 @@ Use Settings as the single admin surface for portal sign-in, custom LLM provider
 
 </div>
 
+**Integration Guide – Cursor, OpenClaw, Claude Desktop**
+
+Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
+
+**Agent Plugins – Install and Per-Agent Observer Control**
+
+Install the plugin for each AI coding tool you use so its transcripts feed two-plane divergence detection. Keep the observer enabled for every discovered agent -- a discovered-but-paused agent raises its 'unsecured' internal threat until you resume it.
+
+
 ---
-
-#### 📝 UI Elements & Data
-
-
-- **Cloud LLM – EDAMAME Portal AI Service**
-  - Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
-
-- **Use Your Own LLM – BYOLLM**
-  - Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
-
-- **Refresh Frequency – Engine Cadence Control**
-  - Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
-
-- **Slack Delivery – Team Notifications**
-  - Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
-
-- **Telegram Delivery – Interactive Predefined Replies**
-  - Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
-
-- **Server Controls – Start/Stop MCP**
-  - Start MCP only when external tools need access. Stop it when idle to reduce exposure.
-
-- **MCP Authentication – Pairing and PSK**
-  - Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
-
-- **Integration Guide – Cursor, OpenClaw, Claude Desktop**
-  - Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
-
-- **Available Tools – 19 Security APIs**
-  - Review available tools to define a safe access scope. Enable only actions approved by your governance model.
-
-- **Capture Detail – Agent Context Privacy Tiers**
-  - Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
-
-- **Dismissal Rules – Recurrence-Aware Suppressions**
-  - Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
-
-- **Agent Plugins – Install and Per-Agent Observer Control**
-  - Install the plugin for each AI coding tool you use so its transcripts feed two-plane divergence detection. Keep the observer enabled for every discovered agent -- a discovered-but-paused agent raises its 'unsecured' internal threat until you resume it.
 
 ## 📋 Contents
 
