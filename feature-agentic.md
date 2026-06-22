@@ -11,7 +11,8 @@ AI
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
 		* [3. 🔧 OWASP – GenAI Top 10 Scorecard](#3--owasp--genai-top-10-scorecard)
 		* [4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views](#4--alignment--divergence-monitor-with-easy--advanced-views)
-		* [5. 🔧 Settings – Provider, Delivery, and MCP Configuration](#5--settings--provider-delivery-and-mcp-configuration)
+		* [5. 🔧 Alignment – Advanced View (Declared Intent vs Live Telemetry)](#5--alignment--advanced-view-declared-intent-vs-live-telemetry)
+		* [6. 🔧 Settings – Provider, Delivery, and MCP Configuration](#6--settings--provider-delivery-and-mcp-configuration)
 	* [📋 Contents](#-contents)
 
 ---
@@ -201,11 +202,33 @@ Use Alignment to watch the Divergence monitor in the view that best fits the que
 
 ---
 
-### 5. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 5. 🔧 Alignment – Advanced View (Declared Intent vs Live Telemetry)
 
 
 **Description:**
-Use Settings as the single admin surface for portal sign-in, custom providers, engine cadence tuning, outbound team delivery, and MCP access. Keep MCP disabled unless external tools need it.
+Switch the Alignment subtab to Advanced to compare declared agent intent against live system telemetry on one coordinated page: read the behavioral model snapshot, confirm the latest divergence verdict and its evidence bundle, see which agents contributed intent, and expand the injection and verdict history to inspect past windows and outcomes. Flip back to Easy for the at-a-glance source-centric quadrant map.
+
+
+---
+
+<div align="center">
+
+![Alignment – Advanced View (Declared Intent vs Live Telemetry)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment_advanced.png)
+
+*Screenshot of Alignment – Advanced View (Declared Intent vs Live Telemetry)*
+
+</div>
+
+---
+
+
+---
+
+### 6. 🔧 Settings – Provider, Delivery, and MCP Configuration
+
+
+**Description:**
+Use Settings as the single admin surface for portal sign-in, custom LLM providers, per-loop token visibility, engine cadence tuning, outbound team delivery, Portal export, capture-detail privacy, recurrence-aware dismissals, MCP access, and per-agent observer and plugin management. Keep MCP disabled unless external tools need it, and choose the lowest Capture detail tier that still gives you the analysis you need.
 
 
 ---
@@ -276,6 +299,15 @@ Use Settings as the single admin surface for portal sign-in, custom providers, e
 
 - **Available Tools – 19 Security APIs**
   - Review available tools to define a safe access scope. Enable only actions approved by your governance model.
+
+- **Capture Detail – Agent Context Privacy Tiers**
+  - Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
+
+- **Dismissal Rules – Recurrence-Aware Suppressions**
+  - Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
+
+- **Agent Plugins – Install and Per-Agent Observer Control**
+  - Install the plugin for each AI coding tool you use so its transcripts feed two-plane divergence detection. Keep the observer enabled for every discovered agent -- a discovered-but-paused agent raises its 'unsecured' internal threat until you resume it.
 
 ## 📋 Contents
 

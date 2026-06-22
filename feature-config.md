@@ -64,7 +64,7 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 
 **Description:**
-Use Privacy to opt out of anonymous analytics or crash reports and to read an honest catalog of what each subsystem ships off-device. Other knobs (Hub connection, agentic provider, Slack/Telegram delivery, OS notifications) are linked from this view so you can find them in one place.
+Use Privacy to opt out of anonymous analytics or crash reports and to read an honest, endpoint-by-endpoint catalog of everything that leaves the device. Operator-controlled flows carry a quick-jump arrow to the page that owns the switch; the five 'Always on' flows are the infrastructure calls the app needs to function (GeoIP, public IP, threat-model and app-update fetches, DNS).
 
 
 ---

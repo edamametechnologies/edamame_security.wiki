@@ -8,7 +8,7 @@ Agents
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure](#1--agent-visibility--inventory-mcp-sbom-and-exposure)
+		* [1. 🔧 Agent Visibility – Easy View (Radial Governance Map)](#1--agent-visibility--easy-view-radial-governance-map)
 		* [2. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#2--agent-visibility--advanced-view-full-structural-page)
 	* [📋 Contents](#-contents)
 
@@ -40,20 +40,20 @@ Agents
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Agent Visibility – Inventory, MCP, SBOM, and Exposure
+### 1. 🔧 Agent Visibility – Easy View (Radial Governance Map)
 
 
 **Description:**
-Use this page to confirm coverage and triage exposure entirely without an LLM. Start at the validate banner, approve or acknowledge per agent, then work down the structural panels.
+Use the Easy view to govern every AI agent on this host at a glance: read the radial map to see which agents reach the host and how far, start at the validate banner, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in a single action. Flip to Advanced for the full structural breakdown of every panel. The concepts the rings encode are detailed below. Security state is owned by EDAMAME, never by the agent.
 
 
 ---
 
 <div align="center">
 
-![Agent Visibility – Inventory, MCP, SBOM, and Exposure](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
+![Agent Visibility – Easy View (Radial Governance Map)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
 
-*Screenshot of Agent Visibility – Inventory, MCP, SBOM, and Exposure*
+*Screenshot of Agent Visibility – Easy View (Radial Governance Map)*
 
 </div>
 
