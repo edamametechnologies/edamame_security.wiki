@@ -142,17 +142,13 @@ Use OWASP to read agent posture against an industry-standard taxonomy at a glanc
 
 ---
 
+#### Scorecard Grid – Deterministic Category Grades
+
 <div align="center">
 
 ![OWASP – GenAI Top 10 Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp.png)
 
-*Screenshot of OWASP – GenAI Top 10 Scorecard*
-
 </div>
-
----
-
-#### Scorecard Grid – Deterministic Category Grades
 
 Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
 
@@ -168,13 +164,13 @@ Scan the grid for at-risk categories first; the grade is computed deterministica
 
 ---
 
+#### Category Detail – Contributing Findings and OWASP Reference
+
 <div align="center">
 
 ![OWASP – GenAI Top 10 Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll2.png)
 
 </div>
-
-#### Category Detail – Contributing Findings and OWASP Reference
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -269,17 +265,13 @@ Use Settings as the single admin surface for portal sign-in, custom LLM provider
 
 ---
 
+#### Cloud LLM – EDAMAME Portal AI Service
+
 <div align="center">
 
 ![Settings – Provider, Delivery, and MCP Configuration](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server.png)
 
-*Screenshot of Settings – Provider, Delivery, and MCP Configuration*
-
 </div>
-
----
-
-#### Cloud LLM – EDAMAME Portal AI Service
 
 Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
 
@@ -294,13 +286,13 @@ Tune engine frequencies to balance responsiveness and resource usage. Use shorte
 
 ---
 
+#### Slack Delivery – Team Notifications
+
 <div align="center">
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll1.png)
 
 </div>
-
-#### Slack Delivery – Team Notifications
 
 Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
 
@@ -311,13 +303,13 @@ Use Telegram when you need quick mobile triage with tightly scoped predefined re
 
 ---
 
+#### Capture Detail – Agent Context Privacy Tiers
+
 <div align="center">
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll2.png)
 
 </div>
-
-#### Capture Detail – Agent Context Privacy Tiers
 
 Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
 
@@ -328,13 +320,13 @@ Use dismissal rules to silence a recurring, already-reviewed finding without hid
 
 ---
 
+#### Server Controls – Start/Stop MCP
+
 <div align="center">
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll3.png)
 
 </div>
-
-#### Server Controls – Start/Stop MCP
 
 Start MCP only when external tools need access. Stop it when idle to reduce exposure.
 
@@ -349,13 +341,13 @@ Review available tools to define a safe access scope. Enable only actions approv
 
 ---
 
+#### Integration Guide – Cursor, OpenClaw, Claude Desktop
+
 <div align="center">
 
 ![Settings – Provider, Delivery, and MCP Configuration - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll4.png)
 
 </div>
-
-#### Integration Guide – Cursor, OpenClaw, Claude Desktop
 
 Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
 
