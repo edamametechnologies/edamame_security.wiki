@@ -8,8 +8,13 @@ Threats
 * [🔐 Threats](#-threats)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Overview - Active Security Issues](#1--overview---active-security-issues)
+			* [Threat Details – Technical Information](#threat-details--technical-information)
+			* [One-Click Remediation](#one-click-remediation)
+			* [Batch Remediation – Fix Multiple Threats](#batch-remediation--fix-multiple-threats)
 		* [2. 🔧 Handled – Resolved Threats](#2--handled--resolved-threats)
+			* [Rollback – Undo Remediation](#rollback--undo-remediation)
 		* [3. 🔧 Compliance – Framework Alignment](#3--compliance--framework-alignment)
+			* [Compliance Tags – Framework Filters](#compliance-tags--framework-filters)
 		* [4. 🔧 Remediations – Action History Timeline](#4--remediations--action-history-timeline)
 	* [📋 Contents](#-contents)
 
@@ -47,17 +52,17 @@ Use this view to triage active hardening issues. Open threat details, apply safe
 
 ---
 
-#### 📝 UI Elements & Data
+#### Threat Details – Technical Information
 
+Read technical details before remediation to confirm scope, impact, and prerequisites.
 
-- **Threat Details – Technical Information**
-  - Read technical details before remediation to confirm scope, impact, and prerequisites.
+#### One-Click Remediation
 
-- **One-Click Remediation**
-  - Use one-click remediation for safe reversible fixes. Validate outcome immediately after execution.
+Use one-click remediation for safe reversible fixes. Validate outcome immediately after execution.
 
-- **Batch Remediation – Fix Multiple Threats**
-  - Use batch remediation to fix multiple safe issues quickly. Review planned scope before launch.
+#### Batch Remediation – Fix Multiple Threats
+
+Use batch remediation to fix multiple safe issues quickly. Review planned scope before launch.
 
 
 ---
@@ -83,11 +88,9 @@ Use this view to review resolved items and rollback options. Roll back only when
 
 ---
 
-#### 📝 UI Elements & Data
+#### Rollback – Undo Remediation
 
-
-- **Rollback – Undo Remediation**
-  - Use rollback only when a fix causes unacceptable business impact, then apply an alternative control.
+Use rollback only when a fix causes unacceptable business impact, then apply an alternative control.
 
 
 ---
@@ -113,11 +116,9 @@ Use this table to align remediation work with audit priorities. Filter by framew
 
 ---
 
-#### 📝 UI Elements & Data
+#### Compliance Tags – Framework Filters
 
-
-- **Compliance Tags – Framework Filters**
-  - Filter by framework tags to focus on audit-relevant controls first.
+Filter by framework tags to focus on audit-relevant controls first.
 
 
 ---

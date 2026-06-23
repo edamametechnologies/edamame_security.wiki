@@ -8,8 +8,14 @@ Trust
 * [🔐 Trust](#-trust)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Connect – Domain Connection](#1--connect--domain-connection)
+			* [Connection Status – Live Indicator](#connection-status--live-indicator)
+			* [Request PIN – Onboarding](#request-pin--onboarding)
 		* [2. 🔧 Certify – Shareable Security Proof](#2--certify--shareable-security-proof)
+			* [Get Score Signature – Cryptographic Proof](#get-score-signature--cryptographic-proof)
+			* [Request Report – Compliance Evidence](#request-report--compliance-evidence)
 		* [3. 🔧 Policies – Compliance Status](#3--policies--compliance-status)
+			* [Policy List – Requirements Table](#policy-list--requirements-table)
+			* [Resource Providers – Protected Access](#resource-providers--protected-access)
 	* [📋 Contents](#-contents)
 
 ---
@@ -44,14 +50,13 @@ Use this view to connect or disconnect from your organization domain securely. C
 
 ---
 
-#### 📝 UI Elements & Data
+#### Connection Status – Live Indicator
 
+Check this status first when policy data appears stale. Verify identity binding and sync timestamp.
 
-- **Connection Status – Live Indicator**
-  - Check this status first when policy data appears stale. Verify identity binding and sync timestamp.
+#### Request PIN – Onboarding
 
-- **Request PIN – Onboarding**
-  - Request a fresh PIN for onboarding, reconnection, or expiry scenarios.
+Request a fresh PIN for onboarding, reconnection, or expiry scenarios.
 
 
 ---
@@ -75,14 +80,13 @@ Use this view to generate portable compliance proof for partners and auditors. C
 
 ---
 
-#### 📝 UI Elements & Data
+#### Get Score Signature – Cryptographic Proof
 
+Generate a new signature right before sharing compliance proof to third parties.
 
-- **Get Score Signature – Cryptographic Proof**
-  - Generate a new signature right before sharing compliance proof to third parties.
+#### Request Report – Compliance Evidence
 
-- **Request Report – Compliance Evidence**
-  - Request a signed report when an auditor or partner needs verifiable evidence.
+Request a signed report when an auditor or partner needs verifiable evidence.
 
 
 ---
@@ -108,14 +112,13 @@ Use this board to monitor enterprise policy compliance and access readiness. Inv
 
 ---
 
-#### 📝 UI Elements & Data
+#### Policy List – Requirements Table
 
+Use this list as your compliance backlog and access-unblock plan.
 
-- **Policy List – Requirements Table**
-  - Use this list as your compliance backlog and access-unblock plan.
+#### Resource Providers – Protected Access
 
-- **Resource Providers – Protected Access**
-  - Map failed policies to affected providers and prioritize fixes by business impact.
+Map failed policies to affected providers and prioritize fixes by business impact.
 
 ## 📋 Contents
 

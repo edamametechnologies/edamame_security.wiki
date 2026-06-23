@@ -13,6 +13,9 @@ Network
 		* [4. 🔧 Networks – Connection History](#4--networks--connection-history)
 		* [5. 🔧 Events – Device Activity Timeline](#5--events--device-activity-timeline)
 		* [6. 🔧 Discovery Features – How Scanning Works](#6--discovery-features--how-scanning-works)
+			* [Community Sharing – P2P Device Metadata](#community-sharing--p2p-device-metadata)
+			* [CVE Analysis – Vulnerability Detection](#cve-analysis--vulnerability-detection)
+			* [Device Profiling – Automatic Classification](#device-profiling--automatic-classification)
 	* [📋 Contents](#-contents)
 
 ---
@@ -152,17 +155,17 @@ Use this timeline to monitor device churn. Track new, reactivated, and inactive 
 **Description:**
 Use this section to understand discovery and enrichment mechanisms. It helps you interpret findings and decide when to trust or rescan.
 
-#### 📝 UI Elements & Data
+#### Community Sharing – P2P Device Metadata
 
+Use community sharing on trusted networks to enrich metadata for devices with limited visibility.
 
-- **Community Sharing – P2P Device Metadata**
-  - Use community sharing on trusted networks to enrich metadata for devices with limited visibility.
+#### CVE Analysis – Vulnerability Detection
 
-- **CVE Analysis – Vulnerability Detection**
-  - Use CVE analysis to prioritize patching and segmentation for exposed services.
+Use CVE analysis to prioritize patching and segmentation for exposed services.
 
-- **Device Profiling – Automatic Classification**
-  - Use automatic profiling to classify assets and improve long-term inventory hygiene.
+#### Device Profiling – Automatic Classification
+
+Use automatic profiling to classify assets and improve long-term inventory hygiene.
 
 ## 📋 Contents
 

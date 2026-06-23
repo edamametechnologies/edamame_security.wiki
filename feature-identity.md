@@ -8,6 +8,10 @@ Identity
 * [🔐 Identity](#-identity)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Breach Monitoring – Compromised Credentials](#1--breach-monitoring--compromised-credentials)
+			* [Monitored Emails – Watch List](#monitored-emails--watch-list)
+			* [Breach List – Detailed Incidents](#breach-list--detailed-incidents)
+			* [Remediation Guide – AI-Powered Steps](#remediation-guide--ai-powered-steps)
+			* [Dismiss – Mark as Handled](#dismiss--mark-as-handled)
 	* [📋 Contents](#-contents)
 
 ---
@@ -44,20 +48,21 @@ Use this workspace to manage breach response end to end. Keep your watch list cu
 
 ---
 
-#### 📝 UI Elements & Data
+#### Monitored Emails – Watch List
 
+Maintain all active addresses here to maximize breach coverage across personal and work identities.
 
-- **Monitored Emails – Watch List**
-  - Maintain all active addresses here to maximize breach coverage across personal and work identities.
+#### Breach List – Detailed Incidents
 
-- **Breach List – Detailed Incidents**
-  - Prioritize breaches with credential/token exposure before profile-only leaks.
+Prioritize breaches with credential/token exposure before profile-only leaks.
 
-- **Remediation Guide – AI-Powered Steps**
-  - Follow remediation in order: reset credentials, revoke sessions, enable MFA, and monitor abuse.
+#### Remediation Guide – AI-Powered Steps
 
-- **Dismiss – Mark as Handled**
-  - Mark as handled only after all corrective steps are complete and verified.
+Follow remediation in order: reset credentials, revoke sessions, enable MFA, and monitor abuse.
+
+#### Dismiss – Mark as Handled
+
+Mark as handled only after all corrective steps are complete and verified.
 
 ## 📋 Contents
 

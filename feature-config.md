@@ -8,8 +8,12 @@ Config
 * [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
+			* [Elevation Requirements – Privilege Levels](#elevation-requirements--privilege-levels)
+			* [Agent State – Helper & Permissions](#agent-state--helper--permissions)
 		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
 		* [3. 🔧 Notifications – Settings & History](#3--notifications--settings--history)
+			* [Category Toggles – Per-Type Control](#category-toggles--per-type-control)
+			* [Notification History – Persistent Log](#notification-history--persistent-log)
 		* [4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)](#4--statistics--network-files--agentic-telemetry-desktop)
 		* [5. 🔧 Debug – Real-Time Logs](#5--debug--real-time-logs)
 	* [📋 Contents](#-contents)
@@ -48,14 +52,13 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 ---
 
-#### 📝 UI Elements & Data
+#### Elevation Requirements – Privilege Levels
 
+Use this table to understand unavailable checks/fixes and grant only minimum required privileges.
 
-- **Elevation Requirements – Privilege Levels**
-  - Use this table to understand unavailable checks/fixes and grant only minimum required privileges.
+#### Agent State – Helper & Permissions
 
-- **Agent State – Helper & Permissions**
-  - Check helper and permission state before deeper troubleshooting. Resolve prerequisites in order.
+Check helper and permission state before deeper troubleshooting. Resolve prerequisites in order.
 
 
 ---
@@ -124,14 +127,13 @@ Use this section to tune local alert signal-to-noise for your workflow. Keep hig
 
 ---
 
-#### 📝 UI Elements & Data
+#### Category Toggles – Per-Type Control
 
+Enable actionable categories and reduce noise-heavy channels to keep alerts useful.
 
-- **Category Toggles – Per-Type Control**
-  - Enable actionable categories and reduce noise-heavy channels to keep alerts useful.
+#### Notification History – Persistent Log
 
-- **Notification History – Persistent Log**
-  - Use history to reconstruct incidents and reopen related content quickly.
+Use history to reconstruct incidents and reopen related content quickly.
 
 
 ---

@@ -8,11 +8,40 @@ AI
 * [🔐 AI](#-ai)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security – Easy Onboarding and Visual Action Priority Map](#1--security--easy-onboarding-and-visual-action-priority-map)
+			* [Priority Rings – Spatial Risk Mapping](#priority-rings--spatial-risk-mapping)
+			* [Filters – Status and Type Selection](#filters--status-and-type-selection)
+			* [Activation Controls and Loop Cadence – Quick AI Start](#activation-controls-and-loop-cadence--quick-ai-start)
 		* [2. 🔧 History – AI Actions and Vulnerability Findings](#2--history--ai-actions-and-vulnerability-findings)
+			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
+			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
+			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
+			* [Finding Detail – Shared AgenticActionDetailsCard](#finding-detail--shared-agenticactiondetailscard)
 		* [3. 🔧 OWASP – GenAI Top 10 Scorecard](#3--owasp--genai-top-10-scorecard)
+			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
+			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
 		* [4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views](#4--alignment--divergence-monitor-with-easy--advanced-views)
+			* [Easy View – Source Quadrants, Forecast Branches, and Live Activity](#easy-view--source-quadrants-forecast-branches-and-live-activity)
+			* [Easy View Rewind – Historical Snapshot Scrubber](#easy-view-rewind--historical-snapshot-scrubber)
+			* [Easy View Selection Card – Source, Process, Forecast, Activity](#easy-view-selection-card--source-process-forecast-activity)
+			* [Behavioral Model – Declared Intent Window](#behavioral-model--declared-intent-window)
+			* [Divergence Verdict – Correlated Evidence Review](#divergence-verdict--correlated-evidence-review)
+			* [Contributing Agents – Per-Source Intent Breakdown](#contributing-agents--per-source-intent-breakdown)
+			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
+			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
 		* [5. 🔧 Alignment – Advanced View (Declared Intent vs Live Telemetry)](#5--alignment--advanced-view-declared-intent-vs-live-telemetry)
 		* [6. 🔧 Settings – Provider, Delivery, and MCP Configuration](#6--settings--provider-delivery-and-mcp-configuration)
+			* [Cloud LLM – EDAMAME Portal AI Service](#cloud-llm--edamame-portal-ai-service)
+			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
+			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
+			* [Slack Delivery – Team Notifications](#slack-delivery--team-notifications)
+			* [Telegram Delivery – Interactive Predefined Replies](#telegram-delivery--interactive-predefined-replies)
+			* [Capture Detail – Agent Context Privacy Tiers](#capture-detail--agent-context-privacy-tiers)
+			* [Dismissal Rules – Recurrence-Aware Suppressions](#dismissal-rules--recurrence-aware-suppressions)
+			* [Server Controls – Start/Stop MCP](#server-controls--startstop-mcp)
+			* [MCP Authentication – Pairing and PSK](#mcp-authentication--pairing-and-psk)
+			* [Available Tools – 19 Security APIs](#available-tools--19-security-apis)
+			* [Integration Guide – Cursor, OpenClaw, Claude Desktop](#integration-guide--cursor-openclaw-claude-desktop)
+			* [Agent Plugins – Install and Per-Agent Observer Control](#agent-plugins--install-and-per-agent-observer-control)
 	* [📋 Contents](#-contents)
 
 ---
@@ -49,17 +78,17 @@ Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mod
 
 ---
 
-#### 📝 UI Elements & Data
+#### Priority Rings – Spatial Risk Mapping
 
+Resolve inner-ring items first to reduce critical risk fastest. Then work outward by decreasing priority.
 
-- **Priority Rings – Spatial Risk Mapping**
-  - Resolve inner-ring items first to reduce critical risk fastest. Then work outward by decreasing priority.
+#### Filters – Status and Type Selection
 
-- **Filters – Status and Type Selection**
-  - Use filters to isolate one workload type at a time. This keeps triage focused and avoids missing urgent items.
+Use filters to isolate one workload type at a time. This keeps triage focused and avoids missing urgent items.
 
-- **Activation Controls and Loop Cadence – Quick AI Start**
-  - Activate or switch automation mode directly from the radar and tune cadence in place. Confirm sign-in state before launching cloud-backed runs.
+#### Activation Controls and Loop Cadence – Quick AI Start
+
+Activate or switch automation mode directly from the radar and tune cadence in place. Confirm sign-in state before launching cloud-backed runs.
 
 
 ---
@@ -85,20 +114,21 @@ Use History as the single review surface for AI decisions and vulnerability find
 
 ---
 
-#### 📝 UI Elements & Data
+#### AI Actions – Complete Audit Trail
 
+Use this section as your audit trail of AI decisions. Filter by status, type, or read state and apply confirm, undo, or mark-as-read actions safely.
 
-- **AI Actions – Complete Audit Trail**
-  - Use this section as your audit trail of AI decisions. Filter by status, type, or read state and apply confirm, undo, or mark-as-read actions safely.
+#### Token Usage – Monitor AI Consumption
 
-- **Token Usage – Monitor AI Consumption**
-  - Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
+Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
 
-- **Vulnerability Findings – Unified List Rows**
-  - Scan findings in the same list rhythm as actions. Use type and dismissed filters to separate active triage from cleared noise.
+#### Vulnerability Findings – Unified List Rows
 
-- **Finding Detail – Shared AgenticActionDetailsCard**
-  - Use one detail pattern for every history entry so operators never switch mental models between actions and findings.
+Scan findings in the same list rhythm as actions. Use type and dismissed filters to separate active triage from cleared noise.
+
+#### Finding Detail – Shared AgenticActionDetailsCard
+
+Use one detail pattern for every history entry so operators never switch mental models between actions and findings.
 
 
 ---
@@ -122,10 +152,7 @@ Use OWASP to read agent posture against an industry-standard taxonomy at a glanc
 
 ---
 
-#### 📝 UI Elements & Data
-
-
-**Scorecard Grid – Deterministic Category Grades**
+#### Scorecard Grid – Deterministic Category Grades
 
 Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
 
@@ -133,8 +160,6 @@ Scan the grid for at-risk categories first; the grade is computed deterministica
 ---
 
 <div align="center">
-
-*Part 2 of 3*
 
 ![OWASP – GenAI Top 10 Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll1.png)
 
@@ -145,13 +170,11 @@ Scan the grid for at-risk categories first; the grade is computed deterministica
 
 <div align="center">
 
-*Part 3 of 3*
-
 ![OWASP – GenAI Top 10 Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll2.png)
 
 </div>
 
-**Category Detail – Contributing Findings and OWASP Reference**
+#### Category Detail – Contributing Findings and OWASP Reference
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -180,32 +203,37 @@ Use Alignment to watch the Divergence monitor in the view that best fits the que
 
 ---
 
-#### 📝 UI Elements & Data
+#### Easy View – Source Quadrants, Forecast Branches, and Live Activity
 
+Use the quadrant graph to answer who forecasted what, which process branch ran, and which part of the system that branch touched.
 
-- **Easy View – Source Quadrants, Forecast Branches, and Live Activity**
-  - Use the quadrant graph to answer who forecasted what, which process branch ran, and which part of the system that branch touched.
+#### Easy View Rewind – Historical Snapshot Scrubber
 
-- **Easy View Rewind – Historical Snapshot Scrubber**
-  - Use the timeline when a single snapshot is not enough. Scrub backward to see when a branch first drifted, when it returned to plan, and whether the source/process structure changed meaningfully between detector runs.
+Use the timeline when a single snapshot is not enough. Scrub backward to see when a branch first drifted, when it returned to plan, and whether the source/process structure changed meaningfully between detector runs.
 
-- **Easy View Selection Card – Source, Process, Forecast, Activity**
-  - Use the selected card to turn a visual branch signal into a concrete explanation and the right next action without leaving the Easy view.
+#### Easy View Selection Card – Source, Process, Forecast, Activity
 
-- **Behavioral Model – Declared Intent Window**
-  - Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
+Use the selected card to turn a visual branch signal into a concrete explanation and the right next action without leaving the Easy view.
 
-- **Divergence Verdict – Correlated Evidence Review**
-  - Use this section to determine whether observed behavior still matches the declared behavioral model.
+#### Behavioral Model – Declared Intent Window
 
-- **Contributing Agents – Per-Source Intent Breakdown**
-  - Use this section to confirm which agents contributed to the merged model and verify per-source slice details before interpreting any divergence verdict.
+Use this section to confirm which agents contributed to the merged model and what each declared it would do before interpreting any divergence verdict.
 
-- **Injection History – Published Intent Snapshots**
-  - Expand this section to confirm which intent window was active before a later verdict or detector finding appeared.
+#### Divergence Verdict – Correlated Evidence Review
 
-- **Verdict History – Correlated Outcome Timeline**
-  - Expand this section to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
+Use this section to determine whether observed behavior still matches the declared behavioral model.
+
+#### Contributing Agents – Per-Source Intent Breakdown
+
+Use this section to confirm which agents contributed to the merged model and verify per-source slice details before interpreting any divergence verdict.
+
+#### Injection History – Published Intent Snapshots
+
+Expand this section to confirm which intent window was active before a later verdict or detector finding appeared.
+
+#### Verdict History – Correlated Outcome Timeline
+
+Expand this section to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
 
 
 ---
@@ -251,18 +279,15 @@ Use Settings as the single admin surface for portal sign-in, custom LLM provider
 
 ---
 
-#### 📝 UI Elements & Data
-
-
-**Cloud LLM – EDAMAME Portal AI Service**
+#### Cloud LLM – EDAMAME Portal AI Service
 
 Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
 
-**Use Your Own LLM – BYOLLM**
+#### Use Your Own LLM – BYOLLM
 
 Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
 
-**Refresh Frequency – Engine Cadence Control**
+#### Refresh Frequency – Engine Cadence Control
 
 Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
 
@@ -271,17 +296,15 @@ Tune engine frequencies to balance responsiveness and resource usage. Use shorte
 
 <div align="center">
 
-*Part 2 of 5*
-
 ![Settings – Provider, Delivery, and MCP Configuration - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll1.png)
 
 </div>
 
-**Slack Delivery – Team Notifications**
+#### Slack Delivery – Team Notifications
 
 Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
 
-**Telegram Delivery – Interactive Predefined Replies**
+#### Telegram Delivery – Interactive Predefined Replies
 
 Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
 
@@ -290,17 +313,15 @@ Use Telegram when you need quick mobile triage with tightly scoped predefined re
 
 <div align="center">
 
-*Part 3 of 5*
-
 ![Settings – Provider, Delivery, and MCP Configuration - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll2.png)
 
 </div>
 
-**Capture Detail – Agent Context Privacy Tiers**
+#### Capture Detail – Agent Context Privacy Tiers
 
 Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
 
-**Dismissal Rules – Recurrence-Aware Suppressions**
+#### Dismissal Rules – Recurrence-Aware Suppressions
 
 Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
 
@@ -309,21 +330,19 @@ Use dismissal rules to silence a recurring, already-reviewed finding without hid
 
 <div align="center">
 
-*Part 4 of 5*
-
 ![Settings – Provider, Delivery, and MCP Configuration - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll3.png)
 
 </div>
 
-**Server Controls – Start/Stop MCP**
+#### Server Controls – Start/Stop MCP
 
 Start MCP only when external tools need access. Stop it when idle to reduce exposure.
 
-**MCP Authentication – Pairing and PSK**
+#### MCP Authentication – Pairing and PSK
 
 Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
 
-**Available Tools – 19 Security APIs**
+#### Available Tools – 19 Security APIs
 
 Review available tools to define a safe access scope. Enable only actions approved by your governance model.
 
@@ -332,17 +351,15 @@ Review available tools to define a safe access scope. Enable only actions approv
 
 <div align="center">
 
-*Part 5 of 5*
-
 ![Settings – Provider, Delivery, and MCP Configuration - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll4.png)
 
 </div>
 
-**Integration Guide – Cursor, OpenClaw, Claude Desktop**
+#### Integration Guide – Cursor, OpenClaw, Claude Desktop
 
 Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
 
-**Agent Plugins – Install and Per-Agent Observer Control**
+#### Agent Plugins – Install and Per-Agent Observer Control
 
 Install the plugin for each AI coding tool you use so its transcripts feed two-plane divergence detection. Keep the observer enabled for every discovered agent -- a discovered-but-paused agent raises its 'unsecured' internal threat until you resume it.
 

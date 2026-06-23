@@ -8,7 +8,12 @@ System
 * [🔐 System](#-system)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Sunburst – Live Network Visualization](#1--sunburst--live-network-visualization)
+			* [Start/Stop Capture](#startstop-capture)
+			* [ML Anomaly Detection – Extended Isolation Forest](#ml-anomaly-detection--extended-isolation-forest)
+			* [Whitelist Profiles – Expected Traffic](#whitelist-profiles--expected-traffic)
 		* [2. 🔧 Sessions – Connection Details Table](#2--sessions--connection-details-table)
+			* [Session Details – Deep Inspection](#session-details--deep-inspection)
+			* [Dismiss – Mark Session as Safe](#dismiss--mark-session-as-safe)
 		* [3. 🔧 Processes – Per-Application Traffic](#3--processes--per-application-traffic)
 		* [4. 🔧 Anomaly history – Flagged Sessions](#4--anomaly-history--flagged-sessions)
 		* [5. 🔧 File Events – File Integrity Monitoring](#5--file-events--file-integrity-monitoring)
@@ -48,17 +53,17 @@ Use Sunburst for live macro traffic awareness. Start capture, filter by protocol
 
 ---
 
-#### 📝 UI Elements & Data
+#### Start/Stop Capture
 
+Start/stop capture intentionally during investigation windows and confirm prerequisites first.
 
-- **Start/Stop Capture**
-  - Start/stop capture intentionally during investigation windows and confirm prerequisites first.
+#### ML Anomaly Detection – Extended Isolation Forest
 
-- **ML Anomaly Detection – Extended Isolation Forest**
-  - Treat anomaly scores as triage signals, then validate context before taking action.
+Treat anomaly scores as triage signals, then validate context before taking action.
 
-- **Whitelist Profiles – Expected Traffic**
-  - Use whitelist profiles to encode expected traffic and reduce false positives safely.
+#### Whitelist Profiles – Expected Traffic
+
+Use whitelist profiles to encode expected traffic and reduce false positives safely.
 
 
 ---
@@ -84,14 +89,13 @@ Use Sessions for forensic-level review of individual connections. Inspect detail
 
 ---
 
-#### 📝 UI Elements & Data
+#### Session Details – Deep Inspection
 
+Use deep session details to confirm who connected, to what, and why before decisions.
 
-- **Session Details – Deep Inspection**
-  - Use deep session details to confirm who connected, to what, and why before decisions.
+#### Dismiss – Mark Session as Safe
 
-- **Dismiss – Mark Session as Safe**
-  - Dismiss only sessions positively verified as legitimate, and prefer narrow dismissal scope.
+Dismiss only sessions positively verified as legitimate, and prefer narrow dismissal scope.
 
 
 ---
