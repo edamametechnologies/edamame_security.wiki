@@ -17,6 +17,7 @@ Agents
 			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
 			* [Recursive Delegation – Depth, Cycles, and Privilege](#recursive-delegation--depth-cycles-and-privilege)
 			* [Flight Recorder – Structural Session Lifecycle (LLM-Free)](#flight-recorder--structural-session-lifecycle-llm-free)
+		* [3. 🔧 Agent History – Metrics Trends and Model Usage](#3--agent-history--metrics-trends-and-model-usage)
 	* [📋 Contents](#-contents)
 
 ---
@@ -27,7 +28,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. Start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge surface. Security state is owned by EDAMAME, never by the agent.
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab (default) is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The History subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge and history surfaces. Security state is owned by EDAMAME, never by the agent.
 
 ## 🖼️ Feature Overview
 
@@ -188,6 +189,15 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 
 
 ---
+
+
+---
+
+### 3. 🔧 Agent History – Metrics Trends and Model Usage
+
+
+**Description:**
+Use History to track how much each model and agent has consumed over time without any LLM in the loop: pick a range, read the Model Usage table to see token/call volume and estimated cost per model (measured versus estimated), and scan the Trends charts for tokens, cost, LLM and MCP calls, network bytes, and file events with their top contributors. Refresh to pull the latest projection. The wiki renders this view as a multi-part scroll gallery. Security and usage state is owned by EDAMAME, never by the agent.
 
 ## 📋 Contents
 
