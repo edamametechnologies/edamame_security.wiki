@@ -199,6 +199,19 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 **Description:**
 Use History to track how much each model and agent has consumed over time without any LLM in the loop: pick a range, read the Model Usage table to see token/call volume and estimated cost per model (measured versus estimated), and scan the Trends charts for tokens, cost, LLM and MCP calls, network bytes, and file events with their top contributors. Refresh to pull the latest projection. The wiki renders this view as a multi-part scroll gallery. Security and usage state is owned by EDAMAME, never by the agent.
 
+
+---
+
+<div align="center">
+
+![Agent History – Metrics Trends and Model Usage](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_history.png)
+
+*Screenshot of Agent History – Metrics Trends and Model Usage*
+
+</div>
+
+---
+
 ## 📋 Contents
 
 
