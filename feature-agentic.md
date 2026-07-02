@@ -19,7 +19,7 @@ AI
 		* [3. 🔧 OWASP – GenAI Top 10 Scorecard](#3--owasp--genai-top-10-scorecard)
 			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
 			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
-		* [4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views](#4--alignment--divergence-monitor-with-easy--advanced-views)
+		* [4. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#4--divergence--divergence-monitor-with-easy--advanced-views)
 			* [Easy View – Source Quadrants, Forecast Branches, and Live Activity](#easy-view--source-quadrants-forecast-branches-and-live-activity)
 			* [Easy View Rewind – Historical Snapshot Scrubber](#easy-view-rewind--historical-snapshot-scrubber)
 			* [Easy View Selection Card – Source, Process, Forecast, Activity](#easy-view-selection-card--source-process-forecast-activity)
@@ -28,7 +28,7 @@ AI
 			* [Contributing Agents – Per-Source Intent Breakdown](#contributing-agents--per-source-intent-breakdown)
 			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
 			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
-		* [5. 🔧 Alignment – Advanced View (Declared Intent vs Live Telemetry)](#5--alignment--advanced-view-declared-intent-vs-live-telemetry)
+		* [5. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#5--divergence--advanced-view-declared-intent-vs-live-telemetry)
 		* [6. 🔧 Settings – Provider, Delivery, and MCP Configuration](#6--settings--provider-delivery-and-mcp-configuration)
 			* [Cloud LLM – EDAMAME Portal AI Service](#cloud-llm--edamame-portal-ai-service)
 			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
@@ -52,7 +52,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Alignment to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Divergence to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
 
 ## ⚙️ Sub-Features
 
@@ -180,20 +180,20 @@ Open a card to see exactly which findings drove the grade -- their severity and 
 
 ---
 
-### 4. 🔧 Alignment – Divergence Monitor with Easy / Advanced Views
+### 4. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
 
 
 **Description:**
-Use Alignment to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
+Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
 
 
 ---
 
 <div align="center">
 
-![Alignment – Divergence Monitor with Easy / Advanced Views](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment.png)
+![Divergence – Divergence Monitor with Easy / Advanced Views](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment.png)
 
-*Screenshot of Alignment – Divergence Monitor with Easy / Advanced Views*
+*Screenshot of Divergence – Divergence Monitor with Easy / Advanced Views*
 
 </div>
 
@@ -234,20 +234,20 @@ Expand this section to see when behavior drifted, when it cleared, and which evi
 
 ---
 
-### 5. 🔧 Alignment – Advanced View (Declared Intent vs Live Telemetry)
+### 5. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
 
 
 **Description:**
-Switch the Alignment subtab to Advanced to compare declared agent intent against live system telemetry on one coordinated page: read the behavioral model snapshot, confirm the latest divergence verdict and its evidence bundle, see which agents contributed intent, and expand the injection and verdict history to inspect past windows and outcomes. Flip back to Easy for the at-a-glance source-centric quadrant map.
+Switch the Divergence subtab to Advanced to compare declared agent intent against live system telemetry on one coordinated page: read the behavioral model snapshot, confirm the latest divergence verdict and its evidence bundle, see which agents contributed intent, and expand the injection and verdict history to inspect past windows and outcomes. Flip back to Easy for the at-a-glance source-centric quadrant map.
 
 
 ---
 
 <div align="center">
 
-![Alignment – Advanced View (Declared Intent vs Live Telemetry)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment_advanced.png)
+![Divergence – Advanced View (Declared Intent vs Live Telemetry)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_alignment_advanced.png)
 
-*Screenshot of Alignment – Advanced View (Declared Intent vs Live Telemetry)*
+*Screenshot of Divergence – Advanced View (Declared Intent vs Live Telemetry)*
 
 </div>
 
