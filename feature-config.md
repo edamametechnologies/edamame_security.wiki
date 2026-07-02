@@ -172,25 +172,33 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 
 **Statistics – Network, Files & Agentic Telemetry (Desktop) — full page (scroll to see every section)**
 
-*Part 2 of 6*
+*Part 2 of 8*
 
 ![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll1.png)
 
-*Part 3 of 6*
+*Part 3 of 8*
 
 ![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll2.png)
 
-*Part 4 of 6*
+*Part 4 of 8*
 
 ![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll3.png)
 
-*Part 5 of 6*
+*Part 5 of 8*
 
 ![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll4.png)
 
-*Part 6 of 6*
+*Part 6 of 8*
 
 ![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll5.png)
+
+*Part 7 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll6.png)
+
+*Part 8 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_statistics_scroll7.png)
 
 </div>
 

@@ -210,6 +210,19 @@ Use Usage to track how much each model and agent has consumed over time without 
 
 ---
 
+<div align="center">
+
+![Agent Usage – Metrics Trends and Model Usage](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_usage.png)
+
+*Screenshot of Agent Usage – Metrics Trends and Model Usage*
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_behavior"></a>
 
 ### 4. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
@@ -221,6 +234,19 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 ---
 
+<div align="center">
+
+![Agent Behavior – Drift, Data Flows and Memory Stores](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_behavior.png)
+
+*Screenshot of Agent Behavior – Drift, Data Flows and Memory Stores*
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_augmentation"></a>
 
 ### 5. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax
@@ -228,6 +254,42 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 **Description:**
 Use Augmentation to measure and improve how effectively you augment yourself with agents and skills, without any LLM in the loop: read the composite score and the six-axis radar (with the header confidence badge telling you whether the read is transcript-only or backed by workspace inventory and measured telemetry) to spot your weakest dimension, apply the unified Range / Agent / Workspace scope band to focus every section -- score, histograms, usage tree, explorer, context tax -- on one slice at once, scan the skill/tool invocation histograms and the Agent -> Workspace -> Skill usage tree (with per-skill status, scope, context-tax, and on-disk path) to see what actually ran where, open the combined Skills-and-references explorer (which follows the same page scope), toggling between the list view (retire skills you never invoke, promote the ones you rely on) and the graph view (find dead or dormant skills that nothing links to and understand how your skills are structured together), gauge each skill's authoring quality from its structural-quality badge and drill into its file contents on demand (privacy-tier gated; a forensic read emits a developer log line, not a user-queryable audit trail), read the estimate-flagged task-outcome economics (cost and tokens per successful task) to see what your augmented sessions actually cost, and use the per-workspace context-tax breakdown to trim always-on rules that inflate every prompt. Pick a range to reclassify recent usage. The wiki renders this view as a multi-part scroll gallery. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
+
+
+---
+
+<div align="center">
+
+![Self-Augmentation Score – Skill Utilization and Context Tax](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation.png)
+
+*Screenshot of Self-Augmentation Score – Skill Utilization and Context Tax*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Self-Augmentation Score – Skill Utilization and Context Tax — full page (scroll to see every section)**
+
+*Part 2 of 4*
+
+![Self-Augmentation Score – Skill Utilization and Context Tax - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
+
+*Part 3 of 4*
+
+![Self-Augmentation Score – Skill Utilization and Context Tax - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
+
+*Part 4 of 4*
+
+![Self-Augmentation Score – Skill Utilization and Context Tax - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
+
+</div>
+
+---
 
 ## 📋 Contents
 
