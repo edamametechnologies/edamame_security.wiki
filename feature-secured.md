@@ -31,6 +31,8 @@ Trust
 ## ⚙️ Sub-Features
 
 
+<a id="secured_connect"></a>
+
 ### 1. 🔧 Connect – Domain Connection
 
 
@@ -61,6 +63,8 @@ Request a fresh PIN for onboarding, reconnection, or expiry scenarios.
 
 ---
 
+<a id="secured_certification"></a>
+
 ### 2. 🔧 Certify – Shareable Security Proof
 
 
@@ -90,6 +94,8 @@ Request a signed report when an auditor or partner needs verifiable evidence.
 
 
 ---
+
+<a id="secured_policy"></a>
 
 ### 3. 🔧 Policies – Compliance Status
 

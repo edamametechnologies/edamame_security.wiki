@@ -38,6 +38,8 @@ Security Advisor
 ## ⚙️ Sub-Features
 
 
+<a id="advisor_main"></a>
+
 ### 1. 🔧 Dashboard – Real-Time Security Overview
 
 
@@ -90,6 +92,8 @@ Investigate flagged sessions before dismissal. Validate process, destination, an
 
 ---
 
+<a id="advisor_advices"></a>
+
 ### 2. 🔧 Recommendations – Prioritized Action Steps
 
 
@@ -111,6 +115,8 @@ Treat recommendations as your execution queue. Open each card, validate context,
 
 
 ---
+
+<a id="advisor_score"></a>
 
 ### 3. 🔧 Score – Multi-Dimensional Security Assessment
 

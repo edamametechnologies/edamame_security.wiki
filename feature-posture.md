@@ -31,6 +31,8 @@ Threats
 ## ⚙️ Sub-Features
 
 
+<a id="posture_overview"></a>
+
 ### 1. 🔧 Overview - Active Security Issues
 
 
@@ -67,6 +69,8 @@ Use batch remediation to fix multiple safe issues quickly. Review planned scope 
 
 ---
 
+<a id="posture_inactive"></a>
+
 ### 2. 🔧 Handled – Resolved Threats
 
 
@@ -95,6 +99,8 @@ Use rollback only when a fix causes unacceptable business impact, then apply an 
 
 ---
 
+<a id="posture_compliance"></a>
+
 ### 3. 🔧 Compliance – Framework Alignment
 
 
@@ -122,6 +128,8 @@ Filter by framework tags to focus on audit-relevant controls first.
 
 
 ---
+
+<a id="posture_history"></a>
 
 ### 4. 🔧 Remediations – Action History Timeline
 

@@ -31,6 +31,8 @@ Network
 ## ⚙️ Sub-Features
 
 
+<a id="lan_radar"></a>
+
 ### 1. 🔧 Radar – Interactive Device Map
 
 
@@ -54,6 +56,8 @@ Use Radar for fast situational awareness of your LAN perimeter. Trigger scans, i
 
 
 ---
+
+<a id="lan_table"></a>
 
 ### 2. 🔧 Table – Sortable Device List
 
@@ -79,6 +83,8 @@ Use Table when you need precise filtering and sorting across many hosts. Validat
 
 ---
 
+<a id="lan_detailed"></a>
+
 ### 3. 🔧 Detailed – Device Card View
 
 
@@ -103,6 +109,8 @@ Use Detailed cards for rapid visual triage. Open suspicious cards to confirm ven
 
 ---
 
+<a id="lan_networks"></a>
+
 ### 4. 🔧 Networks – Connection History
 
 
@@ -124,6 +132,8 @@ Use this history to compare posture by network location. Investigate unexpected 
 
 
 ---
+
+<a id="lan_events"></a>
 
 ### 5. 🔧 Events – Device Activity Timeline
 
@@ -148,6 +158,8 @@ Use this timeline to monitor device churn. Track new, reactivated, and inactive 
 
 
 ---
+
+<a id="lan_features"></a>
 
 ### 6. 🔧 Discovery Features – How Scanning Works
 

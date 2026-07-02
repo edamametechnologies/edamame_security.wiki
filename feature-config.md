@@ -31,6 +31,8 @@ Config
 ## ⚙️ Sub-Features
 
 
+<a id="config_info"></a>
+
 ### 1. 🔧 Info – App & System Status
 
 
@@ -62,6 +64,8 @@ Check helper and permission state before deeper troubleshooting. Resolve prerequ
 
 
 ---
+
+<a id="config_privacy"></a>
 
 ### 2. 🔧 Privacy – Your Data, Your Control
 
@@ -108,6 +112,8 @@ Use Privacy to opt out of anonymous analytics or crash reports and to read an ho
 
 ---
 
+<a id="config_notifications"></a>
+
 ### 3. 🔧 Notifications – Settings & History
 
 
@@ -137,6 +143,8 @@ Use history to reconstruct incidents and reopen related content quickly.
 
 
 ---
+
+<a id="config_statistics"></a>
 
 ### 4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)
 
@@ -190,6 +198,8 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 
 
 ---
+
+<a id="config_debug"></a>
 
 ### 5. 🔧 Debug – Real-Time Logs
 

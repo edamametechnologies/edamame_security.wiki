@@ -50,6 +50,8 @@ Agents
 ## ⚙️ Sub-Features
 
 
+<a id="agents"></a>
+
 ### 1. 🔧 Agent Visibility – Easy View (Radial Governance Map)
 
 
@@ -71,6 +73,8 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 
 ---
+
+<a id="agents_advanced"></a>
 
 ### 2. 🔧 Agent Visibility – Advanced View (Full Structural Page)
 
@@ -195,6 +199,8 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 
 ---
 
+<a id="agents_usage"></a>
+
 ### 3. 🔧 Agent Usage – Metrics Trends and Model Usage
 
 
@@ -204,6 +210,8 @@ Use Usage to track how much each model and agent has consumed over time without 
 
 ---
 
+<a id="agents_behavior"></a>
+
 ### 4. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
 
 
@@ -212,6 +220,8 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 
 ---
+
+<a id="agents_augmentation"></a>
 
 ### 5. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax
 

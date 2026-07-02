@@ -57,6 +57,8 @@ AI
 ## ⚙️ Sub-Features
 
 
+<a id="ai_radar"></a>
+
 ### 1. 🔧 Security – Easy Onboarding and Visual Action Priority Map
 
 
@@ -92,6 +94,8 @@ Activate or switch automation mode directly from the radar and tune cadence in p
 
 
 ---
+
+<a id="ai_history"></a>
 
 ### 2. 🔧 History – AI Actions and Vulnerability Findings
 
@@ -132,6 +136,8 @@ Use one detail pattern for every history entry so operators never switch mental 
 
 
 ---
+
+<a id="ai_owasp"></a>
 
 ### 3. 🔧 OWASP – GenAI Top 10 Scorecard
 
@@ -179,6 +185,8 @@ Open a card to see exactly which findings drove the grade -- their severity and 
 
 
 ---
+
+<a id="ai_alignment"></a>
 
 ### 4. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
 
@@ -234,6 +242,8 @@ Expand this section to see when behavior drifted, when it cleared, and which evi
 
 ---
 
+<a id="ai_alignment_advanced"></a>
+
 ### 5. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
 
 
@@ -255,6 +265,8 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 
 ---
+
+<a id="ai_mcp_server"></a>
 
 ### 6. 🔧 Settings – Provider, Delivery, and MCP Configuration
 

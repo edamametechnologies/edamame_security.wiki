@@ -32,6 +32,8 @@ System
 ## ⚙️ Sub-Features
 
 
+<a id="system_sunburst"></a>
+
 ### 1. 🔧 Sunburst – Live Network Visualization
 
 
@@ -68,6 +70,8 @@ Use whitelist profiles to encode expected traffic and reduce false positives saf
 
 ---
 
+<a id="system_sessions"></a>
+
 ### 2. 🔧 Sessions – Connection Details Table
 
 
@@ -100,6 +104,8 @@ Dismiss only sessions positively verified as legitimate, and prefer narrow dismi
 
 ---
 
+<a id="system_processes"></a>
+
 ### 3. 🔧 Processes – Per-Application Traffic
 
 
@@ -121,6 +127,8 @@ Use this view to baseline network behavior by application. Investigate processes
 
 
 ---
+
+<a id="system_history"></a>
 
 ### 4. 🔧 Anomaly history – Flagged Sessions
 
@@ -145,6 +153,8 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 
 
 ---
+
+<a id="system_file_events"></a>
 
 ### 5. 🔧 File Events – File Integrity Monitoring
 
