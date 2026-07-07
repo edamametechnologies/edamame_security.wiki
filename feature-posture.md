@@ -163,6 +163,21 @@ Use remediation history as a security change log. Confirm what was fixed, retry 
 **Description:**
 Use Elevation to understand which checks and fixes are unavailable at your current privilege level and grant only the minimum required permissions.
 
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![Elevation - Privilege Requirements - List](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_elevation.png) | ![Elevation - Privilege Requirements - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/02_posture_elevation_selected.png) |
+
+*Screenshot of Elevation - Privilege Requirements - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
 #### Elevation Requirements – Privilege Levels
 
 Use this table to understand unavailable checks/fixes and grant only minimum required privileges.

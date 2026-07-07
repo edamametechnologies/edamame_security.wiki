@@ -43,11 +43,9 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 <div align="center">
 
-| List View | Detail View |
-|:---:|:---:|
-| ![Info – App & System Status - List](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_info.png) | ![Info – App & System Status - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_info_selected.png) |
+![Info – App & System Status](https://github.com/edamametechnologies/edamame_security/wiki/images/07_config_info.png)
 
-*Screenshot of Info – App & System Status - Multi-pane layout showing list and detail views*
+*Screenshot of Info – App & System Status*
 
 </div>
 

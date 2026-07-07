@@ -62,6 +62,19 @@ Use Overview as the 30-second fleet check: is spend on trend, are any agents err
 
 ---
 
+<div align="center">
+
+![Agents – Overview (Fleet Command Centre)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_overview.png)
+
+*Screenshot of Agents – Overview (Fleet Command Centre)*
+
+</div>
+
+---
+
+
+---
+
 <a id="agents"></a>
 
 ### 2. 🔧 Agent Visibility – Easy View (Radial Governance Map)
