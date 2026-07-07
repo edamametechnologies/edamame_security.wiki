@@ -45,7 +45,7 @@ EDAMAME Security - Feature Documentation
 
 </div>
 
-**Description:** Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab (default) is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
+**Description:** Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Overview subtab (default) is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Inventory subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
 
@@ -69,7 +69,7 @@ EDAMAME Security - Feature Documentation
 
 ### Threats
 
-**Description:** Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, and use history for rollback and audit traceability.
+**Description:** Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, use history for rollback and audit traceability, and consult Elevation to see which privileges each check and fix requires.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
 
@@ -109,7 +109,7 @@ EDAMAME Security - Feature Documentation
 
 ### Config
 
-**Description:** Use Config to verify runtime status, permissions, alerts, and diagnostics. Check helper/elevation readiness, tune notification noise, and consult debug tools when troubleshooting.
+**Description:** Use Config to verify runtime status, permissions, alerts, and diagnostics. Check helper readiness, tune notification noise, and consult debug tools when troubleshooting.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
@@ -122,7 +122,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-02 20:01 UTC
+- **Last Updated:** 2026-07-07 08:47 UTC
 
 ---
 

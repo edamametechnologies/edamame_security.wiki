@@ -8,7 +8,6 @@ Config
 * [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
-			* [Elevation Requirements – Privilege Levels](#elevation-requirements--privilege-levels)
 			* [Agent State – Helper & Permissions](#agent-state--helper--permissions)
 		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
 		* [3. 🔧 Notifications – Settings & History](#3--notifications--settings--history)
@@ -26,7 +25,7 @@ Config
 
 
 > **Overview**
-> Use Config to verify runtime status, permissions, alerts, and diagnostics. Check helper/elevation readiness, tune notification noise, and consult debug tools when troubleshooting.
+> Use Config to verify runtime status, permissions, alerts, and diagnostics. Check helper readiness, tune notification noise, and consult debug tools when troubleshooting.
 
 ## ⚙️ Sub-Features
 
@@ -37,7 +36,7 @@ Config
 
 
 **Description:**
-Use Info to confirm environment readiness before deeper troubleshooting. Check version/build metadata and privilege requirements.
+Use Info to confirm environment readiness before deeper troubleshooting. Check version/build metadata and helper runtime status.
 
 
 ---
@@ -53,10 +52,6 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 </div>
 
 ---
-
-#### Elevation Requirements – Privilege Levels
-
-Use this table to understand unavailable checks/fixes and grant only minimum required privileges.
 
 #### Agent State – Helper & Permissions
 

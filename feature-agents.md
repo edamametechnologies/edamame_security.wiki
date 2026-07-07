@@ -8,8 +8,9 @@ Agents
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Agent Visibility – Easy View (Radial Governance Map)](#1--agent-visibility--easy-view-radial-governance-map)
-		* [2. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#2--agent-visibility--advanced-view-full-structural-page)
+		* [1. 🔧 Agents – Overview (Fleet Command Centre)](#1--agents--overview-fleet-command-centre)
+		* [2. 🔧 Agent Visibility – Easy View (Radial Governance Map)](#2--agent-visibility--easy-view-radial-governance-map)
+		* [3. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#3--agent-visibility--advanced-view-full-structural-page)
 			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
 			* [Agent Inventory – Discovered Agents and Approve / Acknowledge](#agent-inventory--discovered-agents-and-approve--acknowledge)
 			* [MCP Servers – Discovery, Risk, and Capability Graph](#mcp-servers--discovery-risk-and-capability-graph)
@@ -17,9 +18,9 @@ Agents
 			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
 			* [Recursive Delegation – Depth, Cycles, and Privilege](#recursive-delegation--depth-cycles-and-privilege)
 			* [Flight Recorder – Structural Session Lifecycle (LLM-Free)](#flight-recorder--structural-session-lifecycle-llm-free)
-		* [3. 🔧 Agent Usage – Metrics Trends and Model Usage](#3--agent-usage--metrics-trends-and-model-usage)
-		* [4. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores](#4--agent-behavior--drift-data-flows-and-memory-stores)
-		* [5. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax](#5--self-augmentation-score--skill-utilization-and-context-tax)
+		* [4. 🔧 Agent Usage – Metrics Trends and Model Usage](#4--agent-usage--metrics-trends-and-model-usage)
+		* [5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores](#5--agent-behavior--drift-data-flows-and-memory-stores)
+		* [6. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax](#6--self-augmentation-score--skill-utilization-and-context-tax)
 	* [📋 Contents](#-contents)
 
 ---
@@ -30,7 +31,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab (default) is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Overview subtab (default) is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Inventory subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
 
 ## 🖼️ Feature Overview
 
@@ -50,9 +51,20 @@ Agents
 ## ⚙️ Sub-Features
 
 
+<a id="agents_overview"></a>
+
+### 1. 🔧 Agents – Overview (Fleet Command Centre)
+
+
+**Description:**
+Use Overview as the 30-second fleet check: is spend on trend, are any agents erroring or wasting tokens, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
+
+
+---
+
 <a id="agents"></a>
 
-### 1. 🔧 Agent Visibility – Easy View (Radial Governance Map)
+### 2. 🔧 Agent Visibility – Easy View (Radial Governance Map)
 
 
 **Description:**
@@ -76,7 +88,7 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 <a id="agents_advanced"></a>
 
-### 2. 🔧 Agent Visibility – Advanced View (Full Structural Page)
+### 3. 🔧 Agent Visibility – Advanced View (Full Structural Page)
 
 
 **Description:**
@@ -201,7 +213,7 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 
 <a id="agents_usage"></a>
 
-### 3. 🔧 Agent Usage – Metrics Trends and Model Usage
+### 4. 🔧 Agent Usage – Metrics Trends and Model Usage
 
 
 **Description:**
@@ -225,7 +237,7 @@ Use Usage to track how much each model and agent has consumed over time without 
 
 <a id="agents_behavior"></a>
 
-### 4. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
+### 5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
 
 
 **Description:**
@@ -249,7 +261,7 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 <a id="agents_augmentation"></a>
 
-### 5. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax
+### 6. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax
 
 
 **Description:**

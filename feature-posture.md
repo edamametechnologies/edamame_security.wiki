@@ -16,6 +16,8 @@ Threats
 		* [3. 🔧 Compliance – Framework Alignment](#3--compliance--framework-alignment)
 			* [Compliance Tags – Framework Filters](#compliance-tags--framework-filters)
 		* [4. 🔧 Remediations – Action History Timeline](#4--remediations--action-history-timeline)
+		* [5. 🔧 Elevation - Privilege Requirements](#5--elevation---privilege-requirements)
+			* [Elevation Requirements – Privilege Levels](#elevation-requirements--privilege-levels)
 	* [📋 Contents](#-contents)
 
 ---
@@ -26,7 +28,7 @@ Threats
 
 
 > **Overview**
-> Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, and use history for rollback and audit traceability.
+> Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, use history for rollback and audit traceability, and consult Elevation to see which privileges each check and fix requires.
 
 ## ⚙️ Sub-Features
 
@@ -149,6 +151,21 @@ Use remediation history as a security change log. Confirm what was fixed, retry 
 </div>
 
 ---
+
+
+---
+
+<a id="posture_elevation"></a>
+
+### 5. 🔧 Elevation - Privilege Requirements
+
+
+**Description:**
+Use Elevation to understand which checks and fixes are unavailable at your current privilege level and grant only the minimum required permissions.
+
+#### Elevation Requirements – Privilege Levels
+
+Use this table to understand unavailable checks/fixes and grant only minimum required privileges.
 
 ## 📋 Contents
 
