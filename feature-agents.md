@@ -248,6 +248,21 @@ Use Usage to track how much each model and agent has consumed over time without 
 
 ---
 
+<div align="center">
+
+**Agent Usage – Metrics Trends and Model Usage — full page (scroll to see every section)**
+
+*Part 2 of 2*
+
+![Agent Usage – Metrics Trends and Model Usage - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_usage_scroll1.png)
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_behavior"></a>
 
 ### 5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
@@ -300,17 +315,21 @@ Use Augmentation to measure and improve how effectively you augment yourself wit
 
 **Self-Augmentation Score – Skill Utilization and Context Tax — full page (scroll to see every section)**
 
-*Part 2 of 4*
+*Part 2 of 5*
 
 ![Self-Augmentation Score – Skill Utilization and Context Tax - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
 
-*Part 3 of 4*
+*Part 3 of 5*
 
 ![Self-Augmentation Score – Skill Utilization and Context Tax - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
 
-*Part 4 of 4*
+*Part 4 of 5*
 
 ![Self-Augmentation Score – Skill Utilization and Context Tax - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
+
+*Part 5 of 5*
+
+![Self-Augmentation Score – Skill Utilization and Context Tax - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll4.png)
 
 </div>
 
