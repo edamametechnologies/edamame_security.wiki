@@ -8,7 +8,7 @@ Agents
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Agents – Overview (Fleet Command Centre)](#1--agents--overview-fleet-command-centre)
+		* [1. 🔧 Agents – Inventory (Fleet Command Centre)](#1--agents--inventory-fleet-command-centre)
 		* [2. 🔧 Agent Visibility – Easy View (Radial Governance Map)](#2--agent-visibility--easy-view-radial-governance-map)
 		* [3. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#3--agent-visibility--advanced-view-full-structural-page)
 			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
@@ -31,7 +31,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Overview subtab (default) is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Inventory subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Blast Radius subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
 
 ## 🖼️ Feature Overview
 
@@ -53,20 +53,20 @@ Agents
 
 <a id="agents_overview"></a>
 
-### 1. 🔧 Agents – Overview (Fleet Command Centre)
+### 1. 🔧 Agents – Inventory (Fleet Command Centre)
 
 
 **Description:**
-Use Overview as the 30-second fleet check: is spend on trend, are any agents erroring or wasting tokens, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
+Use Inventory as the 30-second fleet check: is spend on trend, are any agents erroring or wasting tokens, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
 
 
 ---
 
 <div align="center">
 
-![Agents – Overview (Fleet Command Centre)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_overview.png)
+![Agents – Inventory (Fleet Command Centre)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_overview.png)
 
-*Screenshot of Agents – Overview (Fleet Command Centre)*
+*Screenshot of Agents – Inventory (Fleet Command Centre)*
 
 </div>
 
@@ -105,7 +105,7 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 
 **Description:**
-Switch the Agents tab to Advanced to review the full structural surface in one continuous page. Scroll from the inventory at the top down through MCP, SBOM, recursive delegation, critical subprocess usage, host blast radius, and the flight recorder. The wiki renders this view as a multi-part scroll gallery.
+Switch the Blast Radius subtab to Advanced to review the full structural surface in one continuous page. Scroll from the inventory at the top down through MCP, SBOM, recursive delegation, critical subprocess usage, host blast radius, and the flight recorder. The wiki renders this view as a multi-part scroll gallery.
 
 
 ---
@@ -293,7 +293,7 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 
 **Description:**
-Use Augmentation to measure and improve how effectively you augment yourself with agents and skills, without any LLM in the loop: read the composite score and the six-axis radar (with the header confidence badge telling you whether the read is transcript-only or backed by workspace inventory and measured telemetry) to spot your weakest dimension, apply the unified Range / Agent / Workspace scope band to focus every section -- score, histograms, usage tree, explorer, context tax -- on one slice at once, scan the skill/tool invocation histograms and the Agent -> Workspace -> Skill usage tree (with per-skill status, scope, context-tax, and on-disk path) to see what actually ran where, open the combined Skills-and-references explorer (which follows the same page scope), toggling between the list view (retire skills you never invoke, promote the ones you rely on) and the graph view (find dead or dormant skills that nothing links to and understand how your skills are structured together), gauge each skill's authoring quality from its structural-quality badge and drill into its file contents on demand (privacy-tier gated; a forensic read emits a developer log line, not a user-queryable audit trail), read the estimate-flagged task-outcome economics (cost and tokens per successful task) to see what your augmented sessions actually cost, and use the per-workspace context-tax breakdown to trim always-on rules that inflate every prompt. Pick a range to reclassify recent usage. The wiki renders this view as a multi-part scroll gallery. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
+Use Augmentation in its Easy 'Path of Enlightenment' view to see, per workspace, how far you are toward fully augmenting yourself: a glowing path driven by the composite score, emotionally labeled from Awakening to Enlightened, capped by attributed gates, and guided by a Best next step card with one CTA. The compact score area explains why the score looks the way it does by showing the weakest two axes and strongest axis among Coverage, Utilization, Diversity, Leverage, Efficiency, and Trend, plus a 'biggest drag' line naming the axis holding the score back the most. A lookback-window selector (24h / 7d / 30d) with a freshness label lets you widen the window and see when data was last refreshed, and stale nodes stay visible with a clock marker rather than blanking. Gates name the affected agent and reason or count -- security findings, blast-radius reasons, paused observer, budget breach type, and current divergence verdict -- and open the surface that resolves them; attributable security and blast gates hard-cap progression while a host-wide divergence signal only softly holds it, and the blind-spot gate can resume its paused observer inline. Next steps raise the score by fixing broken references, saving invoked-but-uncaptured reusable artifacts, consolidating duplicate skills, trimming unused always-on rules, reducing context-tax hotspots, describing hard-to-find skills, reviewing unused skills, improving low-quality skills, and eliminating workspace sprawl where similar skills are repeated across workspaces without a canonical shared artifact. Switch to Advanced for the full scoped score, usage tree, skill explorer, task economics, and context-tax breakdown. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
 
 
 ---
