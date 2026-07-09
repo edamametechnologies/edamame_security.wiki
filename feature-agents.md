@@ -20,7 +20,7 @@ Agents
 			* [Flight Recorder – Structural Session Lifecycle (LLM-Free)](#flight-recorder--structural-session-lifecycle-llm-free)
 		* [4. 🔧 Agent Usage – Metrics Trends and Model Usage](#4--agent-usage--metrics-trends-and-model-usage)
 		* [5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores](#5--agent-behavior--drift-data-flows-and-memory-stores)
-		* [6. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax](#6--self-augmentation-score--skill-utilization-and-context-tax)
+		* [6. 🔧 Augmentation – Path of Enlightenment & Self-Augmentation Score](#6--augmentation--path-of-enlightenment--self-augmentation-score)
 	* [📋 Contents](#-contents)
 
 ---
@@ -31,7 +31,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Blast Radius subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab answers 'how good am I at augmenting myself?' with a composite Self-Augmentation Score: a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Blast Radius subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab is the default Easy landing and answers 'how good am I at augmenting myself?' with a per-workspace 'Path of Enlightenment' -- a glowing progression from Awakening to Enlightened driven by the composite Self-Augmentation Score, capped by attributed gates (security findings, blast radius, divergence, paused observer, budget breach) and guided by a Best next step card; flip to Advanced for the full Self-Augmentation Score surface with a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
 
 ## 🖼️ Feature Overview
 
@@ -57,7 +57,7 @@ Agents
 
 
 **Description:**
-Use Inventory as the 30-second fleet check: is spend on trend, are any agents erroring or wasting tokens, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
+Use Inventory as the 30-second 'AI work safety' check: are the agents you run productive and safe right now -- is spend on trend, are any agents erroring or wasting tokens, is anything diverging, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
 
 
 ---
@@ -230,7 +230,7 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 
 
 **Description:**
-Use Usage to track how much each model and agent has consumed over time without any LLM in the loop: pick a range, read the Model Usage table to see token/call volume and estimated cost per model (measured versus estimated), and scan the Trends charts for tokens, cost, LLM and MCP calls, network bytes, and file events with their top contributors. Refresh to pull the latest projection. The wiki renders this view as a multi-part scroll gallery. Security and usage state is owned by EDAMAME, never by the agent.
+Use Usage to track how much each model and agent has consumed over time without any LLM in the loop: pick a range, read the Model Usage table to see token/call volume and estimated cost per model (measured versus estimated), check the Daily Budgets section to see each agent's spend and token use against its operator cap (with an 'over budget' flag when a cap is exceeded), and scan the Trends charts for tokens, cost, LLM and MCP calls, network bytes, and file events with their top contributors. Refresh to pull the latest projection. The wiki renders this view as a multi-part scroll gallery. Security and usage state is owned by EDAMAME, never by the agent.
 
 
 ---
@@ -289,7 +289,7 @@ Use Behavior to watch how each agent's conduct evolves over time without any LLM
 
 <a id="agents_augmentation"></a>
 
-### 6. 🔧 Self-Augmentation Score – Skill Utilization and Context Tax
+### 6. 🔧 Augmentation – Path of Enlightenment & Self-Augmentation Score
 
 
 **Description:**
@@ -300,36 +300,9 @@ Use Augmentation in its Easy 'Path of Enlightenment' view to see, per workspace,
 
 <div align="center">
 
-![Self-Augmentation Score – Skill Utilization and Context Tax](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation.png)
+![Augmentation – Path of Enlightenment & Self-Augmentation Score](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation.png)
 
-*Screenshot of Self-Augmentation Score – Skill Utilization and Context Tax*
-
-</div>
-
----
-
-
----
-
-<div align="center">
-
-**Self-Augmentation Score – Skill Utilization and Context Tax — full page (scroll to see every section)**
-
-*Part 2 of 5*
-
-![Self-Augmentation Score – Skill Utilization and Context Tax - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
-
-*Part 3 of 5*
-
-![Self-Augmentation Score – Skill Utilization and Context Tax - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
-
-*Part 4 of 5*
-
-![Self-Augmentation Score – Skill Utilization and Context Tax - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
-
-*Part 5 of 5*
-
-![Self-Augmentation Score – Skill Utilization and Context Tax - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll4.png)
+*Screenshot of Augmentation – Path of Enlightenment & Self-Augmentation Score*
 
 </div>
 
