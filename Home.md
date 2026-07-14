@@ -122,7 +122,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-14 12:47 UTC
+- **Last Updated:** 2026-07-14 14:17 UTC
 
 ---
 

@@ -151,9 +151,33 @@ Use the OWASP Gen AI view to read agent posture against an industry-standard tax
 
 #### Scorecard Grid – Deterministic Category Grades
 
+<div align="center">
+
+![Compliance – OWASP Gen AI Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_owasp.png)
+
+</div>
+
 Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
 
+
+---
+
+<div align="center">
+
+![Compliance – OWASP Gen AI Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_owasp_scroll1.png)
+
+</div>
+
+
+---
+
 #### Category Detail – Contributing Findings and OWASP Reference
+
+<div align="center">
+
+![Compliance – OWASP Gen AI Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_owasp_scroll2.png)
+
+</div>
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -170,6 +194,54 @@ Open a card to see exactly which findings drove the grade -- their severity and 
 
 **Description:**
 Use Trust Controls to read agent posture against the trustcontrols.ai catalog and its ISO cross-mappings. The enforcement badges are the honesty layer: 'monitoring only' means the control expects blocking that EDAMAME does not perform yet, so treat those rows as visibility rather than prevention. Start with domains showing findings, expand rows to read the coverage rationale and contributing findings, and use the out-of-scope section to understand which catalog controls a runtime observer intentionally does not claim.
+
+
+---
+
+<div align="center">
+
+![Compliance – Trust Controls Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls.png)
+
+*Screenshot of Compliance – Trust Controls Scorecard*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Compliance – Trust Controls Scorecard — full page (scroll to see every section)**
+
+*Part 2 of 7*
+
+![Compliance – Trust Controls Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll1.png)
+
+*Part 3 of 7*
+
+![Compliance – Trust Controls Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll2.png)
+
+*Part 4 of 7*
+
+![Compliance – Trust Controls Scorecard - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll3.png)
+
+*Part 5 of 7*
+
+![Compliance – Trust Controls Scorecard - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll4.png)
+
+*Part 6 of 7*
+
+![Compliance – Trust Controls Scorecard - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll5.png)
+
+*Part 7 of 7*
+
+![Compliance – Trust Controls Scorecard - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll6.png)
+
+</div>
+
+---
 
 
 ---

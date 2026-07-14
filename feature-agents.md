@@ -59,6 +59,38 @@ Use Enlightenment to see, per workspace, how far you are toward fully augmenting
 
 ---
 
+<div align="center">
+
+![Enlightenment – Path of Enlightenment & Coach](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_enlightenment.png)
+
+*Screenshot of Enlightenment – Path of Enlightenment & Coach*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Enlightenment – Path of Enlightenment & Coach — full page (scroll to see every section)**
+
+*Part 2 of 3*
+
+![Enlightenment – Path of Enlightenment & Coach - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_enlightenment_scroll1.png)
+
+*Part 3 of 3*
+
+![Enlightenment – Path of Enlightenment & Coach - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_enlightenment_scroll2.png)
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_augmentation"></a>
 
 ### 2. 🔧 Augmentation – Self-Augmentation Score
@@ -239,15 +271,6 @@ Use the Flight Recorder to reconstruct exactly what a security-relevant session 
 
 ---
 
-<div align="center">
-
-![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll8.png)
-
-</div>
-
-
----
-
 
 ---
 
@@ -258,6 +281,19 @@ Use the Flight Recorder to reconstruct exactly what a security-relevant session 
 
 **Description:**
 Use the Firewall subtab to configure the tool-call firewall, approve or deny pending tool calls, audit the hash-chained receipts, and check which agents are wired for enforcement. Start in recommend mode to see what would have been flagged, graduate to confirm to hold risky calls for approval, and use block for hard enforcement on wired agents.
+
+
+---
+
+<div align="center">
+
+![Agents – Firewall: Tool-Call Firewall & Enforcement Wiring](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_firewall.png)
+
+*Screenshot of Agents – Firewall: Tool-Call Firewall & Enforcement Wiring*
+
+</div>
+
+---
 
 ## 📋 Contents
 
