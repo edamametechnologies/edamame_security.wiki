@@ -16,10 +16,11 @@ AI
 			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
 			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
 			* [Finding Detail – Shared AgenticActionDetailsCard](#finding-detail--shared-agenticactiondetailscard)
-		* [3. 🔧 OWASP – GenAI Top 10 Scorecard](#3--owasp--genai-top-10-scorecard)
+		* [3. 🔧 Compliance – OWASP Gen AI Scorecard](#3--compliance--owasp-gen-ai-scorecard)
 			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
 			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
-		* [4. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#4--divergence--divergence-monitor-with-easy--advanced-views)
+		* [4. 🔧 Compliance – Trust Controls Scorecard](#4--compliance--trust-controls-scorecard)
+		* [5. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#5--divergence--divergence-monitor-with-easy--advanced-views)
 			* [Easy View – Source Quadrants, Forecast Branches, and Live Activity](#easy-view--source-quadrants-forecast-branches-and-live-activity)
 			* [Easy View Rewind – Historical Snapshot Scrubber](#easy-view-rewind--historical-snapshot-scrubber)
 			* [Easy View Selection Card – Source, Process, Forecast, Activity](#easy-view-selection-card--source-process-forecast-activity)
@@ -28,8 +29,8 @@ AI
 			* [Contributing Agents – Per-Source Intent Breakdown](#contributing-agents--per-source-intent-breakdown)
 			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
 			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
-		* [5. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#5--divergence--advanced-view-declared-intent-vs-live-telemetry)
-		* [6. 🔧 Settings – Provider, Delivery, and MCP Configuration](#6--settings--provider-delivery-and-mcp-configuration)
+		* [6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#6--divergence--advanced-view-declared-intent-vs-live-telemetry)
+		* [7. 🔧 Settings – Provider, Delivery, and MCP Configuration](#7--settings--provider-delivery-and-mcp-configuration)
 			* [Cloud LLM – EDAMAME Portal AI Service](#cloud-llm--edamame-portal-ai-service)
 			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
 			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
@@ -137,46 +138,22 @@ Use one detail pattern for every history entry so operators never switch mental 
 
 ---
 
-<a id="ai_owasp"></a>
+<a id="ai_compliance_owasp"></a>
 
-### 3. 🔧 OWASP – GenAI Top 10 Scorecard
+### 3. 🔧 Compliance – OWASP Gen AI Scorecard
 
 
 **Description:**
-Use OWASP to read agent posture against an industry-standard taxonomy at a glance. The scorecard is fully deterministic, so a grade reflects observed structural facts (MCP exposure, capability sprawl, recursive delegation, blast radius, critical subprocess usage), not a model opinion. Start with the at-risk categories, expand a card to read the contributing findings with their severity and alertable status, follow the OWASP reference link for the authoritative category definition, and pivot to the Agents tab for the underlying detail.
+Use the OWASP Gen AI view to read agent posture against an industry-standard taxonomy at a glance. The scorecard is fully deterministic, so a grade reflects observed structural facts (MCP exposure, capability sprawl, recursive delegation, blast radius, critical subprocess usage), not a model opinion. Start with the at-risk categories, expand a card to read the contributing findings with their severity and alertable status, check the enforcement badge to know whether EDAMAME blocks or only monitors that control today, follow the OWASP reference link for the authoritative category definition, and pivot to the Agents tab for the underlying detail.
 
 
 ---
 
 #### Scorecard Grid – Deterministic Category Grades
 
-<div align="center">
-
-![OWASP – GenAI Top 10 Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp.png)
-
-</div>
-
 Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
 
-
----
-
-<div align="center">
-
-![OWASP – GenAI Top 10 Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll1.png)
-
-</div>
-
-
----
-
 #### Category Detail – Contributing Findings and OWASP Reference
-
-<div align="center">
-
-![OWASP – GenAI Top 10 Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_owasp_scroll2.png)
-
-</div>
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -186,13 +163,24 @@ Open a card to see exactly which findings drove the grade -- their severity and 
 
 ---
 
-<a id="ai_alignment"></a>
+<a id="ai_compliance_trust_controls"></a>
 
-### 4. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
+### 4. 🔧 Compliance – Trust Controls Scorecard
 
 
 **Description:**
-Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect past injections and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
+Use Trust Controls to read agent posture against the trustcontrols.ai catalog and its ISO cross-mappings. The enforcement badges are the honesty layer: 'monitoring only' means the control expects blocking that EDAMAME does not perform yet, so treat those rows as visibility rather than prevention. Start with domains showing findings, expand rows to read the coverage rationale and contributing findings, and use the out-of-scope section to understand which catalog controls a runtime observer intentionally does not claim.
+
+
+---
+
+<a id="ai_alignment"></a>
+
+### 5. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
+
+
+**Description:**
+Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect per-agent behavioral drift, past injections, and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
 
 
 ---
@@ -244,7 +232,7 @@ Expand this section to see when behavior drifted, when it cleared, and which evi
 
 <a id="ai_alignment_advanced"></a>
 
-### 5. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
+### 6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
 
 
 **Description:**
@@ -268,7 +256,7 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 <a id="ai_mcp_server"></a>
 
-### 6. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 7. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**

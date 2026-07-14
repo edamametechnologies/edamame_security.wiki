@@ -8,19 +8,16 @@ Agents
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Agents – Inventory (Fleet Command Centre)](#1--agents--inventory-fleet-command-centre)
-		* [2. 🔧 Agent Visibility – Easy View (Radial Governance Map)](#2--agent-visibility--easy-view-radial-governance-map)
-		* [3. 🔧 Agent Visibility – Advanced View (Full Structural Page)](#3--agent-visibility--advanced-view-full-structural-page)
+		* [1. 🔧 Enlightenment – Path of Enlightenment & Coach](#1--enlightenment--path-of-enlightenment--coach)
+		* [2. 🔧 Augmentation – Self-Augmentation Score](#2--augmentation--self-augmentation-score)
+		* [3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)](#3--agents--exposure-easy-view-radial-governance-map)
+		* [4. 🔧 Agents – Exposure (Advanced View, Health Band + Full Structural Page)](#4--agents--exposure-advanced-view-health-band--full-structural-page)
 			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
 			* [Agent Inventory – Discovered Agents and Approve / Acknowledge](#agent-inventory--discovered-agents-and-approve--acknowledge)
 			* [MCP Servers – Discovery, Risk, and Capability Graph](#mcp-servers--discovery-risk-and-capability-graph)
-			* [Agent SBOM – Supply Chain Projection and Diff](#agent-sbom--supply-chain-projection-and-diff)
 			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
-			* [Recursive Delegation – Depth, Cycles, and Privilege](#recursive-delegation--depth-cycles-and-privilege)
-			* [Flight Recorder – Structural Session Lifecycle (LLM-Free)](#flight-recorder--structural-session-lifecycle-llm-free)
-		* [4. 🔧 Agent Usage – Metrics Trends and Model Usage](#4--agent-usage--metrics-trends-and-model-usage)
-		* [5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores](#5--agent-behavior--drift-data-flows-and-memory-stores)
-		* [6. 🔧 Augmentation – Path of Enlightenment & Self-Augmentation Score](#6--augmentation--path-of-enlightenment--self-augmentation-score)
+			* [Flight Recorder – Security Evidence (LLM-Free)](#flight-recorder--security-evidence-llm-free)
+		* [5. 🔧 Agents – Firewall: Tool-Call Firewall & Enforcement Wiring](#5--agents--firewall-tool-call-firewall--enforcement-wiring)
 	* [📋 Contents](#-contents)
 
 ---
@@ -31,7 +28,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to -- entirely without any LLM. The Inventory subtab is the fleet command centre: read the headline stat cards (spend, sessions in error, repeated failures, waste rate), scan the ranked agent list and alert feed, and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls. The Blast Radius subtab is the approve/acknowledge surface: start at the validate banner, confirm the inventory shows every on-disk agent as observed, and approve or acknowledge per row. Inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, diff the agent supply chain against an approved baseline, catch recursive-delegation abuse and critical subprocess usage, review host blast radius sorted by danger with confinement remediation for unconfined agents, and drill into tool errors in the structural Flight Recorder. The Usage subtab is a read-only time-series view over the durable per-agent metrics history and the cross-agent model/provider usage summary -- token and call volume, estimated cost, LLM/MCP calls, network bytes, and file events over a selectable range. The Behavior subtab watches how each agent's conduct evolves: per-agent behavioral drift timelines, sensitive data flow summaries, and the memory/RAG store inventory, with a compact Open Divergence link to AI > Divergence for the canonical divergence verdicts. The Augmentation subtab is the default Easy landing and answers 'how good am I at augmenting myself?' with a per-workspace 'Path of Enlightenment' -- a glowing progression from Awakening to Enlightened driven by the composite Self-Augmentation Score, capped by attributed gates (security findings, blast radius, divergence, paused observer, budget breach) and guided by a Best next step card; flip to Advanced for the full Self-Augmentation Score surface with a six-axis radar (coverage, utilization, diversity, leverage, efficiency, trend), the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; this tab keeps only the LLM-free approve/acknowledge, usage, behavior, and augmentation surfaces. Security state is owned by EDAMAME, never by the agent.
+> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to. The Enlightenment subtab is the default landing; the Exposure subtab is both the 30-second fleet-health check and the approve/acknowledge surface. In the Easy view, read the host-centered constellation to see which agents reach the host and how far, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in one action; in the Advanced view, start at the fleet health band (work-safety banner, stat cards, ranked agent list, alert feed, repeated failures) and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls, then scroll into the structural panels: review host blast radius sorted by danger with confinement remediation for unconfined agents, confirm the inventory shows every on-disk agent as observed and approve or acknowledge per row, inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, catch critical subprocess usage, and drill into tool errors in the security Flight Recorder. The Firewall subtab is where you gate agent tool calls BEFORE they run: pick the firewall mode (recommend / confirm / block), approve or deny held tool calls in the pending queue, audit the hash-chained receipts, and check which agents are wired for enforcement via hooks or plugins. The Enlightenment subtab answers 'how good am I at augmenting myself?' with a per-workspace 'Path of Enlightenment' -- a glowing progression from Awakening to Enlightened driven by the composite Self-Augmentation Score, capped by attributed gates (security findings, blast radius, divergence, paused observer) guided by a Best next step card, and backed by the Enlightenment Coach for on-demand LLM-processed guidance that folds in the fleet's security posture; the Augmentation subtab is the full Self-Augmentation Score surface with a six-axis quality radar (utilization, diversity, leverage, efficiency, trend, craft) plus a coverage confidence badge, the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; behavioral telemetry, divergence verdicts, and drift history live in AI > Divergence and AI > Compliance. Security state is owned by EDAMAME, never by the agent.
 
 ## 🖼️ Feature Overview
 
@@ -51,22 +48,60 @@ Agents
 ## ⚙️ Sub-Features
 
 
-<a id="agents_overview"></a>
+<a id="agents_enlightenment"></a>
 
-### 1. 🔧 Agents – Inventory (Fleet Command Centre)
+### 1. 🔧 Enlightenment – Path of Enlightenment & Coach
 
 
 **Description:**
-Use Inventory as the 30-second 'AI work safety' check: are the agents you run productive and safe right now -- is spend on trend, are any agents erroring or wasting tokens, is anything diverging, and did anything alert since the last look. Click a stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). All numbers are deterministic core projections -- no language model is involved in this view.
+Use Enlightenment to see, per workspace, how far you are toward fully augmenting yourself: a glowing path driven by the composite score, emotionally labeled from Awakening to Enlightened, capped by attributed gates, and guided by a Best next step card with one CTA. The compact score area explains why the score looks the way it does by showing the weakest two axes and strongest axis among Coverage, Utilization, Diversity, Leverage, Efficiency, Trend, and Craft, plus a 'biggest drag' line naming the axis holding the score back the most. A lookback-window selector (24h / 7d / 30d) with a freshness label lets you widen the window and see when data was last refreshed, and stale nodes stay visible with a clock marker rather than blanking. Gates name the affected agent and reason or count -- security findings, blast-radius reasons, paused observer, and current divergence verdict -- and open the surface that resolves them; attributable security and blast gates hard-cap progression while a host-wide divergence signal only softly holds it, and the blind-spot gate can resume its paused observer inline. Next steps raise the score by fixing broken references, saving invoked-but-uncaptured reusable artifacts, consolidating duplicate skills, reducing context-tax hotspots, describing hard-to-find skills, reviewing unused skills, improving low-quality skills, eliminating workspace sprawl where similar skills are repeated across workspaces without a canonical shared artifact, authoring skills for recurring tool failures, easing context-compaction pressure, scrubbing secret exposures from agent context, and reviewing prompt-injection bait. Ask the Enlightenment Coach for an LLM-processed reading that folds the fleet's security posture into the guidance. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
+
+
+---
+
+<a id="agents_augmentation"></a>
+
+### 2. 🔧 Augmentation – Self-Augmentation Score
+
+
+**Description:**
+Use Augmentation to analyze how effectively you augment yourself with the installed skills and tools: scope by the shared 24h / 7d / 30d lookback window (the same window selection carries across every Agents subtab), agent, or workspace, read the composite score and its six sub-axes on the radar, spot used, dormant, and dead skills in the table, trim always-on context-tax hotspots, and drill into the usage tree, skill explorer, and task economics. The guided flavour of the same signals -- the glowing Path of Enlightenment with its gates, next steps, and Coach -- lives on the Enlightenment subtab. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
 
 
 ---
 
 <div align="center">
 
-![Agents – Inventory (Fleet Command Centre)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_overview.png)
+![Augmentation – Self-Augmentation Score](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation.png)
 
-*Screenshot of Agents – Inventory (Fleet Command Centre)*
+*Screenshot of Augmentation – Self-Augmentation Score*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Augmentation – Self-Augmentation Score — full page (scroll to see every section)**
+
+*Part 2 of 5*
+
+![Augmentation – Self-Augmentation Score - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
+
+*Part 3 of 5*
+
+![Augmentation – Self-Augmentation Score - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
+
+*Part 4 of 5*
+
+![Augmentation – Self-Augmentation Score - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
+
+*Part 5 of 5*
+
+![Augmentation – Self-Augmentation Score - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll4.png)
 
 </div>
 
@@ -77,20 +112,20 @@ Use Inventory as the 30-second 'AI work safety' check: are the agents you run pr
 
 <a id="agents"></a>
 
-### 2. 🔧 Agent Visibility – Easy View (Radial Governance Map)
+### 3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)
 
 
 **Description:**
-Use the Easy view to govern every AI agent on this host at a glance: read the radial map to see which agents reach the host and how far, start at the validate banner, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in a single action. Flip to Advanced for the full structural breakdown of every panel. The concepts the rings encode are detailed below. Security state is owned by EDAMAME, never by the agent.
+Use the Easy view to govern every AI agent on this host at a glance: read the radial map to see which agents reach the host and how far, start at the validate banner, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in a single action. Flip to Advanced for the fleet health band and the full structural breakdown of every panel. The shared 24h / 7d / 30d lookback selector in the header scopes the fleet health band and the critical-subprocess usage -- the same window selection carries across every Agents subtab. The concepts the rings encode are detailed below. Security state is owned by EDAMAME, never by the agent.
 
 
 ---
 
 <div align="center">
 
-![Agent Visibility – Easy View (Radial Governance Map)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
+![Agents – Exposure (Easy View, Radial Governance Map)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
 
-*Screenshot of Agent Visibility – Easy View (Radial Governance Map)*
+*Screenshot of Agents – Exposure (Easy View, Radial Governance Map)*
 
 </div>
 
@@ -101,20 +136,20 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 <a id="agents_advanced"></a>
 
-### 3. 🔧 Agent Visibility – Advanced View (Full Structural Page)
+### 4. 🔧 Agents – Exposure (Advanced View, Health Band + Full Structural Page)
 
 
 **Description:**
-Switch the Blast Radius subtab to Advanced to review the full structural surface in one continuous page. Scroll from the inventory at the top down through MCP, SBOM, recursive delegation, critical subprocess usage, host blast radius, and the flight recorder. The wiki renders this view as a multi-part scroll gallery.
+Switch the Exposure subtab to Advanced to review the fleet health band and the full structural surface in one continuous page. Start at the health band for the 30-second 'AI work safety' check -- is anything alerting, erroring, diverging, or wasting tokens -- and click any stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). Then scroll from the host blast radius down through the inventory, MCP servers, critical subprocess usage, and the security flight recorder. The wiki renders this view as a multi-part scroll gallery.
 
 
 ---
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page)](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced.png)
 
-*Screenshot of Agent Visibility – Advanced View (Full Structural Page)*
+*Screenshot of Agents – Exposure (Advanced View, Health Band + Full Structural Page)*
 
 </div>
 
@@ -125,11 +160,11 @@ Switch the Blast Radius subtab to Advanced to review the full structural surface
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll1.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll1.png)
 
 </div>
 
-Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI-SDLC governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
+Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI agent governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
 
 
 ---
@@ -138,7 +173,7 @@ Use Host Blast Radius to see which agents can reach the most of the host and to 
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll2.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll2.png)
 
 </div>
 
@@ -151,7 +186,7 @@ Use the inventory to confirm coverage at a glance: any agent present on disk sho
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll3.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll3.png)
 
 </div>
 
@@ -160,24 +195,11 @@ Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the r
 
 ---
 
-#### Agent SBOM – Supply Chain Projection and Diff
-
-<div align="center">
-
-![Agent Visibility – Advanced View (Full Structural Page) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll4.png)
-
-</div>
-
-Use the Agent SBOM to approve a known-good component set and get alerted when the live composition drifts from it.
-
-
----
-
 #### Critical Subprocess Usage – Sensitive Spawns (LLM-Free)
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll5.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll4.png)
 
 </div>
 
@@ -186,35 +208,40 @@ Use Critical Subprocess Usage to catch an agent reaching for a shell or package 
 
 ---
 
-#### Recursive Delegation – Depth, Cycles, and Privilege
+#### Flight Recorder – Security Evidence (LLM-Free)
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll6.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll5.png)
 
 </div>
 
-Use Recursive Delegation to catch agents that spawn agents in unbounded loops or escalate privilege across the chain.
-
-
----
-
-#### Flight Recorder – Structural Session Lifecycle (LLM-Free)
-
-<div align="center">
-
-![Agent Visibility – Advanced View (Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll7.png)
-
-</div>
-
-Use the Flight Recorder to reconstruct exactly what a session did and drill into any tool error -- structurally, without depending on an LLM.
+Use the Flight Recorder to reconstruct exactly what a security-relevant session did and drill into any tool error -- structurally, without depending on an LLM.
 
 
 ---
 
 <div align="center">
 
-![Agent Visibility – Advanced View (Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll8.png)
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll6.png)
+
+</div>
+
+
+---
+
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll7.png)
+
+</div>
+
+
+---
+
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll8.png)
 
 </div>
 
@@ -224,89 +251,13 @@ Use the Flight Recorder to reconstruct exactly what a session did and drill into
 
 ---
 
-<a id="agents_usage"></a>
+<a id="agents_firewall"></a>
 
-### 4. 🔧 Agent Usage – Metrics Trends and Model Usage
+### 5. 🔧 Agents – Firewall: Tool-Call Firewall & Enforcement Wiring
 
 
 **Description:**
-Use Usage to track how much each model and agent has consumed over time without any LLM in the loop: pick a range, read the Model Usage table to see token/call volume and estimated cost per model (measured versus estimated), check the Daily Budgets section to see each agent's spend and token use against its operator cap (with an 'over budget' flag when a cap is exceeded), and scan the Trends charts for tokens, cost, LLM and MCP calls, network bytes, and file events with their top contributors. Refresh to pull the latest projection. The wiki renders this view as a multi-part scroll gallery. Security and usage state is owned by EDAMAME, never by the agent.
-
-
----
-
-<div align="center">
-
-![Agent Usage – Metrics Trends and Model Usage](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_usage.png)
-
-*Screenshot of Agent Usage – Metrics Trends and Model Usage*
-
-</div>
-
----
-
-
----
-
-<div align="center">
-
-**Agent Usage – Metrics Trends and Model Usage — full page (scroll to see every section)**
-
-*Part 2 of 2*
-
-![Agent Usage – Metrics Trends and Model Usage - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_usage_scroll1.png)
-
-</div>
-
----
-
-
----
-
-<a id="agents_behavior"></a>
-
-### 5. 🔧 Agent Behavior – Drift, Data Flows and Memory Stores
-
-
-**Description:**
-Use Behavior to watch how each agent's conduct evolves over time without any LLM in the loop: read the per-agent drift timelines to catch gradual departures from established behavior, scan the sensitive data flow summaries to see which sensitive material moved through which agent toward which destination, and review the memory/RAG store inventory to know what persistent state each agent keeps on disk. For the canonical intent-vs-telemetry divergence verdicts, follow the Open Divergence link to AI > Divergence. The wiki renders this view as a multi-part scroll gallery. Security state is owned by EDAMAME, never by the agent.
-
-
----
-
-<div align="center">
-
-![Agent Behavior – Drift, Data Flows and Memory Stores](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_behavior.png)
-
-*Screenshot of Agent Behavior – Drift, Data Flows and Memory Stores*
-
-</div>
-
----
-
-
----
-
-<a id="agents_augmentation"></a>
-
-### 6. 🔧 Augmentation – Path of Enlightenment & Self-Augmentation Score
-
-
-**Description:**
-Use Augmentation in its Easy 'Path of Enlightenment' view to see, per workspace, how far you are toward fully augmenting yourself: a glowing path driven by the composite score, emotionally labeled from Awakening to Enlightened, capped by attributed gates, and guided by a Best next step card with one CTA. The compact score area explains why the score looks the way it does by showing the weakest two axes and strongest axis among Coverage, Utilization, Diversity, Leverage, Efficiency, and Trend, plus a 'biggest drag' line naming the axis holding the score back the most. A lookback-window selector (24h / 7d / 30d) with a freshness label lets you widen the window and see when data was last refreshed, and stale nodes stay visible with a clock marker rather than blanking. Gates name the affected agent and reason or count -- security findings, blast-radius reasons, paused observer, budget breach type, and current divergence verdict -- and open the surface that resolves them; attributable security and blast gates hard-cap progression while a host-wide divergence signal only softly holds it, and the blind-spot gate can resume its paused observer inline. Next steps raise the score by fixing broken references, saving invoked-but-uncaptured reusable artifacts, consolidating duplicate skills, trimming unused always-on rules, reducing context-tax hotspots, describing hard-to-find skills, reviewing unused skills, improving low-quality skills, and eliminating workspace sprawl where similar skills are repeated across workspaces without a canonical shared artifact. Switch to Advanced for the full scoped score, usage tree, skill explorer, task economics, and context-tax breakdown. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
-
-
----
-
-<div align="center">
-
-![Augmentation – Path of Enlightenment & Self-Augmentation Score](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation.png)
-
-*Screenshot of Augmentation – Path of Enlightenment & Self-Augmentation Score*
-
-</div>
-
----
+Use the Firewall subtab to configure the tool-call firewall, approve or deny pending tool calls, audit the hash-chained receipts, and check which agents are wired for enforcement. Start in recommend mode to see what would have been flagged, graduate to confirm to hold risky calls for approval, and use block for hard enforcement on wired agents.
 
 ## 📋 Contents
 
