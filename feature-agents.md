@@ -115,13 +115,17 @@ Use Augmentation to analyze how effectively you augment yourself with the instal
 
 **Augmentation – Self-Augmentation Score — full page (scroll to see every section)**
 
-*Part 2 of 3*
+*Part 2 of 4*
 
 ![Augmentation – Self-Augmentation Score - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
 
-*Part 3 of 3*
+*Part 3 of 4*
 
 ![Augmentation – Self-Augmentation Score - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
+
+*Part 4 of 4*
+
+![Augmentation – Self-Augmentation Score - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
 
 </div>
 
