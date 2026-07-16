@@ -76,13 +76,9 @@ Use Enlightenment to see, per workspace, how far you are toward fully augmenting
 
 **Enlightenment – Path of Enlightenment & Coach — full page (scroll to see every section)**
 
-*Part 2 of 3*
+*Part 2 of 2*
 
 ![Enlightenment – Path of Enlightenment & Coach - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_enlightenment_scroll1.png)
-
-*Part 3 of 3*
-
-![Enlightenment – Path of Enlightenment & Coach - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_enlightenment_scroll2.png)
 
 </div>
 
@@ -119,21 +115,13 @@ Use Augmentation to analyze how effectively you augment yourself with the instal
 
 **Augmentation – Self-Augmentation Score — full page (scroll to see every section)**
 
-*Part 2 of 5*
+*Part 2 of 3*
 
 ![Augmentation – Self-Augmentation Score - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll1.png)
 
-*Part 3 of 5*
+*Part 3 of 3*
 
 ![Augmentation – Self-Augmentation Score - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll2.png)
-
-*Part 4 of 5*
-
-![Augmentation – Self-Augmentation Score - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll3.png)
-
-*Part 5 of 5*
-
-![Augmentation – Self-Augmentation Score - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_augmentation_scroll4.png)
 
 </div>
 
