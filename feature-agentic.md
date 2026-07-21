@@ -430,15 +430,6 @@ Install the plugin for each AI coding tool you use so its transcripts feed two-p
 
 ---
 
-<div align="center">
-
-![Settings – Provider, Delivery, and MCP Configuration - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll5.png)
-
-</div>
-
-
----
-
 ## 📋 Contents
 
 
