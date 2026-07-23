@@ -38,11 +38,11 @@ AI
 			* [Telegram Delivery – Interactive Predefined Replies](#telegram-delivery--interactive-predefined-replies)
 			* [Capture Detail – Agent Context Privacy Tiers](#capture-detail--agent-context-privacy-tiers)
 			* [Dismissal Rules – Recurrence-Aware Suppressions](#dismissal-rules--recurrence-aware-suppressions)
+			* [Transcript Observer – Per-Agent Controls](#transcript-observer--per-agent-controls)
 			* [Server Controls – Start/Stop MCP](#server-controls--startstop-mcp)
 			* [MCP Authentication – Pairing and PSK](#mcp-authentication--pairing-and-psk)
-			* [Available Tools – 19 Security APIs](#available-tools--19-security-apis)
-			* [Integration Guide – Cursor, OpenClaw, Claude Desktop](#integration-guide--cursor-openclaw-claude-desktop)
-			* [Agent Plugins – Install and Per-Agent Observer Control](#agent-plugins--install-and-per-agent-observer-control)
+			* [Available Tools – MCP Security APIs](#available-tools--mcp-security-apis)
+			* [Integration Guide – MCP Pairing and Optional Packages](#integration-guide--mcp-pairing-and-optional-packages)
 	* [📋 Contents](#-contents)
 
 ---
@@ -53,7 +53,7 @@ AI
 
 
 > **Overview**
-> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Divergence to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence; the per-agent plugins are cooperative add-ons that extend coverage off-host (remote, SSH, container, CI, VM) and streamline onboarding, but never adjudicate verdicts.
+> Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Divergence to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence. Workstation prevention is via third-party sandboxes (nono, Anthropic srt) detected as governance harnesses.
 
 ## ⚙️ Sub-Features
 
@@ -252,7 +252,7 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 
 **Description:**
-Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect per-agent behavioral drift, past injections, and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; the agent plugins are cooperative contributors that add off-host coverage and onboarding, and never adjudicate verdicts.
+Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect per-agent behavioral drift, past injections, and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; optional agent packages remain cooperative contributors for off-host coverage and in-agent action channels, and never adjudicate verdicts.
 
 
 ---
@@ -332,7 +332,7 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 
 **Description:**
-Use Settings as the single admin surface for portal sign-in, custom LLM providers, per-loop token visibility, engine cadence tuning, outbound team delivery, Portal export, capture-detail privacy, recurrence-aware dismissals, MCP access, and per-agent observer and plugin management. Keep MCP disabled unless external tools need it, and choose the lowest Capture detail tier that still gives you the analysis you need.
+Use Settings as the single admin surface for portal sign-in, custom LLM providers, per-loop token visibility, engine cadence tuning, outbound team delivery, Portal export, capture-detail privacy, recurrence-aware dismissals, MCP access, and per-agent transcript observer controls. Keep MCP disabled unless external tools need it, and choose the lowest Capture detail tier that still gives you the analysis you need.
 
 
 ---
@@ -389,6 +389,10 @@ Pick the lowest tier that still supports your investigations. Use Metadata for m
 
 Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
 
+#### Transcript Observer – Per-Agent Controls
+
+Keep observers enabled for every discovered agent. A discovered-but-paused agent raises its unsecured internal threat until you resume it.
+
 
 ---
 
@@ -406,14 +410,14 @@ Start MCP only when external tools need access. Stop it when idle to reduce expo
 
 Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
 
-#### Available Tools – 19 Security APIs
+#### Available Tools – MCP Security APIs
 
-Review available tools to define a safe access scope. Enable only actions approved by your governance model.
+Review available tools to define a safe access scope. Prefer read-only observation tools; keep mutating advisor workflows under explicit governance.
 
 
 ---
 
-#### Integration Guide – Cursor, OpenClaw, Claude Desktop
+#### Integration Guide – MCP Pairing and Optional Packages
 
 <div align="center">
 
@@ -421,11 +425,7 @@ Review available tools to define a safe access scope. Enable only actions approv
 
 </div>
 
-Install EDAMAME for Cursor from the Cursor Marketplace for two-plane divergence detection. Use EDAMAME for OpenClaw for agent runtime monitoring. Connect Claude Desktop or MCP Inspector for ad-hoc testing.
-
-#### Agent Plugins – Install and Per-Agent Observer Control
-
-Install the plugin for each AI coding tool you use so its transcripts feed two-plane divergence detection. Keep the observer enabled for every discovered agent -- a discovered-but-paused agent raises its 'unsecured' internal threat until you resume it.
+Host-side observation works with no plugin. Use MCP pairing when an external tool needs EDAMAME APIs. Optional marketplace packages remain available for in-agent skills and off-host coverage (especially OpenClaw), but they are not required for monitoring.
 
 
 ---

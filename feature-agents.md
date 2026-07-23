@@ -13,11 +13,10 @@ Agents
 		* [3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)](#3--agents--exposure-easy-view-radial-governance-map)
 		* [4. 🔧 Agents – Exposure (Advanced View, Health Band + Full Structural Page)](#4--agents--exposure-advanced-view-health-band--full-structural-page)
 			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
-			* [Agent Inventory – Discovered Agents and Approve / Acknowledge](#agent-inventory--discovered-agents-and-approve--acknowledge)
+			* [Agent Inventory – Discovered Agents and Acknowledge](#agent-inventory--discovered-agents-and-acknowledge)
 			* [MCP Servers – Discovery, Risk, and Capability Graph](#mcp-servers--discovery-risk-and-capability-graph)
 			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
 			* [Flight Recorder – Security Evidence (LLM-Free)](#flight-recorder--security-evidence-llm-free)
-		* [5. 🔧 Agents – Firewall: Tool-Call Firewall & Enforcement Wiring](#5--agents--firewall-tool-call-firewall--enforcement-wiring)
 	* [📋 Contents](#-contents)
 
 ---
@@ -28,7 +27,7 @@ Agents
 
 
 > **Overview**
-> Use Agents to see which AI agents exist on this machine, which are actively observed, and what each is exposed to. The Enlightenment subtab is the default landing; the Exposure subtab is both the 30-second fleet-health check and the approve/acknowledge surface. In the Easy view, read the host-centered constellation to see which agents reach the host and how far, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in one action; in the Advanced view, start at the fleet health band (work-safety banner, stat cards, ranked agent list, alert feed, repeated failures) and click any agent or alert to open the per-agent detail card with its sessions, failure clusters, skills, and observer controls, then scroll into the structural panels: review host blast radius sorted by danger with confinement remediation for unconfined agents, confirm the inventory shows every on-disk agent as observed and approve or acknowledge per row, inventory MCP endpoints and toggle the capability graph to spot over-provisioned reach, catch critical subprocess usage, and drill into tool errors in the security Flight Recorder. The Firewall subtab is where you gate agent tool calls BEFORE they run: pick the firewall mode (recommend / confirm / block), approve or deny held tool calls in the pending queue, audit the hash-chained receipts, and check which agents are wired for enforcement via hooks or plugins. The Enlightenment subtab answers 'how good am I at augmenting myself?' with a per-workspace 'Path of Enlightenment' -- a glowing progression from Awakening to Enlightened driven by the composite Self-Augmentation Score, capped by attributed gates (security findings, blast radius, divergence, paused observer) guided by a Best next step card, and backed by the Enlightenment Coach for on-demand LLM-processed guidance that folds in the fleet's security posture; the Augmentation subtab is the full Self-Augmentation Score surface with a six-axis quality radar (utilization, diversity, leverage, efficiency, trend, craft) plus a coverage confidence badge, the skill/tool-invocation histograms, the Agent -> Workspace -> Skill usage tree, the used/dormant/dead skill table, and a per-workspace breakdown of the always-on vs on-demand instruction context tax. Enable/disable and run-now observer controls live in AI / Config; behavioral telemetry, divergence verdicts, and drift history live in AI > Divergence and AI > Compliance. Security state is owned by EDAMAME, never by the agent.
+> Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0.
 
 ## 🖼️ Feature Overview
 
@@ -189,7 +188,7 @@ Use Host Blast Radius to see which agents can reach the most of the host and to 
 
 ---
 
-#### Agent Inventory – Discovered Agents and Approve / Acknowledge
+#### Agent Inventory – Discovered Agents and Acknowledge
 
 <div align="center">
 
@@ -197,7 +196,7 @@ Use Host Blast Radius to see which agents can reach the most of the host and to 
 
 </div>
 
-Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Approve or acknowledge per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
+Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Acknowledge first-seen agents per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
 
 
 ---
@@ -258,17 +257,6 @@ Use the Flight Recorder to reconstruct exactly what a security-relevant session 
 
 
 ---
-
-
----
-
-<a id="agents_firewall"></a>
-
-### 5. 🔧 Agents – Firewall: Tool-Call Firewall & Enforcement Wiring
-
-
-**Description:**
-Use the Firewall subtab to configure the tool-call firewall, approve or deny pending tool calls, audit the hash-chained receipts, and check which agents are wired for enforcement. Start in recommend mode to see what would have been flagged, graduate to confirm to hold risky calls for approval, and use block for hard enforcement on wired agents.
 
 ## 📋 Contents
 
