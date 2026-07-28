@@ -20,7 +20,8 @@ AI
 			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
 			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
 		* [4. 🔧 Compliance – Trust Controls Scorecard](#4--compliance--trust-controls-scorecard)
-		* [5. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#5--divergence--divergence-monitor-with-easy--advanced-views)
+		* [5. 🔧 Compliance – MITRE ATLAS Detection Coverage Map](#5--compliance--mitre-atlas-detection-coverage-map)
+		* [6. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#6--divergence--divergence-monitor-with-easy--advanced-views)
 			* [Easy View – Source Quadrants, Forecast Branches, and Live Activity](#easy-view--source-quadrants-forecast-branches-and-live-activity)
 			* [Easy View Rewind – Historical Snapshot Scrubber](#easy-view-rewind--historical-snapshot-scrubber)
 			* [Easy View Selection Card – Source, Process, Forecast, Activity](#easy-view-selection-card--source-process-forecast-activity)
@@ -29,8 +30,8 @@ AI
 			* [Contributing Agents – Per-Source Intent Breakdown](#contributing-agents--per-source-intent-breakdown)
 			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
 			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
-		* [6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#6--divergence--advanced-view-declared-intent-vs-live-telemetry)
-		* [7. 🔧 Settings – Provider, Delivery, and MCP Configuration](#7--settings--provider-delivery-and-mcp-configuration)
+		* [7. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#7--divergence--advanced-view-declared-intent-vs-live-telemetry)
+		* [8. 🔧 Settings – Provider, Delivery, and MCP Configuration](#8--settings--provider-delivery-and-mcp-configuration)
 			* [Cloud LLM – EDAMAME Portal AI Service](#cloud-llm--edamame-portal-ai-service)
 			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
 			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
@@ -246,9 +247,20 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 ---
 
+<a id="ai_compliance_atlas"></a>
+
+### 5. 🔧 Compliance – MITRE ATLAS Detection Coverage Map
+
+
+**Description:**
+Use MITRE ATLAS to answer a detection-engineering question rather than a compliance one: for a given adversarial-ML technique, would this host see it, and on what evidence. Read the scope note first -- the map covers the runtime-observable subset, so state that denominator rather than the full published matrix when reporting coverage. The per-row coverage rationale is the substance: it names the telemetry behind each claim, so you can tell a shipped detector from an inferred signal. Start with tactics showing findings, expand rows to read the rationale and the contributing findings, and follow the technique link when you need the authoritative ATLAS definition. Unlike Trust Controls, this view does not re-project the OWASP pipeline -- findings carry their own ATLAS technique tags, so a row is independent evidence and the OWASP chip is a cross-reference only.
+
+
+---
+
 <a id="ai_alignment"></a>
 
-### 5. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
+### 6. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
 
 
 **Description:**
@@ -304,7 +316,7 @@ Expand this section to see when behavior drifted, when it cleared, and which evi
 
 <a id="ai_alignment_advanced"></a>
 
-### 6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
+### 7. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)
 
 
 **Description:**
@@ -328,7 +340,7 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 <a id="ai_mcp_server"></a>
 
-### 7. 🔧 Settings – Provider, Delivery, and MCP Configuration
+### 8. 🔧 Settings – Provider, Delivery, and MCP Configuration
 
 
 **Description:**
