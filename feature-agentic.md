@@ -258,6 +258,46 @@ Use MITRE ATLAS to answer a detection-engineering question rather than a complia
 
 ---
 
+<div align="center">
+
+![Compliance – MITRE ATLAS Detection Coverage Map](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas.png)
+
+*Screenshot of Compliance – MITRE ATLAS Detection Coverage Map*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Compliance – MITRE ATLAS Detection Coverage Map — full page (scroll to see every section)**
+
+*Part 2 of 5*
+
+![Compliance – MITRE ATLAS Detection Coverage Map - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll1.png)
+
+*Part 3 of 5*
+
+![Compliance – MITRE ATLAS Detection Coverage Map - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll2.png)
+
+*Part 4 of 5*
+
+![Compliance – MITRE ATLAS Detection Coverage Map - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll3.png)
+
+*Part 5 of 5*
+
+![Compliance – MITRE ATLAS Detection Coverage Map - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll4.png)
+
+</div>
+
+---
+
+
+---
+
 <a id="ai_alignment"></a>
 
 ### 6. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views
