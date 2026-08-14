@@ -13,7 +13,7 @@ Agents
 		* [3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)](#3--agents--exposure-easy-view-radial-governance-map)
 		* [4. 🔧 Agents – Exposure (Advanced View, Health Band + Full Structural Page)](#4--agents--exposure-advanced-view-health-band--full-structural-page)
 			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
-			* [Agent Inventory – Discovered Agents and Acknowledge](#agent-inventory--discovered-agents-and-acknowledge)
+			* [Agent Inventory – Installed vs Observed](#agent-inventory--installed-vs-observed)
 			* [MCP Servers – Discovery, Risk, and Capability Graph](#mcp-servers--discovery-risk-and-capability-graph)
 			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
 			* [Flight Recorder – Security Evidence (LLM-Free)](#flight-recorder--security-evidence-llm-free)
@@ -188,7 +188,7 @@ Use Host Blast Radius to see which agents can reach the most of the host and to 
 
 ---
 
-#### Agent Inventory – Discovered Agents and Acknowledge
+#### Agent Inventory – Installed vs Observed
 
 <div align="center">
 
@@ -196,7 +196,7 @@ Use Host Blast Radius to see which agents can reach the most of the host and to 
 
 </div>
 
-Use the inventory to confirm coverage at a glance: any agent present on disk should be observed. Acknowledge first-seen agents per row; resume a paused observer from AI / Config to clear its 'unsecured' state.
+Use the inventory to confirm coverage at a glance. Installed means the agent product is on this host; observed means EDAMAME is reading its transcripts (or receiving a plugin push). An installed agent that has never run stays 'Installed, not yet observed' until it writes transcripts. Resume a paused observer from AI / Config to clear an 'unsecured' state.
 
 
 ---

@@ -443,7 +443,7 @@ Use dismissal rules to silence a recurring, already-reviewed finding without hid
 
 #### Transcript Observer – Per-Agent Controls
 
-Keep observers enabled for every discovered agent. A discovered-but-paused agent raises its unsecured internal threat until you resume it.
+Keep observers enabled for every installed or observed agent. A paused observer on an agent that already has transcripts raises its unsecured internal threat until you resume it. An installed agent with no transcripts yet is not unsecured -- it is simply not yet observed.
 
 
 ---
