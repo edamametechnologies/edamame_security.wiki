@@ -163,22 +163,7 @@ Scan the grid for at-risk categories first; the grade is computed deterministica
 
 ---
 
-<div align="center">
-
-![Compliance – OWASP Gen AI Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_owasp_scroll1.png)
-
-</div>
-
-
----
-
 #### Category Detail – Contributing Findings and OWASP Reference
-
-<div align="center">
-
-![Compliance – OWASP Gen AI Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_owasp_scroll2.png)
-
-</div>
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -212,41 +197,6 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 ---
 
-<div align="center">
-
-**Compliance – Trust Controls Scorecard — full page (scroll to see every section)**
-
-*Part 2 of 7*
-
-![Compliance – Trust Controls Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll1.png)
-
-*Part 3 of 7*
-
-![Compliance – Trust Controls Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll2.png)
-
-*Part 4 of 7*
-
-![Compliance – Trust Controls Scorecard - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll3.png)
-
-*Part 5 of 7*
-
-![Compliance – Trust Controls Scorecard - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll4.png)
-
-*Part 6 of 7*
-
-![Compliance – Trust Controls Scorecard - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll5.png)
-
-*Part 7 of 7*
-
-![Compliance – Trust Controls Scorecard - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_trust_controls_scroll6.png)
-
-</div>
-
----
-
-
----
-
 <a id="ai_compliance_atlas"></a>
 
 ### 5. 🔧 Compliance – MITRE ATLAS Detection Coverage Map
@@ -263,33 +213,6 @@ Use MITRE ATLAS to answer a detection-engineering question rather than a complia
 ![Compliance – MITRE ATLAS Detection Coverage Map](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas.png)
 
 *Screenshot of Compliance – MITRE ATLAS Detection Coverage Map*
-
-</div>
-
----
-
-
----
-
-<div align="center">
-
-**Compliance – MITRE ATLAS Detection Coverage Map — full page (scroll to see every section)**
-
-*Part 2 of 5*
-
-![Compliance – MITRE ATLAS Detection Coverage Map - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll1.png)
-
-*Part 3 of 5*
-
-![Compliance – MITRE ATLAS Detection Coverage Map - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll2.png)
-
-*Part 4 of 5*
-
-![Compliance – MITRE ATLAS Detection Coverage Map - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll3.png)
-
-*Part 5 of 5*
-
-![Compliance – MITRE ATLAS Detection Coverage Map - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_compliance_atlas_scroll4.png)
 
 </div>
 
