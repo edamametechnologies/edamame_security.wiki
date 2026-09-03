@@ -15,6 +15,7 @@ Threats
 			* [Rollback – Undo Remediation](#rollback--undo-remediation)
 		* [3. 🔧 Compliance – Framework Alignment](#3--compliance--framework-alignment)
 			* [Compliance Tags – Framework Filters](#compliance-tags--framework-filters)
+			* [AI Governance Tags – OWASP GenAI, MITRE ATLAS, Trust Controls, ISO/IEC 42001](#ai-governance-tags--owasp-genai-mitre-atlas-trust-controls-isoiec-42001)
 		* [4. 🔧 Remediations – Action History Timeline](#4--remediations--action-history-timeline)
 		* [5. 🔧 Elevation - Privilege Requirements](#5--elevation---privilege-requirements)
 			* [Elevation Requirements – Privilege Levels](#elevation-requirements--privilege-levels)
@@ -107,7 +108,7 @@ Use rollback only when a fix causes unacceptable business impact, then apply an 
 
 
 **Description:**
-Use this table to align remediation work with audit priorities. Filter by framework and clear failed controls for your target standards.
+Use this table to align remediation work with audit priorities. Filter by framework -- classic or AI (OWASP GenAI, MITRE ATLAS, Agentic Trust Controls, ISO/IEC 42001) -- and clear failed controls for your target standards.
 
 
 ---
@@ -127,6 +128,10 @@ Use this table to align remediation work with audit priorities. Filter by framew
 #### Compliance Tags – Framework Filters
 
 Filter by framework tags to focus on audit-relevant controls first.
+
+#### AI Governance Tags – OWASP GenAI, MITRE ATLAS, Trust Controls, ISO/IEC 42001
+
+Use the AI framework filters to answer an auditor's question in the framework's own vocabulary: pick OWASP GenAI or MITRE ATLAS to see which AI checks map to it and whether they pass. The deterministic AI Compliance scorecards in the AI tab remain the place to read a grade per category; this table is the per-check, per-framework view.
 
 
 ---
