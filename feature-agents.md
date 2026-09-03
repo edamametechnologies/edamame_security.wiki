@@ -249,6 +249,15 @@ Use the Flight Recorder to reconstruct exactly what a security-relevant session 
 
 ---
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents_advanced_scroll7.png)
+
+</div>
+
+
+---
+
 ## 📋 Contents
 
 
