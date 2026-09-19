@@ -67,21 +67,6 @@ AI
 **Description:**
 Start here for the quickest AI onboarding flow. Choose Watchdog or Assistant mode, set the loop cadence directly on the radar, sign in if needed, then visually prioritize actions from inner rings (critical) to outer rings (low). Filter by type/status and open highest-priority points first.
 
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![Security – Easy Onboarding and Visual Action Priority Map - List](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_radar.png) | ![Security – Easy Onboarding and Visual Action Priority Map - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_radar_selected.png) |
-
-*Screenshot of Security – Easy Onboarding and Visual Action Priority Map - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
 #### Priority Rings – Spatial Risk Mapping
 
 Resolve inner-ring items first to reduce critical risk fastest. Then work outward by decreasing priority.
@@ -478,6 +463,15 @@ Review available tools to define a safe access scope. Prefer read-only observati
 </div>
 
 Host-side observation works with no plugin. Use MCP pairing when an external tool needs EDAMAME APIs. Optional marketplace packages remain available for in-agent skills and off-host coverage (especially OpenClaw), but they are not required for monitoring.
+
+
+---
+
+<div align="center">
+
+![Settings – Provider, Delivery, and MCP Configuration - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/00_ai_mcp_server_scroll5.png)
+
+</div>
 
 
 ---
