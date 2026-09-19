@@ -10,7 +10,7 @@ EDAMAME Security - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Security-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-9-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-8-green?style=for-the-badge)
 
 </div>
 
@@ -23,47 +23,38 @@ EDAMAME Security - Feature Documentation
 
 ## 🚀 Quick Navigation
 
-1. [Agents](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
-2. [AI](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
-3. [Security Advisor](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
-4. [Threats](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
-5. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
-6. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
-7. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
-8. [System](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
-9. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
+1. [Security](https://github.com/edamametechnologies/edamame_security/wiki/feature-security)
+2. [Agents](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
+3. [Threats](https://github.com/edamametechnologies/edamame_security/wiki/feature-threats)
+4. [Identity](https://github.com/edamametechnologies/edamame_security/wiki/feature-identity)
+5. [Network](https://github.com/edamametechnologies/edamame_security/wiki/feature-network)
+6. [System](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
+7. [Trust](https://github.com/edamametechnologies/edamame_security/wiki/feature-trust)
+8. [Config](https://github.com/edamametechnologies/edamame_security/wiki/feature-config)
 
 ---
 
 ## 📋 Feature Details
 
+### Security
+
+**Description:** Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button; the same section, without the AI affordances, is the home on phones.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-security)
+
+---
+
 ### Agents
 
 <div align="center">
 
-![Agents](https://github.com/edamametechnologies/edamame_security/wiki/images/00_agents.png)
+![Agents](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents.png)
 
 </div>
 
-**Description:** Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0.
+**Description:** Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Compliance (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
-
----
-
-### AI
-
-**Description:** Use this tab to automate security triage and remediation with AI. Start in Security to choose Watchdog or Assistant mode and visualize priorities alongside vulnerability findings, continue in History for unified action and per-finding vulnerability review with read-status tracking, open OWASP to read the GenAI Top 10 scorecard mapping live agent risks onto each OWASP category as covered, at-risk, or not-applicable, open Divergence to see the Divergence monitor in either Easy view (source-centric quadrant map with timeline rewind) or Advanced view (behavioral-model hero card, verdict panel, and history sections) via the Easy / Advanced pill toggle with flip animation, and manage portal sign-in, engine cadence, delivery channels, custom LLMs, and MCP access from Settings. The security guarantee comes from EDAMAME's host-side transcript observer, which monitors any agent the moment it is discovered on disk, with no plugin installed, and that a compromised agent cannot pause or silence. Workstation prevention is via third-party sandboxes (nono, Anthropic srt) detected as governance harnesses.
-
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agentic)
-
----
-
-### Security Advisor
-
-**Description:** Use Advisor as your daily starting point. Review score and recommendations, prioritize high-impact items, then open the relevant tab to resolve each risk.
-
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-advisor)
 
 ---
 
@@ -71,7 +62,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Threats to remediate hardening gaps on your workstation. Fix critical findings first, confirm compliance impact, use history for rollback and audit traceability, and consult Elevation to see which privileges each check and fix requires.
 
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-posture)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-threats)
 
 ---
 
@@ -87,15 +78,7 @@ EDAMAME Security - Feature Documentation
 
 **Description:** Use Network to discover devices and detect risky exposure on local environments. Scan regularly, investigate high-critical hosts and unusual ports, and validate findings before dismissal.
 
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-lan)
-
----
-
-### Trust
-
-**Description:** Use Trust to connect your device to organizational zero-trust controls. Join with your domain identity, track policy status, and share signed compliance evidence when requested.
-
-**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-secured)
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-network)
 
 ---
 
@@ -104,6 +87,14 @@ EDAMAME Security - Feature Documentation
 **Description:** Use System for real-time network visibility, file-event review, and anomaly investigation on desktop. Start capture during analysis windows, inspect suspicious sessions deeply, and review sensitive file changes before dismissing activity as benign.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-system)
+
+---
+
+### Trust
+
+**Description:** Use Trust to connect your device to organizational zero-trust controls. Join with your domain identity, track policy status, and share signed compliance evidence when requested.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-trust)
 
 ---
 
@@ -122,7 +113,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-09-19 17:58 UTC
+- **Last Updated:** 2026-09-19 21:50 UTC
 
 ---
 
