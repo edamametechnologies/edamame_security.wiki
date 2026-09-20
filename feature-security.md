@@ -10,18 +10,18 @@ Security
 		* [1. 🔧 Overview – The Radar: Open Items and Findings by Priority](#1--overview--the-radar-open-items-and-findings-by-priority)
 			* [Priority Rings – Spatial Risk Mapping](#priority-rings--spatial-risk-mapping)
 			* [Filters – Status and Type Selection](#filters--status-and-type-selection)
-		* [2. 🔧 Score – Multi-Dimensional Security Assessment](#2--score--multi-dimensional-security-assessment)
+		* [2. 🔧 History – Assistant Actions and Attack-Pattern Findings](#2--history--assistant-actions-and-attack-pattern-findings)
+			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
+			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
+			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
+			* [Finding Detail – Shared AgenticActionDetailsCard](#finding-detail--shared-agenticactiondetailscard)
+		* [3. 🔧 Score – Multi-Dimensional Security Assessment](#3--score--multi-dimensional-security-assessment)
 			* [Overall Score – 0 to 5 Stars](#overall-score--0-to-5-stars)
 			* [Network Security Score](#network-security-score)
 			* [System Integrity Score](#system-integrity-score)
 			* [System Services Score](#system-services-score)
 			* [Applications Security Score](#applications-security-score)
 			* [Credentials Security Score](#credentials-security-score)
-		* [3. 🔧 History – Assistant Actions and Attack-Pattern Findings](#3--history--assistant-actions-and-attack-pattern-findings)
-			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
-			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
-			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
-			* [Finding Detail – Shared AgenticActionDetailsCard](#finding-detail--shared-agenticactiondetailscard)
 	* [📋 Contents](#-contents)
 
 ---
@@ -71,9 +71,51 @@ Use filters to isolate one workload type at a time. This keeps triage focused an
 
 ---
 
+<a id="security_history"></a>
+
+### 2. 🔧 History – Assistant Actions and Attack-Pattern Findings
+
+
+**Description:**
+Use History as the single review surface for the Assistant’s actions and the attack-pattern findings of both detectors. Triage actions by status, type and read state; review findings by severity and dismissed state; manage the dismissal rules of every domain (findings, sessions) from the same page.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![History – Assistant Actions and Attack-Pattern Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![History – Assistant Actions and Attack-Pattern Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
+
+*Screenshot of History – Assistant Actions and Attack-Pattern Findings - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
+#### AI Actions – Complete Audit Trail
+
+Use this section as your audit trail of AI decisions. Filter by status, type, or read state and apply confirm, undo, or mark-as-read actions safely.
+
+#### Token Usage – Monitor AI Consumption
+
+Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
+
+#### Vulnerability Findings – Unified List Rows
+
+Scan findings in the same list rhythm as actions. Use type and dismissed filters to separate active triage from cleared noise.
+
+#### Finding Detail – Shared AgenticActionDetailsCard
+
+Use one detail pattern for every history entry so operators never switch mental models between actions and findings.
+
+
+---
+
 <a id="security_score"></a>
 
-### 2. 🔧 Score – Multi-Dimensional Security Assessment
+### 3. 🔧 Score – Multi-Dimensional Security Assessment
 
 
 **Description:**
@@ -115,48 +157,6 @@ Improve this score through patch discipline and removal of risky software.
 #### Credentials Security Score
 
 Improve credential resilience with unique passwords, MFA, and breach follow-up.
-
-
----
-
-<a id="security_history"></a>
-
-### 3. 🔧 History – Assistant Actions and Attack-Pattern Findings
-
-
-**Description:**
-Use History as the single review surface for the Assistant’s actions and the attack-pattern findings of both detectors. Triage actions by status, type and read state; review findings by severity and dismissed state; manage the dismissal rules of every domain (findings, sessions) from the same page.
-
-
----
-
-<div align="center">
-
-| List View | Detail View |
-|:---:|:---:|
-| ![History – Assistant Actions and Attack-Pattern Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![History – Assistant Actions and Attack-Pattern Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
-
-*Screenshot of History – Assistant Actions and Attack-Pattern Findings - Multi-pane layout showing list and detail views*
-
-</div>
-
----
-
-#### AI Actions – Complete Audit Trail
-
-Use this section as your audit trail of AI decisions. Filter by status, type, or read state and apply confirm, undo, or mark-as-read actions safely.
-
-#### Token Usage – Monitor AI Consumption
-
-Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
-
-#### Vulnerability Findings – Unified List Rows
-
-Scan findings in the same list rhythm as actions. Use type and dismissed filters to separate active triage from cleared noise.
-
-#### Finding Detail – Shared AgenticActionDetailsCard
-
-Use one detail pattern for every history entry so operators never switch mental models between actions and findings.
 
 ## 📋 Contents
 
