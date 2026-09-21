@@ -163,6 +163,19 @@ Review available tools to define a safe access scope. Prefer read-only observati
 **Description:**
 Keep every installed agent observed and pick the lowest capture tier that still supports your investigations.
 
+
+---
+
+<div align="center">
+
+![Agents – Transcript Observer and Capture Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_agents.png)
+
+*Screenshot of Agents – Transcript Observer and Capture Detail*
+
+</div>
+
+---
+
 #### Transcript Observer – Per-Agent Controls
 
 Keep observers enabled for every installed or observed agent. A paused observer on an agent that already has transcripts raises its unsecured internal threat until you resume it. An installed agent with no transcripts yet is not unsecured -- it is simply not yet observed.
