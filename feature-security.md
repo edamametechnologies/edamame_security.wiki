@@ -43,7 +43,7 @@ Security
 
 
 **Description:**
-Start here. Every open item (threats, policies, breaches, devices, sessions) and the findings of both detectors sit on the radar from the inner ring (critical) to the outer ring (low), coloured by the Assistant’s state when it reviewed them. Filter by status and type, tap a spot to open its card, and read the anchored Detection and AI chips to see what runs; the Manage AI button (desktop) opens the overlay that connects the EDAMAME Portal or your own model and sets the Assistant level. Detection is on by default; the Assistant is the only loop that needs a model.
+Start here. Every open item (threats, policies, breaches, devices, sessions) and the findings of both detectors sit on the radar from the inner ring (critical) to the outer ring (low), in the sector of the section they belong to, coloured by the Assistant’s state when it reviewed them. Work the Next up queue top to bottom, or filter by status and type and tap a spot to open its card; read the Detection and AI chips to see what runs and connect the EDAMAME Portal from the panel in the corner. Detection is on by default; the Assistant is the only loop that needs a model, and its Auto button sits under the Detection chip.
 
 
 ---
