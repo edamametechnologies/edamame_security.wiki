@@ -10,24 +10,25 @@ Config
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 			* [Agent State – Helper & Permissions](#agent-state--helper--permissions)
 		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
-		* [3. 🔧 Notifications – Settings & History](#3--notifications--settings--history)
-			* [Category Toggles – Per-Type Control](#category-toggles--per-type-control)
-			* [Notification History – Persistent Log](#notification-history--persistent-log)
-		* [4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)](#4--statistics--network-files--agentic-telemetry-desktop)
-		* [5. 🔧 Debug – Real-Time Logs](#5--debug--real-time-logs)
-		* [6. 🔧 AI – Connection, Assistant, Adjudication, Delivery and MCP](#6--ai--connection-assistant-adjudication-delivery-and-mcp)
-			* [Cloud LLM – EDAMAME Portal AI Service](#cloud-llm--edamame-portal-ai-service)
-			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
-			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
+		* [3. 🔧 Notifications – Device Toggles, Team Delivery & History](#3--notifications--device-toggles-team-delivery--history)
+			* [Notifications on This Device – One Toggle per Section](#notifications-on-this-device--one-toggle-per-section)
 			* [Slack Delivery – Team Notifications](#slack-delivery--team-notifications)
 			* [Telegram Delivery – Interactive Predefined Replies](#telegram-delivery--interactive-predefined-replies)
+			* [Notification History – Persistent Log](#notification-history--persistent-log)
+		* [4. 🔧 AI – Portal Connection, Assistant, Own Model, Adjudication and MCP](#4--ai--portal-connection-assistant-own-model-adjudication-and-mcp)
+			* [EDAMAME Portal – Sign-in and Token Gauge](#edamame-portal--sign-in-and-token-gauge)
+			* [Assistant – Off, Review or Auto](#assistant--off-review-or-auto)
+			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
+			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
 			* [Server Controls – Start/Stop MCP](#server-controls--startstop-mcp)
 			* [MCP Authentication – Pairing and PSK](#mcp-authentication--pairing-and-psk)
 			* [Integration Guide – MCP Pairing and Optional Packages](#integration-guide--mcp-pairing-and-optional-packages)
 			* [Available Tools – MCP Security APIs](#available-tools--mcp-security-apis)
-			* [Capture Detail – Agent Context Privacy Tiers](#capture-detail--agent-context-privacy-tiers)
-			* [Dismissal Rules – Recurrence-Aware Suppressions](#dismissal-rules--recurrence-aware-suppressions)
+		* [5. 🔧 Agents – Transcript Observer and Capture Detail](#5--agents--transcript-observer-and-capture-detail)
 			* [Transcript Observer – Per-Agent Controls](#transcript-observer--per-agent-controls)
+			* [Capture Detail – Agent Context Privacy Tiers](#capture-detail--agent-context-privacy-tiers)
+		* [6. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)](#6--statistics--network-files--agentic-telemetry-desktop)
+		* [7. 🔧 Debug – Real-Time Logs](#7--debug--real-time-logs)
 	* [📋 Contents](#-contents)
 
 ---
@@ -71,15 +72,23 @@ Use Privacy to opt out of anonymous analytics or crash reports and to read an ho
 
 <a id="config_notifications"></a>
 
-### 3. 🔧 Notifications – Settings & History
+### 3. 🔧 Notifications – Device Toggles, Team Delivery & History
 
 
 **Description:**
-Use this section to tune local alert signal-to-noise for your workflow. Keep high-value in-app categories enabled and review history regularly.
+Use the device toggles to tune signal-to-noise per section, set up Slack or Telegram when a team should see the findings, and use the history to reopen what a notification pointed at.
 
-#### Category Toggles – Per-Type Control
+#### Notifications on This Device – One Toggle per Section
 
-Enable actionable categories and reduce noise-heavy channels to keep alerts useful.
+Keep the sections you act on enabled and mute the ones that only add noise on this device.
+
+#### Slack Delivery – Team Notifications
+
+Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
+
+#### Telegram Delivery – Interactive Predefined Replies
+
+Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
 
 #### Notification History – Persistent Log
 
@@ -88,9 +97,86 @@ Use history to reconstruct incidents and reopen related content quickly.
 
 ---
 
+<a id="config_ai"></a>
+
+### 4. 🔧 AI – Portal Connection, Assistant, Own Model, Adjudication and MCP
+
+
+**Description:**
+Use Config > AI to sign in to the EDAMAME Portal or connect your own model, choose how much the Assistant does on its own, pin how each engine's findings are adjudicated (automatic by default), tune the cadences, and enable MCP only when external tools need it.
+
+
+---
+
+#### EDAMAME Portal – Sign-in and Token Gauge
+
+<div align="center">
+
+![AI – Portal Connection, Assistant, Own Model, Adjudication and MCP](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_ai.png)
+
+</div>
+
+The Portal is the managed path: one sign-in, adjudication and the Assistant run on the EDAMAME LLM service. Watch the gauge; at the limit the Assistant pauses until the next period.
+
+#### Assistant – Off, Review or Auto
+
+Start with Review to see what the Assistant would do, then move to Auto once its choices match yours.
+
+#### Use Your Own LLM – BYOLLM
+
+Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
+
+#### Refresh Frequency – Engine Cadence Control
+
+Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
+
+
+---
+
+#### Server Controls – Start/Stop MCP
+
+Start MCP only when external tools need access. Stop it when idle to reduce exposure.
+
+#### MCP Authentication – Pairing and PSK
+
+Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
+
+#### Integration Guide – MCP Pairing and Optional Packages
+
+Host-side observation works with no plugin. Use MCP pairing when an external tool needs EDAMAME APIs. Optional marketplace packages remain available for in-agent skills and off-host coverage (especially OpenClaw), but they are not required for monitoring.
+
+#### Available Tools – MCP Security APIs
+
+Review available tools to define a safe access scope. Prefer read-only observation tools; keep mutating advisor workflows under explicit governance.
+
+
+---
+
+
+---
+
+<a id="config_agents"></a>
+
+### 5. 🔧 Agents – Transcript Observer and Capture Detail
+
+
+**Description:**
+Keep every installed agent observed and pick the lowest capture tier that still supports your investigations.
+
+#### Transcript Observer – Per-Agent Controls
+
+Keep observers enabled for every installed or observed agent. A paused observer on an agent that already has transcripts raises its unsecured internal threat until you resume it. An installed agent with no transcripts yet is not unsecured -- it is simply not yet observed.
+
+#### Capture Detail – Agent Context Privacy Tiers
+
+Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
+
+
+---
+
 <a id="config_statistics"></a>
 
-### 4. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)
+### 6. 🔧 Statistics – Network, Files & Agentic Telemetry (Desktop)
 
 
 **Description:**
@@ -114,85 +200,11 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 
 <a id="config_debug"></a>
 
-### 5. 🔧 Debug – Real-Time Logs
+### 7. 🔧 Debug – Real-Time Logs
 
 
 **Description:**
 Use Debug logs for root-cause analysis with support or engineering. Filter by severity, search by keyword, and export relevant excerpts.
-
-
----
-
-<a id="config_ai"></a>
-
-### 6. 🔧 AI – Connection, Assistant, Adjudication, Delivery and MCP
-
-
-**Description:**
-Use Config > AI to connect the EDAMAME Portal or your own model (Connect AI), set the Assistant level and cadence, pin how each detector’s findings are adjudicated (automatic by default), configure team delivery (Slack, Telegram) and Portal export, tune the capture-detail privacy tier, and enable MCP for external tools. Keep MCP disabled unless external tools need it.
-
-
----
-
-#### Cloud LLM – EDAMAME Portal AI Service
-
-<div align="center">
-
-![AI – Connection, Assistant, Adjudication, Delivery and MCP](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_ai.png)
-
-</div>
-
-Use Cloud LLM for managed setup with minimal friction. Verify account limits and monitor usage regularly.
-
-#### Use Your Own LLM – BYOLLM
-
-Use BYOLLM for policy, privacy, or local-inference requirements. Test connectivity before enabling large runs.
-
-#### Refresh Frequency – Engine Cadence Control
-
-Tune engine frequencies to balance responsiveness and resource usage. Use shorter intervals for active investigation, longer intervals for steady-state monitoring.
-
-
----
-
-#### Slack Delivery – Team Notifications
-
-Send routine summaries and critical escalations to team channels without turning Slack into a control plane.
-
-#### Telegram Delivery – Interactive Predefined Replies
-
-Use Telegram when you need quick mobile triage with tightly scoped predefined replies.
-
-#### Server Controls – Start/Stop MCP
-
-Start MCP only when external tools need access. Stop it when idle to reduce exposure.
-
-#### MCP Authentication – Pairing and PSK
-
-Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
-
-#### Integration Guide – MCP Pairing and Optional Packages
-
-Host-side observation works with no plugin. Use MCP pairing when an external tool needs EDAMAME APIs. Optional marketplace packages remain available for in-agent skills and off-host coverage (especially OpenClaw), but they are not required for monitoring.
-
-#### Available Tools – MCP Security APIs
-
-Review available tools to define a safe access scope. Prefer read-only observation tools; keep mutating advisor workflows under explicit governance.
-
-#### Capture Detail – Agent Context Privacy Tiers
-
-Pick the lowest tier that still supports your investigations. Use Metadata for maximum privacy, Redacted for balanced day-to-day monitoring, and Full content only for active forensic deep-dives.
-
-#### Dismissal Rules – Recurrence-Aware Suppressions
-
-Use dismissal rules to silence a recurring, already-reviewed finding without hiding genuinely new ones. Review the audit log before resetting, and prune expired rules to keep the suppression set honest.
-
-#### Transcript Observer – Per-Agent Controls
-
-Keep observers enabled for every installed or observed agent. A paused observer on an agent that already has transcripts raises its unsecured internal threat until you resume it. An installed agent with no transcripts yet is not unsecured -- it is simply not yet observed.
-
-
----
 
 ## 📋 Contents
 
