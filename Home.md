@@ -52,7 +52,7 @@ EDAMAME Security - Feature Documentation
 
 </div>
 
-**Description:** Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Compliance (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
+**Description:** Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Frameworks (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-agents)
 
@@ -113,7 +113,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-09-22 09:47 UTC
+- **Last Updated:** 2026-09-22 11:57 UTC
 
 ---
 

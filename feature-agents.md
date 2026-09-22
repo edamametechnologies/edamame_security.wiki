@@ -27,11 +27,11 @@ Agents
 			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
 			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
 		* [6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#6--divergence--advanced-view-declared-intent-vs-live-telemetry)
-		* [7. 🔧 Compliance – OWASP Gen AI Scorecard](#7--compliance--owasp-gen-ai-scorecard)
+		* [7. 🔧 Frameworks – OWASP Gen AI Scorecard](#7--frameworks--owasp-gen-ai-scorecard)
 			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
 			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
-		* [8. 🔧 Compliance – Trust Controls Scorecard](#8--compliance--trust-controls-scorecard)
-		* [9. 🔧 Compliance – MITRE ATLAS Detection Coverage Map](#9--compliance--mitre-atlas-detection-coverage-map)
+		* [8. 🔧 Frameworks – Trust Controls Scorecard](#8--frameworks--trust-controls-scorecard)
+		* [9. 🔧 Frameworks – MITRE ATLAS Detection Coverage Map](#9--frameworks--mitre-atlas-detection-coverage-map)
 	* [📋 Contents](#-contents)
 
 ---
@@ -42,7 +42,7 @@ Agents
 
 
 > **Overview**
-> Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Compliance (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
+> Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Frameworks (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
 
 ## 🖼️ Feature Overview
 
@@ -264,7 +264,7 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 <a id="agents_compliance_owasp"></a>
 
-### 7. 🔧 Compliance – OWASP Gen AI Scorecard
+### 7. 🔧 Frameworks – OWASP Gen AI Scorecard
 
 
 **Description:**
@@ -277,7 +277,7 @@ Use the OWASP Gen AI view to read agent posture against an industry-standard tax
 
 <div align="center">
 
-![Compliance – OWASP Gen AI Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_owasp.png)
+![Frameworks – OWASP Gen AI Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_owasp.png)
 
 </div>
 
@@ -298,7 +298,7 @@ Open a card to see exactly which findings drove the grade -- their severity and 
 
 <a id="agents_compliance_trust_controls"></a>
 
-### 8. 🔧 Compliance – Trust Controls Scorecard
+### 8. 🔧 Frameworks – Trust Controls Scorecard
 
 
 **Description:**
@@ -309,9 +309,9 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 <div align="center">
 
-![Compliance – Trust Controls Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls.png)
+![Frameworks – Trust Controls Scorecard](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls.png)
 
-*Screenshot of Compliance – Trust Controls Scorecard*
+*Screenshot of Frameworks – Trust Controls Scorecard*
 
 </div>
 
@@ -322,7 +322,7 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 <a id="agents_compliance_atlas"></a>
 
-### 9. 🔧 Compliance – MITRE ATLAS Detection Coverage Map
+### 9. 🔧 Frameworks – MITRE ATLAS Detection Coverage Map
 
 
 **Description:**
@@ -333,9 +333,9 @@ Use MITRE ATLAS to answer a detection-engineering question rather than a complia
 
 <div align="center">
 
-![Compliance – MITRE ATLAS Detection Coverage Map](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas.png)
+![Frameworks – MITRE ATLAS Detection Coverage Map](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas.png)
 
-*Screenshot of Compliance – MITRE ATLAS Detection Coverage Map*
+*Screenshot of Frameworks – MITRE ATLAS Detection Coverage Map*
 
 </div>
 
