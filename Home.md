@@ -38,7 +38,7 @@ EDAMAME Security - Feature Documentation
 
 ### Security
 
-**Description:** Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button; the same section, without the AI affordances, is the home on phones.
+**Description:** Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and AI History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button. On phones the same section is the home; its radar carries the AI chip and the Assistant’s Auto switch but no detection, since phones run no detectors.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-security)
 
@@ -113,7 +113,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-09-24 10:16 UTC
+- **Last Updated:** 2026-09-24 10:58 UTC
 
 ---
 

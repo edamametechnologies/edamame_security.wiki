@@ -10,7 +10,7 @@ Security
 		* [1. 🔧 Overview – The Radar: Open Items and Findings by Priority](#1--overview--the-radar-open-items-and-findings-by-priority)
 			* [Priority Rings – Spatial Risk Mapping](#priority-rings--spatial-risk-mapping)
 			* [Filters – Status and Type Selection](#filters--status-and-type-selection)
-		* [2. 🔧 History – Assistant Actions and Attack-Pattern Findings](#2--history--assistant-actions-and-attack-pattern-findings)
+		* [2. 🔧 AI History – Assistant Actions and Attack-Pattern Findings](#2--ai-history--assistant-actions-and-attack-pattern-findings)
 			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
 			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
 			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
@@ -32,7 +32,7 @@ Security
 
 
 > **Overview**
-> Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button; the same section, without the AI affordances, is the home on phones.
+> Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and AI History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button. On phones the same section is the home; its radar carries the AI chip and the Assistant’s Auto switch but no detection, since phones run no detectors.
 
 ## ⚙️ Sub-Features
 
@@ -73,11 +73,11 @@ Use filters to isolate one workload type at a time. This keeps triage focused an
 
 <a id="security_history"></a>
 
-### 2. 🔧 History – Assistant Actions and Attack-Pattern Findings
+### 2. 🔧 AI History – Assistant Actions and Attack-Pattern Findings
 
 
 **Description:**
-Use History as the single review surface for the Assistant’s actions and the attack-pattern findings of both detectors. Triage actions by status, type and read state; review findings by severity and dismissed state; manage the dismissal rules of every domain (findings, sessions) from the same page.
+Use AI History as the single review surface for the Assistant’s actions and the attack-pattern findings of both detectors. On a phone, where no detector runs, it holds the Assistant’s actions on open ports and breaches. Triage actions by status, type and read state; review findings by severity and dismissed state; manage the dismissal rules of every domain (findings, sessions) from the same page.
 
 
 ---
@@ -86,9 +86,9 @@ Use History as the single review surface for the Assistant’s actions and the a
 
 | List View | Detail View |
 |:---:|:---:|
-| ![History – Assistant Actions and Attack-Pattern Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![History – Assistant Actions and Attack-Pattern Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
+| ![AI History – Assistant Actions and Attack-Pattern Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![AI History – Assistant Actions and Attack-Pattern Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
 
-*Screenshot of History – Assistant Actions and Attack-Pattern Findings - Multi-pane layout showing list and detail views*
+*Screenshot of AI History – Assistant Actions and Attack-Pattern Findings - Multi-pane layout showing list and detail views*
 
 </div>
 
