@@ -38,7 +38,7 @@ EDAMAME Security - Feature Documentation
 
 ### Security
 
-**Description:** Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and AI History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button. On phones the same section is the home; its radar carries the AI chip and the Assistant’s Auto switch but no detection, since phones run no detectors.
+**Description:** Use Security as your daily starting point. Protection is off until you turn it on from the capsule under the radar: Connect Portal signs in to the EDAMAME Portal and turns it on, and Turn on protection starts the Assistant, attack pattern detection and intent divergence detection together (on desktop it also starts session capture and file monitoring; turning protection off stops them). Detection runs without a model; a model adds the Assistant and the LLM review of findings. Detections keeps the findings whatever the model connection; AI History keeps the Assistant's actions and is cleared when you disconnect the model, so a reconnection starts fresh. On phones no detector runs: the radar carries the todos and the Assistant.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_security/wiki/feature-security)
 
@@ -113,7 +113,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-09-25 02:01 UTC
+- **Last Updated:** 2026-09-25 10:31 UTC
 
 ---
 

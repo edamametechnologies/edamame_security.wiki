@@ -10,7 +10,7 @@ Security
 		* [1. 🔧 Overview – The Radar: Open Items and Findings by Priority](#1--overview--the-radar-open-items-and-findings-by-priority)
 			* [Priority Rings – Spatial Risk Mapping](#priority-rings--spatial-risk-mapping)
 			* [Filters – Status and Type Selection](#filters--status-and-type-selection)
-		* [2. 🔧 AI History – Assistant Actions and Attack-Pattern Findings](#2--ai-history--assistant-actions-and-attack-pattern-findings)
+		* [2. 🔧 Detections and AI History – Findings and the Assistant's Actions](#2--detections-and-ai-history--findings-and-the-assistants-actions)
 			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
 			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
 			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
@@ -32,7 +32,7 @@ Security
 
 
 > **Overview**
-> Use Security as your daily starting point. Overview is the radar: every open item and every detector finding by priority, with the Assistant’s state on it. Score grades the security domains, and AI History keeps the Assistant’s actions and the attack-pattern findings for review. AI is managed from the overlay behind the radar’s anchored button. On phones the same section is the home; its radar carries the AI chip and the Assistant’s Auto switch but no detection, since phones run no detectors.
+> Use Security as your daily starting point. Protection is off until you turn it on from the capsule under the radar: Connect Portal signs in to the EDAMAME Portal and turns it on, and Turn on protection starts the Assistant, attack pattern detection and intent divergence detection together (on desktop it also starts session capture and file monitoring; turning protection off stops them). Detection runs without a model; a model adds the Assistant and the LLM review of findings. Detections keeps the findings whatever the model connection; AI History keeps the Assistant's actions and is cleared when you disconnect the model, so a reconnection starts fresh. On phones no detector runs: the radar carries the todos and the Assistant.
 
 ## ⚙️ Sub-Features
 
@@ -43,7 +43,7 @@ Security
 
 
 **Description:**
-Start here. Every open item (threats, policies, breaches, devices, sessions) and the findings of both detectors sit on the radar from the inner ring (critical) to the outer ring (low), in the sector of the section they belong to, coloured by the Assistant’s state when it reviewed them. Work the Next up queue top to bottom, or filter by status and type and tap a spot to open its card; read the Detection and AI chips to see what runs and connect the EDAMAME Portal from the panel in the corner. Detection is on by default; the Assistant is the only loop that needs a model, and its Auto button sits under the Detection chip.
+Start here. Every open item (threats, policies, breaches, devices, sessions, and the setup of LAN scan, breach and session monitoring) sits on the radar from the inner ring (critical) to the outer ring (low), in the sector of the section it belongs to; while protection is on, the HIGH and CRITICAL findings of both detectors join it. A todo shows the Assistant's verdict only while the Assistant can act (protection on and a model connected); otherwise tap it to open its card and fix it yourself. Work the Next up queue top to bottom, or filter and tap a spot. Protection is off until you turn it on from the capsule: Connect Portal signs in and turns it on, Turn on protection starts it without a model, and Auto-fix lets the Assistant fix safe issues on its own.
 
 
 ---
@@ -73,11 +73,11 @@ Use filters to isolate one workload type at a time. This keeps triage focused an
 
 <a id="security_history"></a>
 
-### 2. 🔧 AI History – Assistant Actions and Attack-Pattern Findings
+### 2. 🔧 Detections and AI History – Findings and the Assistant's Actions
 
 
 **Description:**
-Use AI History as the single review surface for the Assistant’s actions and the attack-pattern findings of both detectors. On a phone, where no detector runs, it holds the Assistant’s actions on open ports and breaches. Triage actions by status, type and read state; review findings by severity and dismissed state; manage the dismissal rules of every domain (findings, sessions) from the same page.
+Use Detections to review what the two detectors found, whatever the model connection: the list never changes when you connect or disconnect a model. Use AI History to follow what the Assistant did and decided. AI History appears only while a model is connected (the EDAMAME Portal or your own); disconnecting the model clears it and a reconnection starts fresh -- the fixes stay applied and can still be undone from their own screens (Threats rollback, the dismissal rules, Network, Identity). Entries are kept 30 days, open attack-pattern findings until dismissed.
 
 
 ---
@@ -86,9 +86,9 @@ Use AI History as the single review surface for the Assistant’s actions and th
 
 | List View | Detail View |
 |:---:|:---:|
-| ![AI History – Assistant Actions and Attack-Pattern Findings - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![AI History – Assistant Actions and Attack-Pattern Findings - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
+| ![Detections and AI History – Findings and the Assistant's Actions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history.png) | ![Detections and AI History – Findings and the Assistant's Actions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_history_selected.png) |
 
-*Screenshot of AI History – Assistant Actions and Attack-Pattern Findings - Multi-pane layout showing list and detail views*
+*Screenshot of Detections and AI History – Findings and the Assistant's Actions - Multi-pane layout showing list and detail views*
 
 </div>
 
