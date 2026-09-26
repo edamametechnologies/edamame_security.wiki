@@ -10,13 +10,14 @@ Trust
 		* [1. 🔧 Connect – Domain Connection](#1--connect--domain-connection)
 			* [Connection Status – Live Indicator](#connection-status--live-indicator)
 			* [Request PIN – Onboarding](#request-pin--onboarding)
+			* [Share AI Failure Details with Hub – Opt-In](#share-ai-failure-details-with-hub--opt-in)
 		* [2. 🔧 Certify – Shareable Security Proof](#2--certify--shareable-security-proof)
 			* [Get Score Signature – Cryptographic Proof](#get-score-signature--cryptographic-proof)
 			* [Request Report – Compliance Evidence](#request-report--compliance-evidence)
 		* [3. 🔧 Policies – Compliance Status](#3--policies--compliance-status)
 			* [Policy List – Requirements Table](#policy-list--requirements-table)
 			* [Resource Providers – Protected Access](#resource-providers--protected-access)
-		* [4. 🔧 AI governance – Framework Coverage of the AI Checks](#4--ai-governance--framework-coverage-of-the-ai-checks)
+		* [4. 🔧 AI Governance – The Domain's AI Whitelists on This Device](#4--ai-governance--the-domains-ai-whitelists-on-this-device)
 	* [📋 Contents](#-contents)
 
 ---
@@ -60,6 +61,10 @@ Check this status first when policy data appears stale. Verify identity binding 
 #### Request PIN – Onboarding
 
 Request a fresh PIN for onboarding, reconnection, or expiry scenarios.
+
+#### Share AI Failure Details with Hub – Opt-In
+
+Turn it on when your administrator uses the Hub's AI governance: without these details the device cannot be evaluated against the domain's AI whitelists.
 
 
 ---
@@ -132,20 +137,20 @@ Map failed policies to affected providers and prioritize fixes by business impac
 
 <a id="trust_ai_governance"></a>
 
-### 4. 🔧 AI governance – Framework Coverage of the AI Checks
+### 4. 🔧 AI Governance – The Domain's AI Whitelists on This Device
 
 
 **Description:**
-Use AI governance to see which frameworks the AI-agent checks map to, and how much of each is covered on this device.
+Use AI governance to see whether the AI agents, MCP servers and processes on this device fit what your administrator allowed, and what to remove or get accepted when they do not. Nothing can be allowed locally: the whitelist belongs to the administrator in the Hub.
 
 
 ---
 
 <div align="center">
 
-![AI governance – Framework Coverage of the AI Checks](https://github.com/edamametechnologies/edamame_security/wiki/images/07_trust_ai_governance.png)
+![AI Governance – The Domain's AI Whitelists on This Device](https://github.com/edamametechnologies/edamame_security/wiki/images/07_trust_ai_governance.png)
 
-*Screenshot of AI governance – Framework Coverage of the AI Checks*
+*Screenshot of AI Governance – The Domain's AI Whitelists on This Device*
 
 </div>
 

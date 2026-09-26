@@ -15,7 +15,7 @@ System
 			* [Session Details – Deep Inspection](#session-details--deep-inspection)
 			* [Dismiss – Mark Session as Safe](#dismiss--mark-session-as-safe)
 		* [3. 🔧 Processes – Per-Application Traffic](#3--processes--per-application-traffic)
-		* [4. 🔧 Anomaly history – Flagged Sessions](#4--anomaly-history--flagged-sessions)
+		* [4. 🔧 Session history – Flagged Sessions](#4--session-history--flagged-sessions)
 		* [5. 🔧 File Events – File Integrity Monitoring](#5--file-events--file-integrity-monitoring)
 	* [📋 Contents](#-contents)
 
@@ -130,7 +130,7 @@ Use this view to baseline network behavior by application. Investigate processes
 
 <a id="system_history"></a>
 
-### 4. 🔧 Anomaly history – Flagged Sessions
+### 4. 🔧 Session history – Flagged Sessions
 
 
 **Description:**
@@ -143,9 +143,9 @@ Use anomaly history as your investigation queue. Work recent abnormal events fir
 
 | List View | Detail View |
 |:---:|:---:|
-| ![Anomaly history – Flagged Sessions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_system_history.png) | ![Anomaly history – Flagged Sessions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_system_history_selected.png) |
+| ![Session history – Flagged Sessions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/06_system_history.png) | ![Session history – Flagged Sessions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/06_system_history_selected.png) |
 
-*Screenshot of Anomaly history – Flagged Sessions - Multi-pane layout showing list and detail views*
+*Screenshot of Session history – Flagged Sessions - Multi-pane layout showing list and detail views*
 
 </div>
 

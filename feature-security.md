@@ -13,10 +13,11 @@ Security
 		* [2. 🔧 Detections and AI History – Findings and the Assistant's Actions](#2--detections-and-ai-history--findings-and-the-assistants-actions)
 			* [AI Actions – Complete Audit Trail](#ai-actions--complete-audit-trail)
 			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
-			* [Vulnerability Findings – Unified List Rows](#vulnerability-findings--unified-list-rows)
-			* [Finding Detail – Shared AgenticActionDetailsCard](#finding-detail--shared-agenticactiondetailscard)
+			* [Detections – Finding Rows](#detections--finding-rows)
+			* [Finding Card – Evidence, Verdict and Actions](#finding-card--evidence-verdict-and-actions)
 		* [3. 🔧 Score – Multi-Dimensional Security Assessment](#3--score--multi-dimensional-security-assessment)
 			* [Overall Score – 0 to 5 Stars](#overall-score--0-to-5-stars)
+			* [AI Security Axis](#ai-security-axis)
 			* [Network Security Score](#network-security-score)
 			* [System Integrity Score](#system-integrity-score)
 			* [System Services Score](#system-services-score)
@@ -43,7 +44,7 @@ Security
 
 
 **Description:**
-Start here. Every open item (threats, policies, breaches, devices, sessions, and the setup of LAN scan, breach and session monitoring) sits on the radar from the inner ring (critical) to the outer ring (low), in the sector of the section it belongs to; while protection is on, the HIGH and CRITICAL findings of both detectors join it. A todo shows the Assistant's verdict only while the Assistant can act (protection on and a model connected); otherwise tap it to open its card and fix it yourself. Work the Next up queue top to bottom, or filter and tap a spot. Protection is off until you turn it on from the capsule: Connect Portal signs in and turns it on, Turn on protection starts it without a model, and Auto-fix lets the Assistant fix safe issues on its own.
+Start here. Every open item (threats, policies, breaches, devices, sessions, and the setup of LAN scan, breach and session monitoring) sits on the radar from the inner ring (critical) to the outer ring (low), in the sector of the section it belongs to; while protection is on, the HIGH and CRITICAL findings of both detectors join it. A todo shows the Assistant's verdict only while the Assistant can act (protection on and a model connected); otherwise tap it to open its card and fix it yourself. Work the Next up queue top to bottom, or filter and tap a spot. Protection is off until you turn it on from the capsule: Connect Portal signs in and turns it on, Turn on protection starts it without a model (a phone needs a connected model, since there it runs only the Assistant), and Auto-fix lets the Assistant fix safe issues on its own. If the capsule reads Stalled, detection has not checked for three intervals: open Config > AI or restart EDAMAME.
 
 
 ---
@@ -102,13 +103,13 @@ Use this section as your audit trail of AI decisions. Filter by status, type, or
 
 Track token usage to control cost and detect spikes. Tune schedule or provider when consumption drifts.
 
-#### Vulnerability Findings – Unified List Rows
+#### Detections – Finding Rows
 
-Scan findings in the same list rhythm as actions. Use type and dismissed filters to separate active triage from cleared noise.
+Scan the findings of both detectors in one list, whatever the model connection. Use the type and dismissed filters to separate active triage from cleared noise.
 
-#### Finding Detail – Shared AgenticActionDetailsCard
+#### Finding Card – Evidence, Verdict and Actions
 
-Use one detail pattern for every history entry so operators never switch mental models between actions and findings.
+Read the evidence before acting: one card serves every finding and every Assistant action. Kill a process only once the evidence shows it is hostile.
 
 
 ---
@@ -119,7 +120,7 @@ Use one detail pattern for every history entry so operators never switch mental 
 
 
 **Description:**
-Use the radar to find weakest security domains quickly. Prioritize remediation on the lowest axes and re-check score improvement.
+Use the radar to find the weakest domains quickly. Prioritize remediation on the lowest axes (Threats lists the checks behind each), then recompute to confirm the improvement. On desktop, the AI axis follows the AI agent checks without moving the overall score.
 
 
 ---
@@ -137,6 +138,10 @@ Use the radar to find weakest security domains quickly. Prioritize remediation o
 #### Overall Score – 0 to 5 Stars
 
 Track this overall score weekly to measure durable improvement in posture.
+
+#### AI Security Axis
+
+Use the AI axis to follow how well the agents on this host are governed; fix the failing AI checks from Threats or from Agents > Exposure.
 
 #### Network Security Score
 

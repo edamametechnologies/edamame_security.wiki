@@ -9,6 +9,7 @@ Config
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Info – App & System Status](#1--info--app--system-status)
 			* [Agent State – Helper & Permissions](#agent-state--helper--permissions)
+			* [Support Dock – Community, Feedback and Documentation on Every Page](#support-dock--community-feedback-and-documentation-on-every-page)
 		* [2. 🔧 Privacy – Your Data, Your Control](#2--privacy--your-data-your-control)
 		* [3. 🔧 Notifications – Device Toggles, Team Delivery & History](#3--notifications--device-toggles-team-delivery--history)
 			* [Notifications on This Device – One Toggle per Section](#notifications-on-this-device--one-toggle-per-section)
@@ -17,13 +18,11 @@ Config
 			* [Notification History – Persistent Log](#notification-history--persistent-log)
 		* [4. 🔧 AI – Portal Connection, Assistant, Own Model, Adjudication and MCP](#4--ai--portal-connection-assistant-own-model-adjudication-and-mcp)
 			* [EDAMAME Portal – Sign-in and Token Gauge](#edamame-portal--sign-in-and-token-gauge)
-			* [Assistant – Off, Review or Auto](#assistant--off-review-or-auto)
+			* [Assistant – Review or Auto](#assistant--review-or-auto)
 			* [Use Your Own LLM – BYOLLM](#use-your-own-llm--byollm)
 			* [Refresh Frequency – Engine Cadence Control](#refresh-frequency--engine-cadence-control)
 			* [Server Controls – Start/Stop MCP](#server-controls--startstop-mcp)
 			* [MCP Authentication – Pairing and PSK](#mcp-authentication--pairing-and-psk)
-			* [Integration Guide – MCP Pairing and Optional Packages](#integration-guide--mcp-pairing-and-optional-packages)
-			* [Available Tools – MCP Security APIs](#available-tools--mcp-security-apis)
 		* [5. 🔧 Agents – Transcript Observer and Capture Detail](#5--agents--transcript-observer-and-capture-detail)
 			* [Transcript Observer – Per-Agent Controls](#transcript-observer--per-agent-controls)
 			* [Capture Detail – Agent Context Privacy Tiers](#capture-detail--agent-context-privacy-tiers)
@@ -56,6 +55,10 @@ Use Info to confirm environment readiness before deeper troubleshooting. Check v
 
 Check helper and permission state before deeper troubleshooting. Resolve prerequisites in order.
 
+#### Support Dock – Community, Feedback and Documentation on Every Page
+
+Use the dock to reach the documentation for the screen you are on, or to tell us what is wrong without leaving the app.
+
 
 ---
 
@@ -65,7 +68,7 @@ Check helper and permission state before deeper troubleshooting. Resolve prerequ
 
 
 **Description:**
-Use Privacy to opt out of anonymous analytics or crash reports and to read an honest, endpoint-by-endpoint catalog of everything that leaves the device. Operator-controlled flows carry a quick-jump arrow to the page that owns the switch; the five 'Always on' flows are the infrastructure calls the app needs to function (GeoIP, public IP, threat-model and app-update fetches, DNS).
+Use Privacy to opt out of anonymous analytics or crash reports, decide whether the Hub may receive AI failure details, and read an honest, endpoint-by-endpoint catalog of everything that leaves the device. Operator-controlled flows carry a quick-jump arrow to the page that owns the switch; the five 'Always on' flows are the infrastructure calls the app needs to function (GeoIP, public IP, threat-model and app-update fetches, DNS).
 
 
 ---
@@ -103,7 +106,7 @@ Use history to reconstruct incidents and reopen related content quickly.
 
 
 **Description:**
-Use Config > AI to sign in to the EDAMAME Portal or connect your own model, choose how much the Assistant does on its own, pin how each engine's findings are adjudicated (automatic by default), tune the cadences, and enable MCP only when external tools need it.
+Use Config > AI to sign in to the EDAMAME Portal or connect your own model, choose the Assistant's level (Review or Auto; it runs while protection is on), pin how each engine's findings are adjudicated (automatic by default), tune the cadences, and enable MCP only when external tools need it.
 
 
 ---
@@ -118,7 +121,7 @@ Use Config > AI to sign in to the EDAMAME Portal or connect your own model, choo
 
 The Portal is the managed path: one sign-in, adjudication and the Assistant run on the EDAMAME LLM service. Watch the gauge; at the limit the Assistant pauses until the next period.
 
-#### Assistant – Off, Review or Auto
+#### Assistant – Review or Auto
 
 Start with Review to see what the Assistant would do, then move to Auto once its choices match yours.
 
@@ -140,14 +143,6 @@ Start MCP only when external tools need access. Stop it when idle to reduce expo
 #### MCP Authentication – Pairing and PSK
 
 Use app-mediated pairing for desktop clients and shared PSK for CLI/headless tools. Revoke or rotate credentials from the paired clients list.
-
-#### Integration Guide – MCP Pairing and Optional Packages
-
-Host-side observation works with no plugin. Use MCP pairing when an external tool needs EDAMAME APIs. Optional marketplace packages remain available for in-agent skills and off-host coverage (especially OpenClaw), but they are not required for monitoring.
-
-#### Available Tools – MCP Security APIs
-
-Review available tools to define a safe access scope. Prefer read-only observation tools; keep mutating advisor workflows under explicit governance.
 
 
 ---

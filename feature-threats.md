@@ -131,7 +131,7 @@ Filter by framework tags to focus on audit-relevant controls first.
 
 #### AI Governance Tags – OWASP GenAI, MITRE ATLAS, Trust Controls, ISO/IEC 42001
 
-Use the AI framework filters to answer an auditor's question in the framework's own vocabulary: pick OWASP GenAI or MITRE ATLAS to see which AI checks map to it and whether they pass. The deterministic AI Compliance scorecards in the Agents > Compliance remain the place to read a grade per category; this table is the per-check, per-framework view.
+Use the AI framework filters to answer an auditor's question in the framework's own vocabulary: pick OWASP GenAI or MITRE ATLAS to see which AI checks map to it and whether they pass. The deterministic scorecards in Agents > Frameworks remain the place to read a grade per category; this table is the per-check, per-framework view.
 
 
 ---
@@ -142,7 +142,7 @@ Use the AI framework filters to answer an auditor's question in the framework's 
 
 
 **Description:**
-Use remediation history as a security change log. Confirm what was fixed, retry failed actions, and track rollback evidence.
+Use remediation history as a security change log: confirm what was fixed, reopen a failed fix from its threat in Overview, and track rollback evidence.
 
 
 ---

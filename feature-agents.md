@@ -8,27 +8,28 @@ Agents
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Enlightenment – Path of Enlightenment & Coach](#1--enlightenment--path-of-enlightenment--coach)
+		* [1. 🔧 Enlightenment – Path of Enlightenment, Security Weather and AI Coaches](#1--enlightenment--path-of-enlightenment-security-weather-and-ai-coaches)
 		* [2. 🔧 Augmentation – Self-Augmentation Score](#2--augmentation--self-augmentation-score)
-		* [3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)](#3--agents--exposure-easy-view-radial-governance-map)
+		* [3. 🔧 Exposure – Easy View (AI Work Safety and Agent Constellation)](#3--exposure--easy-view-ai-work-safety-and-agent-constellation)
 		* [4. 🔧 Agents – Exposure (Advanced View, Health Band + Full Structural Page)](#4--agents--exposure-advanced-view-health-band--full-structural-page)
-			* [Host Blast Radius and Exposure – Sandboxes Sorted by Danger](#host-blast-radius-and-exposure--sandboxes-sorted-by-danger)
+			* [Agents & Reach – Off-Machine Reach, Governance Harness, Damage if Compromised](#agents--reach--off-machine-reach-governance-harness-damage-if-compromised)
 			* [Agent Inventory – Installed vs Observed](#agent-inventory--installed-vs-observed)
 			* [MCP Servers – Discovery, Risk, and Capability Graph](#mcp-servers--discovery-risk-and-capability-graph)
-			* [Critical Subprocess Usage – Sensitive Spawns (LLM-Free)](#critical-subprocess-usage--sensitive-spawns-llm-free)
-			* [Flight Recorder – Security Evidence (LLM-Free)](#flight-recorder--security-evidence-llm-free)
+			* [Critical Subprocesses – Sensitive Spawns (LLM-Free)](#critical-subprocesses--sensitive-spawns-llm-free)
+			* [Security Flight Recorder – Tamper-Evident Evidence (LLM-Free)](#security-flight-recorder--tamper-evident-evidence-llm-free)
 		* [5. 🔧 Divergence – Divergence Monitor with Easy / Advanced Views](#5--divergence--divergence-monitor-with-easy--advanced-views)
 			* [Easy View – Source Quadrants, Forecast Branches, and Live Activity](#easy-view--source-quadrants-forecast-branches-and-live-activity)
-			* [Easy View Rewind – Historical Snapshot Scrubber](#easy-view-rewind--historical-snapshot-scrubber)
+			* [Easy View Timeline – Rewind Detector Snapshots](#easy-view-timeline--rewind-detector-snapshots)
 			* [Easy View Selection Card – Source, Process, Forecast, Activity](#easy-view-selection-card--source-process-forecast-activity)
 			* [Behavioral Model – Declared Intent Window](#behavioral-model--declared-intent-window)
 			* [Divergence Verdict – Correlated Evidence Review](#divergence-verdict--correlated-evidence-review)
 			* [Contributing Agents – Per-Source Intent Breakdown](#contributing-agents--per-source-intent-breakdown)
-			* [Injection History – Published Intent Snapshots](#injection-history--published-intent-snapshots)
+			* [Intent Injection History – Published Intent Snapshots](#intent-injection-history--published-intent-snapshots)
 			* [Verdict History – Correlated Outcome Timeline](#verdict-history--correlated-outcome-timeline)
+			* [Divergence Incidents – Durable Records and Timeline](#divergence-incidents--durable-records-and-timeline)
 		* [6. 🔧 Divergence – Advanced View (Declared Intent vs Live Telemetry)](#6--divergence--advanced-view-declared-intent-vs-live-telemetry)
 		* [7. 🔧 Frameworks – OWASP Gen AI Scorecard](#7--frameworks--owasp-gen-ai-scorecard)
-			* [Scorecard Grid – Deterministic Category Grades](#scorecard-grid--deterministic-category-grades)
+			* [Scorecard Rows – Coverage and Enforcement per Category](#scorecard-rows--coverage-and-enforcement-per-category)
 			* [Category Detail – Contributing Findings and OWASP Reference](#category-detail--contributing-findings-and-owasp-reference)
 		* [8. 🔧 Frameworks – Trust Controls Scorecard](#8--frameworks--trust-controls-scorecard)
 		* [9. 🔧 Frameworks – MITRE ATLAS Detection Coverage Map](#9--frameworks--mitre-atlas-detection-coverage-map)
@@ -42,7 +43,7 @@ Agents
 
 
 > **Overview**
-> Use Agents for host-side agent visibility: Enlightenment (path + coach), Augmentation (self-augmentation score), Exposure (fleet health, blast radius including nono/srt harnesses, inventory, MCP, recorder). Enable observers in AI / Config. Plugin install and Firewall subtab retired 1.7.0. Since 2.0 the section also hosts Divergence (the monitor with its Easy and Advanced views) and Frameworks (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards).
+> Use Agents for host-side agent visibility and governance: Enlightenment (the path, its security weather and the AI coaches), Augmentation (the self-augmentation score), Exposure (AI work safety, the constellation, reach and blast radius, inventory, MCP servers, flight recorder), Divergence (the monitor with its Easy and Advanced views) and Frameworks (the OWASP Gen AI, Trust Controls and MITRE ATLAS scorecards). Turn the transcript observer on or off per agent in Config > Agents; findings and verdicts need protection on (Security radar).
 
 ## 🖼️ Feature Overview
 
@@ -64,20 +65,20 @@ Agents
 
 <a id="agents_enlightenment"></a>
 
-### 1. 🔧 Enlightenment – Path of Enlightenment & Coach
+### 1. 🔧 Enlightenment – Path of Enlightenment, Security Weather and AI Coaches
 
 
 **Description:**
-Use Enlightenment to see, per workspace, how far you are toward fully augmenting yourself: a glowing path driven by the composite score, emotionally labeled from Awakening to Enlightened, capped by attributed gates, and guided by a Best next step card with one CTA. The compact score area explains why the score looks the way it does by showing the weakest two axes and strongest axis among Coverage, Utilization, Diversity, Leverage, Efficiency, Trend, and Craft, plus a 'biggest drag' line naming the axis holding the score back the most. A lookback-window selector (24h / 7d / 30d) with a freshness label lets you widen the window and see when data was last refreshed, and stale nodes stay visible with a clock marker rather than blanking. Gates name the affected agent and reason or count -- security findings, blast-radius reasons, paused observer, and current divergence verdict -- and open the surface that resolves them; attributable security and blast gates hard-cap progression while a host-wide divergence signal only softly holds it, and the blind-spot gate can resume its paused observer inline. Next steps raise the score by fixing broken references, saving invoked-but-uncaptured reusable artifacts, consolidating duplicate skills, reducing context-tax hotspots, describing hard-to-find skills, reviewing unused skills, improving low-quality skills, eliminating workspace sprawl where similar skills are repeated across workspaces without a canonical shared artifact, authoring skills for recurring tool failures, easing context-compaction pressure, scrubbing secret exposures from agent context, and reviewing prompt-injection bait. Ask the Enlightenment Coach for an LLM-processed reading that folds the fleet's security posture into the guidance. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
+Use Enlightenment to see, per workspace, how far you are toward fully augmenting yourself with AI agents and what is unsafe around it. The score moves the traveller; the weather overhead says whether the agents working there need attention, and it never caps your progress. Work the Next steps queue top to bottom (filter to Security or Augmentation), resume a paused observer in place, and ask the coaches: Augmentation for ways to raise the weakest axis, Security for guidance on this workspace's signals. The coaches use your AI connection (EDAMAME Portal or your own model) and fall back to a local agent CLI; a recommendation can be run in the agent from its card. Widen the window to 7d or 30d when a workspace has little recent activity.
 
 
 ---
 
 <div align="center">
 
-![Enlightenment – Path of Enlightenment & Coach](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_enlightenment.png)
+![Enlightenment – Path of Enlightenment, Security Weather and AI Coaches](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_enlightenment.png)
 
-*Screenshot of Enlightenment – Path of Enlightenment & Coach*
+*Screenshot of Enlightenment – Path of Enlightenment, Security Weather and AI Coaches*
 
 </div>
 
@@ -92,7 +93,7 @@ Use Enlightenment to see, per workspace, how far you are toward fully augmenting
 
 
 **Description:**
-Use Augmentation to analyze how effectively you augment yourself with the installed skills and tools: scope by the shared 24h / 7d / 30d lookback window (the same window selection carries across every Agents subtab), agent, or workspace, read the composite score and its six sub-axes on the radar, spot used, dormant, and dead skills in the table, trim always-on context-tax hotspots, and drill into the usage tree, skill explorer, and task economics. The guided flavour of the same signals -- the glowing Path of Enlightenment with its gates, next steps, and Coach -- lives on the Enlightenment subtab. The score and every sub-score are owned by EDAMAME, never recomputed by the agent.
+Use Augmentation to analyze how effectively you augment yourself with the installed skills and tools: pick the window (shared with every Agents subtab) and the workspace, read the composite and its three axes, check the coverage badge before trusting the number, then spot used, dormant and dead skills, the sessions graded lowest and why, and the always-on context worth trimming. The guided flavour of the same signals -- the path, its weather, the Next steps queue and the coaches -- lives on the Enlightenment subtab.
 
 
 ---
@@ -112,20 +113,20 @@ Use Augmentation to analyze how effectively you augment yourself with the instal
 
 <a id="agents"></a>
 
-### 3. 🔧 Agents – Exposure (Easy View, Radial Governance Map)
+### 3. 🔧 Exposure – Easy View (AI Work Safety and Agent Constellation)
 
 
 **Description:**
-Use the Easy view to govern every AI agent on this host at a glance: read the radial map to see which agents reach the host and how far, start at the validate banner, then use 'Secure my fleet' to resume paused observers and acknowledge newly seen agents in a single action. Flip to Advanced for the fleet health band and the full structural breakdown of every panel. The shared 24h / 7d / 30d lookback selector in the header scopes the fleet health band and the critical-subprocess usage -- the same window selection carries across every Agents subtab. The concepts the rings encode are detailed below. Security state is owned by EDAMAME, never by the agent.
+Use the Easy view to govern every AI agent on this host at a glance: read the work-safety strip first and follow 'Open fix steps' when it asks for attention, then use the constellation to see which agents reach the host and how far. 'Secure my fleet' resumes every paused observer at once. If the banner says detection is off, turn protection on to get findings and verdicts here. Switch to Advanced for the full health band and the structural panels; the 24h / 7d / 30d window is shared with every Agents subtab. Security state is owned by EDAMAME, never by the agent.
 
 
 ---
 
 <div align="center">
 
-![Agents – Exposure (Easy View, Radial Governance Map)](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents.png)
+![Exposure – Easy View (AI Work Safety and Agent Constellation)](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents.png)
 
-*Screenshot of Agents – Exposure (Easy View, Radial Governance Map)*
+*Screenshot of Exposure – Easy View (AI Work Safety and Agent Constellation)*
 
 </div>
 
@@ -140,7 +141,7 @@ Use the Easy view to govern every AI agent on this host at a glance: read the ra
 
 
 **Description:**
-Switch the Exposure subtab to Advanced to review the fleet health band and the full structural surface in one continuous page. Start at the health band for the 30-second 'AI work safety' check -- is anything alerting, erroring, diverging, or wasting tokens -- and click any stat card, agent row, or alert card to drill into the per-agent detail (sessions, failure clusters, skills, observer controls). Then scroll from the host blast radius down through the inventory, MCP servers, critical subprocess usage, and the security flight recorder. The wiki renders this view as a multi-part scroll gallery.
+Switch Exposure to Advanced for the full health band and the structural surface on one page. Start at the band for the 30-second check -- is anything alerting, erroring, diverging or wasting tokens -- and open any agent row or alert for the detail. Then read the three bands top to bottom: how far each agent reaches and whether a harness bounds it, the MCP servers and critical subprocesses it pulls in, and the flight recorder's evidence.
 
 
 ---
@@ -156,23 +157,23 @@ Switch the Exposure subtab to Advanced to review the fleet health band and the f
 
 ---
 
-#### Host Blast Radius and Exposure – Sandboxes Sorted by Danger
+#### Agents & Reach – Off-Machine Reach, Governance Harness, Damage if Compromised
 
 Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI agent governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
 
 #### Agent Inventory – Installed vs Observed
 
-Use the inventory to confirm coverage at a glance. Installed means the agent product is on this host; observed means EDAMAME is reading its transcripts (or receiving a plugin push). An installed agent that has never run stays 'Installed, not yet observed' until it writes transcripts. Resume a paused observer from AI / Config to clear an 'unsecured' state.
+Use the inventory to confirm coverage at a glance. Installed means the agent product is on this host; observed means EDAMAME is reading its transcripts. An installed agent that has never run stays 'Installed, not yet observed' until it writes transcripts. Resume a paused observer from Config > Agents, or with Secure my fleet, to clear an 'unsecured' state.
 
 #### MCP Servers – Discovery, Risk, and Capability Graph
 
 Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the risky ones, and flip to the graph to spot over-provisioned reach.
 
-#### Critical Subprocess Usage – Sensitive Spawns (LLM-Free)
+#### Critical Subprocesses – Sensitive Spawns (LLM-Free)
 
 Use Critical Subprocess Usage to catch an agent reaching for a shell or package manager when its task never called for one.
 
-#### Flight Recorder – Security Evidence (LLM-Free)
+#### Security Flight Recorder – Tamper-Evident Evidence (LLM-Free)
 
 Use the Flight Recorder to reconstruct exactly what a security-relevant session did and drill into any tool error -- structurally, without depending on an LLM.
 
@@ -188,7 +189,7 @@ Use the Flight Recorder to reconstruct exactly what a security-relevant session 
 
 
 **Description:**
-Use Divergence to watch the Divergence monitor in the view that best fits the question. Start in Easy to see, at a glance, which source predicted which process branch, what that branch actually touched, and how far real activity stayed inside the forecast; rewind through recent detector snapshots on the timeline when one moment is not enough. Flip to Advanced to compare declared agent intent against live system telemetry, review behavioral injection and verdict history, confirm via the MCP status badge that external agents can inject intent, and expand the history sections to inspect per-agent behavioral drift, past injections, and verdict outcomes. Both views share the same 'Divergence monitor' headline and the same actions (View session, View process, Mark process safe, Dismiss, Restore). Model-independent vulnerability findings appear in the Security radar; vulnerability findings timeline lives in the History subtab. The security guarantee here comes from EDAMAME's host-side transcript observer, which monitors any agent discovered on disk even with no plugin installed; optional agent packages remain cooperative contributors for off-host coverage and in-agent action channels, and never adjudicate verdicts.
+Use Divergence to see whether agents do what their own sessions said they would. Start in Easy: which source predicted which process branch, what that branch actually touched, and how far real activity strayed; rewind on the timeline when one snapshot is not enough. Flip to Advanced to read the intent snapshot, the verdict and its evidence, and the incident records. Both views offer the actions that apply: View session, View process, Mark process safe, Dismiss, Restore, and in Advanced Kill process for a live process. The behavioral model comes from EDAMAME's host-side transcript observer (Config > Agents), with no plugin to install, and verdicts need protection on. Attack-pattern findings, which need no model, are on the Security radar and in Security > Detections.
 
 
 ---
@@ -207,7 +208,7 @@ Use Divergence to watch the Divergence monitor in the view that best fits the qu
 
 Use the quadrant graph to answer who forecasted what, which process branch ran, and which part of the system that branch touched.
 
-#### Easy View Rewind – Historical Snapshot Scrubber
+#### Easy View Timeline – Rewind Detector Snapshots
 
 Use the timeline when a single snapshot is not enough. Scrub backward to see when a branch first drifted, when it returned to plan, and whether the source/process structure changed meaningfully between detector runs.
 
@@ -227,13 +228,17 @@ Use this section to determine whether observed behavior still matches the declar
 
 Use this section to confirm which agents contributed to the merged model and verify per-source slice details before interpreting any divergence verdict.
 
-#### Injection History – Published Intent Snapshots
+#### Intent Injection History – Published Intent Snapshots
 
 Expand this section to confirm which intent window was active before a later verdict or detector finding appeared.
 
 #### Verdict History – Correlated Outcome Timeline
 
 Expand this section to see when behavior drifted, when it cleared, and which evidence bundle produced each outcome.
+
+#### Divergence Incidents – Durable Records and Timeline
+
+Use incidents to reconstruct a divergence episode after the fact: what the agent was expected to do, what EDAMAME decided, who acted and who was told.
 
 
 ---
@@ -244,7 +249,7 @@ Expand this section to see when behavior drifted, when it cleared, and which evi
 
 
 **Description:**
-Switch the Divergence subtab to Advanced to compare declared agent intent against live system telemetry on one coordinated page: read the behavioral model snapshot, confirm the latest divergence verdict and its evidence bundle, see which agents contributed intent, and expand the injection and verdict history to inspect past windows and outcomes. Flip back to Easy for the at-a-glance source-centric quadrant map.
+Switch Divergence to Advanced to compare the intent the observer extracted from your agents' sessions with live system telemetry on one page: confirm the verdict and its evidence, see which agents contributed, and open the drift, injection, verdict and incident histories. The engine runs while protection is on (Security radar); flip back to Easy for the at-a-glance map.
 
 
 ---
@@ -268,12 +273,12 @@ Switch the Divergence subtab to Advanced to compare declared agent intent agains
 
 
 **Description:**
-Use the OWASP Gen AI view to read agent posture against an industry-standard taxonomy at a glance. The scorecard is fully deterministic, so a grade reflects observed structural facts (MCP exposure, capability sprawl, recursive delegation, blast radius, critical subprocess usage), not a model opinion. Start with the at-risk categories, expand a card to read the contributing findings with their severity and alertable status, check the enforcement badge to know whether EDAMAME blocks or only monitors that control today, follow the OWASP reference link for the authoritative category definition, and pivot to the Agents tab for the underlying detail.
+Use the OWASP Gen AI view to read agent posture against an industry taxonomy at a glance. Start with the rows carrying findings, expand them for the contributing findings and the coverage rationale, and check the enforcement badge to know whether EDAMAME blocks or only monitors that risk today. Rows reading Unknown mean the divergence engine is off or has no behavioral model yet: turn protection on and keep the transcript observer on (Config > Agents).
 
 
 ---
 
-#### Scorecard Grid – Deterministic Category Grades
+#### Scorecard Rows – Coverage and Enforcement per Category
 
 <div align="center">
 
@@ -281,7 +286,7 @@ Use the OWASP Gen AI view to read agent posture against an industry-standard tax
 
 </div>
 
-Scan the grid for at-risk categories first; the grade is computed deterministically with no LLM in the loop.
+Scan the rows carrying findings first; grades and badges are computed deterministically, with no LLM in the loop.
 
 
 ---
