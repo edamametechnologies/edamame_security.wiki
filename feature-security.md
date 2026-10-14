@@ -15,7 +15,8 @@ Security
 			* [Token Usage – Monitor AI Consumption](#token-usage--monitor-ai-consumption)
 			* [Detections – Finding Rows](#detections--finding-rows)
 			* [Finding Card – Evidence, Verdict and Actions](#finding-card--evidence-verdict-and-actions)
-		* [3. 🔧 Score – Multi-Dimensional Security Assessment](#3--score--multi-dimensional-security-assessment)
+		* [3. 🔧 Detections – Hidden Characters in an Agent Instruction File](#3--detections--hidden-characters-in-an-agent-instruction-file)
+		* [4. 🔧 Score – Multi-Dimensional Security Assessment](#4--score--multi-dimensional-security-assessment)
 			* [Overall Score – 0 to 5 Stars](#overall-score--0-to-5-stars)
 			* [AI Security Axis](#ai-security-axis)
 			* [Network Security Score](#network-security-score)
@@ -114,9 +115,33 @@ Read the evidence before acting: one card serves every finding and every Assista
 
 ---
 
+<a id="security_hidden_characters"></a>
+
+### 3. 🔧 Detections – Hidden Characters in an Agent Instruction File
+
+
+**Description:**
+An instruction file (rules, CLAUDE.md, AGENTS.md, ...) tells an AI agent how to work. Text hidden in it with invisible Unicode characters passes a human review and still steers the agent. EDAMAME raises such a write as a Critical finding: open it to see which file changed and which process wrote it, then remove the hidden text before the agent reads the file again.
+
+
+---
+
+<div align="center">
+
+![Detections – Hidden Characters in an Agent Instruction File](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_hidden_characters.png)
+
+*Screenshot of Detections – Hidden Characters in an Agent Instruction File*
+
+</div>
+
+---
+
+
+---
+
 <a id="security_score"></a>
 
-### 3. 🔧 Score – Multi-Dimensional Security Assessment
+### 4. 🔧 Score – Multi-Dimensional Security Assessment
 
 
 **Description:**
