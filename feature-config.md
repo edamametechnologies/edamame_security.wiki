@@ -136,6 +136,24 @@ Tune engine frequencies to balance responsiveness and resource usage. Use shorte
 
 ---
 
+<div align="center">
+
+![AI – Portal Connection, Assistant, Own Model, Adjudication and MCP - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_ai_scroll1.png)
+
+</div>
+
+
+---
+
+<div align="center">
+
+![AI – Portal Connection, Assistant, Own Model, Adjudication and MCP - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_ai_scroll2.png)
+
+</div>
+
+
+---
+
 #### Server Controls – Start/Stop MCP
 
 Start MCP only when external tools need access. Stop it when idle to reduce exposure.
@@ -198,6 +216,45 @@ Use this diagnostics panel to monitor the entire telemetry surface — packet pi
 ![Statistics – Network, Files & Agentic Telemetry (Desktop)](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics.png)
 
 *Screenshot of Statistics – Network, Files & Agentic Telemetry (Desktop)*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Statistics – Network, Files & Agentic Telemetry (Desktop) — full page (scroll to see every section)**
+
+*Part 2 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll1.png)
+
+*Part 3 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll2.png)
+
+*Part 4 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll3.png)
+
+*Part 5 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll4.png)
+
+*Part 6 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll5.png)
+
+*Part 7 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll6.png)
+
+*Part 8 of 8*
+
+![Statistics – Network, Files & Agentic Telemetry (Desktop) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/08_config_statistics_scroll7.png)
 
 </div>
 

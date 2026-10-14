@@ -87,6 +87,21 @@ Use Enlightenment to see, per workspace, how far you are toward fully augmenting
 
 ---
 
+<div align="center">
+
+**Enlightenment – Path of Enlightenment, Security Weather and AI Coaches — full page (scroll to see every section)**
+
+*Part 2 of 2*
+
+![Enlightenment – Path of Enlightenment, Security Weather and AI Coaches - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_enlightenment_scroll1.png)
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_augmentation"></a>
 
 ### 2. 🔧 Augmentation – Self-Augmentation Score
@@ -103,6 +118,25 @@ Use Augmentation to analyze how effectively you augment yourself with the instal
 ![Augmentation – Self-Augmentation Score](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_augmentation.png)
 
 *Screenshot of Augmentation – Self-Augmentation Score*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Augmentation – Self-Augmentation Score — full page (scroll to see every section)**
+
+*Part 2 of 3*
+
+![Augmentation – Self-Augmentation Score - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_augmentation_scroll1.png)
+
+*Part 3 of 3*
+
+![Augmentation – Self-Augmentation Score - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_augmentation_scroll2.png)
 
 </div>
 
@@ -159,23 +193,92 @@ Switch Exposure to Advanced for the full health band and the structural surface 
 
 #### Agents & Reach – Off-Machine Reach, Governance Harness, Damage if Compromised
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll1.png)
+
+</div>
+
 Use Host Blast Radius to see which agents can reach the most of the host and to confine the unconfined ones first. An unsandboxed agent that also has passwordless sudo or touches critical subprocesses raises a dedicated posture threat so the risk is tracked alongside the system threats. The same panel context covers the AI agent governance gap: if agents are present with no detected harness (AgentField, Rippletide, ...), adopt and install one for the user that launches the agents so policy, identity, budgets, tool allow-lists, and audit trails wrap every agent action and the 'AI agents run without a governance harness' threat clears.
+
+
+---
 
 #### Agent Inventory – Installed vs Observed
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll2.png)
+
+</div>
+
 Use the inventory to confirm coverage at a glance. Installed means the agent product is on this host; observed means EDAMAME is reading its transcripts. An installed agent that has never run stays 'Installed, not yet observed' until it writes transcripts. Resume a paused observer from Config > Agents, or with Secure my fleet, to clear an 'unsecured' state.
+
+
+---
 
 #### MCP Servers – Discovery, Risk, and Capability Graph
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll3.png)
+
+</div>
+
 Use MCP Servers to inventory every MCP endpoint an agent can reach, triage the risky ones, and flip to the graph to spot over-provisioned reach.
+
+
+---
 
 #### Critical Subprocesses – Sensitive Spawns (LLM-Free)
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll4.png)
+
+</div>
+
 Use Critical Subprocess Usage to catch an agent reaching for a shell or package manager when its task never called for one.
+
+
+---
 
 #### Security Flight Recorder – Tamper-Evident Evidence (LLM-Free)
 
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll5.png)
+
+</div>
+
 Use the Flight Recorder to reconstruct exactly what a security-relevant session did and drill into any tool error -- structurally, without depending on an LLM.
+
+
+---
+
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll6.png)
+
+</div>
+
+
+---
+
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 8](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll7.png)
+
+</div>
+
+
+---
+
+<div align="center">
+
+![Agents – Exposure (Advanced View, Health Band + Full Structural Page) - part 9](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_advanced_scroll8.png)
+
+</div>
 
 
 ---
@@ -291,7 +394,22 @@ Scan the rows carrying findings first; grades and badges are computed determinis
 
 ---
 
+<div align="center">
+
+![Frameworks – OWASP Gen AI Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_owasp_scroll1.png)
+
+</div>
+
+
+---
+
 #### Category Detail – Contributing Findings and OWASP Reference
+
+<div align="center">
+
+![Frameworks – OWASP Gen AI Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_owasp_scroll2.png)
+
+</div>
 
 Open a card to see exactly which findings drove the grade -- their severity and whether they are alertable -- follow the reference link to the authoritative OWASP category definition, and pivot to the named Agents-tab panel for the underlying detail.
 
@@ -325,6 +443,41 @@ Use Trust Controls to read agent posture against the trustcontrols.ai catalog an
 
 ---
 
+<div align="center">
+
+**Frameworks – Trust Controls Scorecard — full page (scroll to see every section)**
+
+*Part 2 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll1.png)
+
+*Part 3 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll2.png)
+
+*Part 4 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll3.png)
+
+*Part 5 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll4.png)
+
+*Part 6 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 6](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll5.png)
+
+*Part 7 of 7*
+
+![Frameworks – Trust Controls Scorecard - part 7](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_trust_controls_scroll6.png)
+
+</div>
+
+---
+
+
+---
+
 <a id="agents_compliance_atlas"></a>
 
 ### 9. 🔧 Frameworks – MITRE ATLAS Detection Coverage Map
@@ -341,6 +494,33 @@ Use MITRE ATLAS to answer a detection-engineering question rather than a complia
 ![Frameworks – MITRE ATLAS Detection Coverage Map](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas.png)
 
 *Screenshot of Frameworks – MITRE ATLAS Detection Coverage Map*
+
+</div>
+
+---
+
+
+---
+
+<div align="center">
+
+**Frameworks – MITRE ATLAS Detection Coverage Map — full page (scroll to see every section)**
+
+*Part 2 of 5*
+
+![Frameworks – MITRE ATLAS Detection Coverage Map - part 2](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas_scroll1.png)
+
+*Part 3 of 5*
+
+![Frameworks – MITRE ATLAS Detection Coverage Map - part 3](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas_scroll2.png)
+
+*Part 4 of 5*
+
+![Frameworks – MITRE ATLAS Detection Coverage Map - part 4](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas_scroll3.png)
+
+*Part 5 of 5*
+
+![Frameworks – MITRE ATLAS Detection Coverage Map - part 5](https://github.com/edamametechnologies/edamame_security/wiki/images/02_agents_compliance_atlas_scroll4.png)
 
 </div>
 
