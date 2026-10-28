@@ -16,7 +16,8 @@ Security
 			* [Detections – Finding Rows](#detections--finding-rows)
 			* [Finding Card – Evidence, Verdict and Actions](#finding-card--evidence-verdict-and-actions)
 		* [3. 🔧 Detections – Hidden Characters in an Agent Instruction File](#3--detections--hidden-characters-in-an-agent-instruction-file)
-		* [4. 🔧 Score – Multi-Dimensional Security Assessment](#4--score--multi-dimensional-security-assessment)
+		* [4. 🔧 AI History – The Assistant's Actions](#4--ai-history--the-assistants-actions)
+		* [5. 🔧 Score – Multi-Dimensional Security Assessment](#5--score--multi-dimensional-security-assessment)
 			* [Overall Score – 0 to 5 Stars](#overall-score--0-to-5-stars)
 			* [AI Security Axis](#ai-security-axis)
 			* [Network Security Score](#network-security-score)
@@ -139,9 +140,35 @@ An instruction file (rules, CLAUDE.md, AGENTS.md, ...) tells an AI agent how to 
 
 ---
 
+<a id="security_ai_history"></a>
+
+### 4. 🔧 AI History – The Assistant's Actions
+
+
+**Description:**
+AI History appears while a model is connected, the EDAMAME Portal or your own. Review the pending actions before you confirm them, follow what was escalated, and retry what failed.
+
+
+---
+
+<div align="center">
+
+| List View | Detail View |
+|:---:|:---:|
+| ![AI History – The Assistant's Actions - List](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_ai_history.png) | ![AI History – The Assistant's Actions - Detail](https://github.com/edamametechnologies/edamame_security/wiki/images/01_security_ai_history_selected.png) |
+
+*Screenshot of AI History – The Assistant's Actions - Multi-pane layout showing list and detail views*
+
+</div>
+
+---
+
+
+---
+
 <a id="security_score"></a>
 
-### 4. 🔧 Score – Multi-Dimensional Security Assessment
+### 5. 🔧 Score – Multi-Dimensional Security Assessment
 
 
 **Description:**
