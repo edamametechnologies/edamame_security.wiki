@@ -1,9 +1,5 @@
-
 Config
 ======
-
-
-
 
 * [🔐 Config](#-config)
 	* [⚙️ Sub-Features](#-sub-features)

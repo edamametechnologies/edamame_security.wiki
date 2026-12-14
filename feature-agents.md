@@ -1,9 +1,5 @@
-
 Agents
 ======
-
-
-
 
 * [🔐 Agents](#-agents)
 	* [🖼️ Feature Overview](#-feature-overview)

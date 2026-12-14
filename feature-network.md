@@ -1,9 +1,5 @@
-
 Network
 =======
-
-
-
 
 * [🔐 Network](#-network)
 	* [⚙️ Sub-Features](#-sub-features)

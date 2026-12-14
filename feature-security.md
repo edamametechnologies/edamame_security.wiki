@@ -1,9 +1,5 @@
-
 Security
 ========
-
-
-
 
 * [🔐 Security](#-security)
 	* [⚙️ Sub-Features](#-sub-features)

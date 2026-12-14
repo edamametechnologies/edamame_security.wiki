@@ -1,9 +1,5 @@
-
 Threats
 =======
-
-
-
 
 * [🔐 Threats](#-threats)
 	* [⚙️ Sub-Features](#-sub-features)

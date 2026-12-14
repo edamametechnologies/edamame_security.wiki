@@ -1,4 +1,3 @@
-
 EDAMAME Security - Feature Documentation
 ========================================
 
@@ -113,7 +112,7 @@ EDAMAME Security - Feature Documentation
 
 - **Repository:** [EDAMAME Security](https://github.com/edamametechnologies/edamame_security)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-12-08 02:56 UTC
+- **Last Updated:** 2026-12-14 15:38 UTC
 
 ---
 

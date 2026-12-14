@@ -1,9 +1,5 @@
-
 Identity
 ========
-
-
-
 
 * [🔐 Identity](#-identity)
 	* [⚙️ Sub-Features](#-sub-features)

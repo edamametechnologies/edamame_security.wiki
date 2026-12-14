@@ -1,9 +1,5 @@
-
 System
 ======
-
-
-
 
 * [🔐 System](#-system)
 	* [⚙️ Sub-Features](#-sub-features)

@@ -1,9 +1,5 @@
-
 Trust
 =====
-
-
-
 
 * [🔐 Trust](#-trust)
 	* [⚙️ Sub-Features](#-sub-features)
